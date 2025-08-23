@@ -4,7 +4,9 @@ import csv
 from collections import defaultdict
 
 IGNORE_TAGS = {"XML", "title", "text", "status", "id", "vorlageSeiten", "anthologieSeiten"}
-ARTS = ["real", "fictional", "type"]
+
+PERSON_ARTS = {"real", "fictional", "type"}
+ORT_ARTS = {"real", "fictional"}
 
 
 def remove_namespace(tag):
@@ -42,13 +44,28 @@ def find_tags(folder_path):
                     continue
 
                 if "art" in elem.attrib:
-                    art_val = elem.attrib["art"].strip()
-                    if art_val in ARTS:
-                        tag_values[f"{tag}@{art_val}"].add(value)
+                    art_val = elem.attrib["art"].strip().lower()
+
+                    if tag == "person":
+                        if art_val in PERSON_ARTS:
+                            tag_key = f"{tag}@{art_val}"
+                        else:
+                            print(f"⚠️ Warnung: Unerwarteter art-Wert bei <person>: {art_val}")
+                            tag_key = f"{tag}@{art_val}"
+
+                    elif tag == "ort":
+                        if art_val in ORT_ARTS:
+                            tag_key = f"{tag}@{art_val}"
+                        else:
+                            print(f"⚠️ Warnung: Unerwarteter art-Wert bei <ort>: {art_val}")
+                            tag_key = f"{tag}@{art_val}"
+
                     else:
-                        tag_values[f"{tag}@{art_val}"].add(value)
+                        tag_key = f"{tag}@{art_val}"
                 else:
-                    tag_values[tag].add(value)
+                    tag_key = tag
+
+                tag_values[tag_key].add(value)
 
         except ET.ParseError as e:
             print(f"Warnung: Datei {filename} konnte nicht geparst werden: {e}.")
