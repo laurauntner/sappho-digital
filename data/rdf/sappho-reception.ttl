@@ -1678,6 +1678,11 @@ golem:G7_Narrative_Sequence skos:broadMatch intro:INT2_ActualizationOfFeature .
     ecrm:P7i_witnessed <https://sappho-digital.com/birth/author_d5f6a8bc> ;
     owl:sameAs <http://www.wikidata.org/entity/Q1784816> .
 
+<https://sappho-digital.com/place/Q178582> a ecrm:E53_Place ;
+    rdfs:label "Wels"@de ;
+    ecrm:P7i_witnessed <https://sappho-digital.com/birth/author_cb7d98c5> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q178582> .
+
 <https://sappho-digital.com/place/Q1799797> a ecrm:E53_Place ;
     rdfs:label "Wolfskehlen"@de ;
     ecrm:P7i_witnessed <https://sappho-digital.com/birth/author_783332be> ;
@@ -17779,6 +17784,10 @@ lrmoo:R3i_realises owl:equivalentProperty efrbroo:R3i_realises,
 <https://sappho-digital.com/appellation/author_fefd92e0> a ecrm:E82_Actor_Appellation ;
     rdfs:label "Peter Gan"@de ;
     ecrm:P131i_identifies <https://sappho-digital.com/person/author_fefd92e0> .
+
+<https://sappho-digital.com/appellation/author_l85pac83> a ecrm:E82_Actor_Appellation ;
+    rdfs:label "Sophie Reyer"@de ;
+    ecrm:P131i_identifies <https://sappho-digital.com/person/author_l85pac83> .
 
 <https://sappho-digital.com/appellation/author_sappho> a ecrm:E82_Actor_Appellation ;
     rdfs:label "Sappho"@en ;
@@ -73269,6 +73278,11 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     ecrm:P1i_identifies <https://sappho-digital.com/person/author_6dfe8a9d> ;
     ecrm:P2_has_type <https://sappho-digital.com/id_type/gnd> .
 
+<https://sappho-digital.com/identifier/136941389> a ecrm:E42_Identifier ;
+    rdfs:label "136941389" ;
+    ecrm:P1i_identifies <https://sappho-digital.com/person/author_l85pac83> ;
+    ecrm:P2_has_type <https://sappho-digital.com/id_type/gnd> .
+
 <https://sappho-digital.com/identifier/136990665> a ecrm:E42_Identifier ;
     rdfs:label "136990665" ;
     ecrm:P1i_identifies <https://sappho-digital.com/person/author_f4cc52d6> ;
@@ -75142,6 +75156,11 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
 <https://sappho-digital.com/identifier/89636048> a ecrm:E42_Identifier ;
     rdfs:label "89636048" ;
     ecrm:P1i_identifies <https://sappho-digital.com/person/author_4d29ad49> ;
+    ecrm:P2_has_type <https://sappho-digital.com/id_type/viaf> .
+
+<https://sappho-digital.com/identifier/904145858163823022450> a ecrm:E42_Identifier ;
+    rdfs:label "904145858163823022450" ;
+    ecrm:P1i_identifies <https://sappho-digital.com/person/author_l85pac83> ;
     ecrm:P2_has_type <https://sappho-digital.com/id_type/viaf> .
 
 <https://sappho-digital.com/identifier/90634351> a ecrm:E42_Identifier ;
@@ -78439,6 +78458,11 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     ecrm:P1i_identifies <https://sappho-digital.com/person/author_2f2c0ddf> ;
     ecrm:P2_has_type <https://sappho-digital.com/id_type/wikidata> .
 
+<https://sappho-digital.com/identifier/Q1545603> a ecrm:E42_Identifier ;
+    rdfs:label "Q1545603" ;
+    ecrm:P1i_identifies <https://sappho-digital.com/person/author_l85pac83> ;
+    ecrm:P2_has_type <https://sappho-digital.com/id_type/wikidata> .
+
 <https://sappho-digital.com/identifier/Q154782> a ecrm:E42_Identifier ;
     rdfs:label "Q154782" ;
     ecrm:P1i_identifies <https://sappho-digital.com/person/author_17d347f9> ;
@@ -80282,6 +80306,11 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
 <https://sappho-digital.com/identifier/Sixt_Birck> a ecrm:E42_Identifier ;
     rdfs:label "Sixt_Birck" ;
     ecrm:P1i_identifies <https://sappho-digital.com/person/author_b0f9b07f> ;
+    ecrm:P2_has_type <https://sappho-digital.com/id_type/dbpedia> .
+
+<https://sappho-digital.com/identifier/Sophie_Reyer> a ecrm:E42_Identifier ;
+    rdfs:label "Sophie_Reyer" ;
+    ecrm:P1i_identifies <https://sappho-digital.com/person/author_l85pac83> ;
     ecrm:P2_has_type <https://sappho-digital.com/id_type/dbpedia> .
 
 <https://sappho-digital.com/identifier/Stefan_George> a ecrm:E42_Identifier ;
@@ -83377,6 +83406,11 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
 <https://sappho-digital.com/identifier/author_fefd92e0> a ecrm:E42_Identifier ;
     rdfs:label "author_fefd92e0" ;
     ecrm:P1i_identifies <https://sappho-digital.com/person/author_fefd92e0> ;
+    ecrm:P2_has_type <https://sappho-digital.com/id_type/sappho-digital> .
+
+<https://sappho-digital.com/identifier/author_l85pac83> a ecrm:E42_Identifier ;
+    rdfs:label "author_l85pac83" ;
+    ecrm:P1i_identifies <https://sappho-digital.com/person/author_l85pac83> ;
     ecrm:P2_has_type <https://sappho-digital.com/id_type/sappho-digital> .
 
 <https://sappho-digital.com/identifier/author_sappho> a ecrm:E42_Identifier ;
@@ -91764,6 +91798,11 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     rdfs:seeAlso <http://commons.wikimedia.org/wiki/Special:FilePath/August-Buchner.jpg> ;
     prov:wasDerivedFrom <http://www.wikidata.org/entity/Q761023> .
 
+<https://sappho-digital.com/image/author_l85pac83> a ecrm:E38_Image ;
+    ecrm:P65_shows_visual_item <https://sappho-digital.com/visual_item/author_l85pac83> ;
+    rdfs:seeAlso <http://commons.wikimedia.org/wiki/Special:FilePath/Sophie_Reyer_2010.jpg> ;
+    prov:wasDerivedFrom <http://www.wikidata.org/entity/Q1545603> .
+
 <https://sappho-digital.com/manifestation/bibl_0079799c> a lrmoo:F3_Manifestation ;
     rdfs:label "Veer Schertz-Gedichte"@de ;
     lrmoo:R24i_was_created_through <https://sappho-digital.com/manifestation_creation/bibl_0079799c> ;
@@ -95182,11 +95221,6 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern""
     rdfs:label "Zur Irrfahrt verführt. Gedichte"@de ;
     lrmoo:R24i_was_created_through <https://sappho-digital.com/manifestation_creation/bibl_fffb4021> ;
     lrmoo:R4_embodies <https://sappho-digital.com/expression/bibl_baaeb54e> .
-
-<https://sappho-digital.com/person/author_l85pac83> a ecrm:E21_Person ;
-    rdfs:label "Sophie Reyer"@de ;
-    ecrm:P14i_performed <https://sappho-digital.com/expression_creation/bibl_o708fh9l>,
-        <https://sappho-digital.com/manifestation_creation/bibl_149u91j4> .
 
 <https://sappho-digital.com/place/Altdorf> a ecrm:E53_Place ;
     rdfs:label "Altdorf"@de ;
@@ -99917,6 +99951,10 @@ sappho_prop:tp_possibly_cited_by a owl:ObjectProperty ;
 <https://sappho-digital.com/timespan/19840925> a ecrm:E52_Time-Span ;
     rdfs:label "1984-09-25"^^xsd:date ;
     ecrm:P4i_is_time-span_of <https://sappho-digital.com/death/author_11c6f454> .
+
+<https://sappho-digital.com/timespan/19841220> a ecrm:E52_Time-Span ;
+    rdfs:label "1984-12-20"^^xsd:date ;
+    ecrm:P4i_is_time-span_of <https://sappho-digital.com/birth/author_l85pac83> .
 
 <https://sappho-digital.com/timespan/19850101> a ecrm:E52_Time-Span ;
     rdfs:label "1985-01-01"^^xsd:date ;
@@ -106373,6 +106411,11 @@ Philosophen zu Sanssouci"""@de ;
     rdfs:label "Visual representation of August Buchner"@en ;
     ecrm:P138_represents <https://sappho-digital.com/person/author_feeadef3> ;
     ecrm:P65i_is_shown_by <https://sappho-digital.com/image/author_feeadef3> .
+
+<https://sappho-digital.com/visual_item/author_l85pac83> a ecrm:E36_Visual_Item ;
+    rdfs:label "Visual representation of Sophie Reyer"@en ;
+    ecrm:P138_represents <https://sappho-digital.com/person/author_l85pac83> ;
+    ecrm:P65i_is_shown_by <https://sappho-digital.com/image/author_l85pac83> .
 
 <https://sappho-digital.com/work_creation/sappho-work> a lrmoo:F27_Work_Creation ;
     rdfs:label "Creation of Sappho’s Work"@en ;
@@ -157380,12 +157423,6 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     ecrm:P98_brought_into_life <https://sappho-digital.com/person/author_c912b998> ;
     prov:wasDerivedFrom <http://www.wikidata.org/entity/Q19959103> .
 
-<https://sappho-digital.com/birth/author_cb7d98c5> a ecrm:E67_Birth ;
-    rdfs:label "Birth of Sandra Hubinger"@en ;
-    ecrm:P4_has_time_span <https://sappho-digital.com/timespan/19740000> ;
-    ecrm:P98_brought_into_life <https://sappho-digital.com/person/author_cb7d98c5> ;
-    prov:wasDerivedFrom <http://www.wikidata.org/entity/Q107622418> .
-
 <https://sappho-digital.com/birth/author_cb7f347d> a ecrm:E67_Birth ;
     rdfs:label "Birth of Wilhelm Scheider"@en ;
     ecrm:P4_has_time_span <https://sappho-digital.com/timespan/18940528> ;
@@ -157637,6 +157674,12 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     ecrm:P4_has_time_span <https://sappho-digital.com/timespan/18940204> ;
     ecrm:P98_brought_into_life <https://sappho-digital.com/person/author_fefd92e0> ;
     prov:wasDerivedFrom <http://www.wikidata.org/entity/Q1595310> .
+
+<https://sappho-digital.com/birth/author_l85pac83> a ecrm:E67_Birth ;
+    rdfs:label "Birth of Sophie Reyer"@en ;
+    ecrm:P4_has_time_span <https://sappho-digital.com/timespan/19841220> ;
+    ecrm:P98_brought_into_life <https://sappho-digital.com/person/author_l85pac83> ;
+    prov:wasDerivedFrom <http://www.wikidata.org/entity/Q1545603> .
 
 <https://sappho-digital.com/death/author_001f1b95> a ecrm:E69_Death ;
     rdfs:label "Death of Georg von Preußen"@en ;
@@ -170205,6 +170248,12 @@ lrmoo:R4i_is_embodied_in owl:equivalentProperty efrbroo:R4_carriers_provided_by,
     ecrm:P4_has_time_span <https://sappho-digital.com/timespan/18300913> ;
     ecrm:P98_brought_into_life <https://sappho-digital.com/person/author_c9ceb171> ;
     prov:wasDerivedFrom <http://www.wikidata.org/entity/Q93525> .
+
+<https://sappho-digital.com/birth/author_cb7d98c5> a ecrm:E67_Birth ;
+    rdfs:label "Birth of Sandra Hubinger"@en ;
+    ecrm:P4_has_time_span <https://sappho-digital.com/timespan/19740000> ;
+    ecrm:P98_brought_into_life <https://sappho-digital.com/person/author_cb7d98c5> ;
+    prov:wasDerivedFrom <http://www.wikidata.org/entity/Q107622418> .
 
 <https://sappho-digital.com/birth/author_cba6134b> a ecrm:E67_Birth ;
     rdfs:label "Birth of Friedrich Buchholz"@en ;
@@ -269176,6 +269225,23 @@ sappho_prop:expr_possibly_cites a owl:ObjectProperty ;
         <https://d-nb.info/gnd/119324377>,
         <https://dbpedia.org/resource/Alfred_Kittner>,
         <https://viaf.org/viaf/69055208> .
+
+<https://sappho-digital.com/person/author_l85pac83> a ecrm:E21_Person ;
+    rdfs:label "Sophie Reyer"@de ;
+    ecrm:P131_is_identified_by <https://sappho-digital.com/appellation/author_l85pac83> ;
+    ecrm:P14i_performed <https://sappho-digital.com/expression_creation/bibl_o708fh9l>,
+        <https://sappho-digital.com/manifestation_creation/bibl_149u91j4> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/136941389>,
+        <https://sappho-digital.com/identifier/904145858163823022450>,
+        <https://sappho-digital.com/identifier/Q1545603>,
+        <https://sappho-digital.com/identifier/Sophie_Reyer>,
+        <https://sappho-digital.com/identifier/author_l85pac83> ;
+    ecrm:P2_has_type <https://sappho-digital.com/gender/Q6581072> ;
+    ecrm:P98i_was_born <https://sappho-digital.com/birth/author_l85pac83> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1545603>,
+        <https://d-nb.info/gnd/136941389>,
+        <https://dbpedia.org/resource/Sophie_Reyer>,
+        <https://viaf.org/viaf/904145858163823022450> .
 
 <https://sappho-digital.com/person/person_01ec9bc374eb76b7> a ecrm:E21_Person ;
     rdfs:label "Solon"@en ;
@@ -408261,114 +408327,6 @@ ecrm:E55_Type owl:equivalentClass crm:E55_Type .
         <https://sappho-digital.com/relation/bibl_sappho_95_bibl_sappho_94>,
         <https://sappho-digital.com/relation/bibl_sappho_96_bibl_sappho_95> .
 
-<https://sappho-digital.com/gender/Q6581072> a ecrm:E55_Type ;
-    rdfs:label "female"@en ;
-    ecrm:P2i_is_type_of <https://sappho-digital.com/person/author_02a74410>,
-        <https://sappho-digital.com/person/author_02f41294>,
-        <https://sappho-digital.com/person/author_0c148f7c>,
-        <https://sappho-digital.com/person/author_0de8e0eb>,
-        <https://sappho-digital.com/person/author_12692b6b>,
-        <https://sappho-digital.com/person/author_12ed70cf>,
-        <https://sappho-digital.com/person/author_156a1461>,
-        <https://sappho-digital.com/person/author_15926358>,
-        <https://sappho-digital.com/person/author_197bc4a1>,
-        <https://sappho-digital.com/person/author_19def99f>,
-        <https://sappho-digital.com/person/author_1a94204b>,
-        <https://sappho-digital.com/person/author_1c65ebdf>,
-        <https://sappho-digital.com/person/author_1e2cbf77>,
-        <https://sappho-digital.com/person/author_1e3011ae>,
-        <https://sappho-digital.com/person/author_1ec001c4>,
-        <https://sappho-digital.com/person/author_2397260a>,
-        <https://sappho-digital.com/person/author_24558c69>,
-        <https://sappho-digital.com/person/author_24ebe8ef>,
-        <https://sappho-digital.com/person/author_2838152e>,
-        <https://sappho-digital.com/person/author_2c6f7b01>,
-        <https://sappho-digital.com/person/author_31154bf3>,
-        <https://sappho-digital.com/person/author_35efad91>,
-        <https://sappho-digital.com/person/author_39fd1d81>,
-        <https://sappho-digital.com/person/author_3bf06e59>,
-        <https://sappho-digital.com/person/author_3f92e64c>,
-        <https://sappho-digital.com/person/author_4116f769>,
-        <https://sappho-digital.com/person/author_41ec22f4>,
-        <https://sappho-digital.com/person/author_41f6be4f>,
-        <https://sappho-digital.com/person/author_4593a9c2>,
-        <https://sappho-digital.com/person/author_45e5928d>,
-        <https://sappho-digital.com/person/author_465361bf>,
-        <https://sappho-digital.com/person/author_47f9a96b>,
-        <https://sappho-digital.com/person/author_49118653>,
-        <https://sappho-digital.com/person/author_4c9bafad>,
-        <https://sappho-digital.com/person/author_4d40aa43>,
-        <https://sappho-digital.com/person/author_546deade>,
-        <https://sappho-digital.com/person/author_5647c8df>,
-        <https://sappho-digital.com/person/author_5ae9c542>,
-        <https://sappho-digital.com/person/author_66c39712>,
-        <https://sappho-digital.com/person/author_6766d110>,
-        <https://sappho-digital.com/person/author_698b81ae>,
-        <https://sappho-digital.com/person/author_6bc845c6>,
-        <https://sappho-digital.com/person/author_6c7fd589>,
-        <https://sappho-digital.com/person/author_6cce6676>,
-        <https://sappho-digital.com/person/author_6d95e138>,
-        <https://sappho-digital.com/person/author_6dfe8a9d>,
-        <https://sappho-digital.com/person/author_6fdd6a54>,
-        <https://sappho-digital.com/person/author_7240c9e7>,
-        <https://sappho-digital.com/person/author_727e9e25>,
-        <https://sappho-digital.com/person/author_72f779cd>,
-        <https://sappho-digital.com/person/author_7333a3cd>,
-        <https://sappho-digital.com/person/author_749b60f3>,
-        <https://sappho-digital.com/person/author_74d9eceb>,
-        <https://sappho-digital.com/person/author_7af40cab>,
-        <https://sappho-digital.com/person/author_7eaf6aad>,
-        <https://sappho-digital.com/person/author_8139a4e6>,
-        <https://sappho-digital.com/person/author_85ea27b0>,
-        <https://sappho-digital.com/person/author_8826b36e>,
-        <https://sappho-digital.com/person/author_8a1a3a96>,
-        <https://sappho-digital.com/person/author_8c390adb>,
-        <https://sappho-digital.com/person/author_8d1e5941>,
-        <https://sappho-digital.com/person/author_8fab2701>,
-        <https://sappho-digital.com/person/author_90ad82b4>,
-        <https://sappho-digital.com/person/author_9201b2fb>,
-        <https://sappho-digital.com/person/author_92a80e39>,
-        <https://sappho-digital.com/person/author_9304ec71>,
-        <https://sappho-digital.com/person/author_94014daa>,
-        <https://sappho-digital.com/person/author_966c0c55>,
-        <https://sappho-digital.com/person/author_997effce>,
-        <https://sappho-digital.com/person/author_999f2a49>,
-        <https://sappho-digital.com/person/author_99c5cd6b>,
-        <https://sappho-digital.com/person/author_9a3d3005>,
-        <https://sappho-digital.com/person/author_9c0e35cb>,
-        <https://sappho-digital.com/person/author_a18ae9df>,
-        <https://sappho-digital.com/person/author_a58ca455>,
-        <https://sappho-digital.com/person/author_ab5259c5>,
-        <https://sappho-digital.com/person/author_ad13c2e1>,
-        <https://sappho-digital.com/person/author_b2f5ff47>,
-        <https://sappho-digital.com/person/author_b406f550>,
-        <https://sappho-digital.com/person/author_bb5f45cd>,
-        <https://sappho-digital.com/person/author_bd8a5c89>,
-        <https://sappho-digital.com/person/author_bedcf98a>,
-        <https://sappho-digital.com/person/author_bf049101>,
-        <https://sappho-digital.com/person/author_c180f900>,
-        <https://sappho-digital.com/person/author_c3b4bc0f>,
-        <https://sappho-digital.com/person/author_c6f51ce5>,
-        <https://sappho-digital.com/person/author_c9ceb171>,
-        <https://sappho-digital.com/person/author_cb7d98c5>,
-        <https://sappho-digital.com/person/author_cbcfb9fa>,
-        <https://sappho-digital.com/person/author_cc996ae4>,
-        <https://sappho-digital.com/person/author_ccb6fb51>,
-        <https://sappho-digital.com/person/author_d25d3d67>,
-        <https://sappho-digital.com/person/author_d386b7e7>,
-        <https://sappho-digital.com/person/author_d4f2ce92>,
-        <https://sappho-digital.com/person/author_d71837ad>,
-        <https://sappho-digital.com/person/author_d942331e>,
-        <https://sappho-digital.com/person/author_db9d367b>,
-        <https://sappho-digital.com/person/author_ddebefa6>,
-        <https://sappho-digital.com/person/author_e2d6568e>,
-        <https://sappho-digital.com/person/author_e96f2e01>,
-        <https://sappho-digital.com/person/author_ea1416c6>,
-        <https://sappho-digital.com/person/author_f468f7e6>,
-        <https://sappho-digital.com/person/author_f7114165>,
-        <https://sappho-digital.com/person/author_f7e862d9> ;
-    owl:sameAs <http://www.wikidata.org/entity/Q6581072> .
-
 <https://sappho-digital.com/feature/person_ref/person_c7aebd12b1cbd031> a intro:INT18_Reference ;
     rdfs:label "Reference to Zeus (person)"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/person_ref/bibl_0491bde2_person_c7aebd12b1cbd031>,
@@ -408476,6 +408434,115 @@ ecrm:E55_Type owl:equivalentClass crm:E55_Type .
         <https://sappho-digital.com/relation/bibl_sappho_53_bibl_sappho_103>,
         <https://sappho-digital.com/relation/bibl_sappho_53_bibl_sappho_17>,
         <https://sappho-digital.com/relation/bibl_sappho_53_bibl_sappho_44a> .
+
+<https://sappho-digital.com/gender/Q6581072> a ecrm:E55_Type ;
+    rdfs:label "female"@en ;
+    ecrm:P2i_is_type_of <https://sappho-digital.com/person/author_02a74410>,
+        <https://sappho-digital.com/person/author_02f41294>,
+        <https://sappho-digital.com/person/author_0c148f7c>,
+        <https://sappho-digital.com/person/author_0de8e0eb>,
+        <https://sappho-digital.com/person/author_12692b6b>,
+        <https://sappho-digital.com/person/author_12ed70cf>,
+        <https://sappho-digital.com/person/author_156a1461>,
+        <https://sappho-digital.com/person/author_15926358>,
+        <https://sappho-digital.com/person/author_197bc4a1>,
+        <https://sappho-digital.com/person/author_19def99f>,
+        <https://sappho-digital.com/person/author_1a94204b>,
+        <https://sappho-digital.com/person/author_1c65ebdf>,
+        <https://sappho-digital.com/person/author_1e2cbf77>,
+        <https://sappho-digital.com/person/author_1e3011ae>,
+        <https://sappho-digital.com/person/author_1ec001c4>,
+        <https://sappho-digital.com/person/author_2397260a>,
+        <https://sappho-digital.com/person/author_24558c69>,
+        <https://sappho-digital.com/person/author_24ebe8ef>,
+        <https://sappho-digital.com/person/author_2838152e>,
+        <https://sappho-digital.com/person/author_2c6f7b01>,
+        <https://sappho-digital.com/person/author_31154bf3>,
+        <https://sappho-digital.com/person/author_35efad91>,
+        <https://sappho-digital.com/person/author_39fd1d81>,
+        <https://sappho-digital.com/person/author_3bf06e59>,
+        <https://sappho-digital.com/person/author_3f92e64c>,
+        <https://sappho-digital.com/person/author_4116f769>,
+        <https://sappho-digital.com/person/author_41ec22f4>,
+        <https://sappho-digital.com/person/author_41f6be4f>,
+        <https://sappho-digital.com/person/author_4593a9c2>,
+        <https://sappho-digital.com/person/author_45e5928d>,
+        <https://sappho-digital.com/person/author_465361bf>,
+        <https://sappho-digital.com/person/author_47f9a96b>,
+        <https://sappho-digital.com/person/author_49118653>,
+        <https://sappho-digital.com/person/author_4c9bafad>,
+        <https://sappho-digital.com/person/author_4d40aa43>,
+        <https://sappho-digital.com/person/author_546deade>,
+        <https://sappho-digital.com/person/author_5647c8df>,
+        <https://sappho-digital.com/person/author_5ae9c542>,
+        <https://sappho-digital.com/person/author_66c39712>,
+        <https://sappho-digital.com/person/author_6766d110>,
+        <https://sappho-digital.com/person/author_698b81ae>,
+        <https://sappho-digital.com/person/author_6bc845c6>,
+        <https://sappho-digital.com/person/author_6c7fd589>,
+        <https://sappho-digital.com/person/author_6cce6676>,
+        <https://sappho-digital.com/person/author_6d95e138>,
+        <https://sappho-digital.com/person/author_6dfe8a9d>,
+        <https://sappho-digital.com/person/author_6fdd6a54>,
+        <https://sappho-digital.com/person/author_7240c9e7>,
+        <https://sappho-digital.com/person/author_727e9e25>,
+        <https://sappho-digital.com/person/author_72f779cd>,
+        <https://sappho-digital.com/person/author_7333a3cd>,
+        <https://sappho-digital.com/person/author_749b60f3>,
+        <https://sappho-digital.com/person/author_74d9eceb>,
+        <https://sappho-digital.com/person/author_7af40cab>,
+        <https://sappho-digital.com/person/author_7eaf6aad>,
+        <https://sappho-digital.com/person/author_8139a4e6>,
+        <https://sappho-digital.com/person/author_85ea27b0>,
+        <https://sappho-digital.com/person/author_8826b36e>,
+        <https://sappho-digital.com/person/author_8a1a3a96>,
+        <https://sappho-digital.com/person/author_8c390adb>,
+        <https://sappho-digital.com/person/author_8d1e5941>,
+        <https://sappho-digital.com/person/author_8fab2701>,
+        <https://sappho-digital.com/person/author_90ad82b4>,
+        <https://sappho-digital.com/person/author_9201b2fb>,
+        <https://sappho-digital.com/person/author_92a80e39>,
+        <https://sappho-digital.com/person/author_9304ec71>,
+        <https://sappho-digital.com/person/author_94014daa>,
+        <https://sappho-digital.com/person/author_966c0c55>,
+        <https://sappho-digital.com/person/author_997effce>,
+        <https://sappho-digital.com/person/author_999f2a49>,
+        <https://sappho-digital.com/person/author_99c5cd6b>,
+        <https://sappho-digital.com/person/author_9a3d3005>,
+        <https://sappho-digital.com/person/author_9c0e35cb>,
+        <https://sappho-digital.com/person/author_a18ae9df>,
+        <https://sappho-digital.com/person/author_a58ca455>,
+        <https://sappho-digital.com/person/author_ab5259c5>,
+        <https://sappho-digital.com/person/author_ad13c2e1>,
+        <https://sappho-digital.com/person/author_b2f5ff47>,
+        <https://sappho-digital.com/person/author_b406f550>,
+        <https://sappho-digital.com/person/author_bb5f45cd>,
+        <https://sappho-digital.com/person/author_bd8a5c89>,
+        <https://sappho-digital.com/person/author_bedcf98a>,
+        <https://sappho-digital.com/person/author_bf049101>,
+        <https://sappho-digital.com/person/author_c180f900>,
+        <https://sappho-digital.com/person/author_c3b4bc0f>,
+        <https://sappho-digital.com/person/author_c6f51ce5>,
+        <https://sappho-digital.com/person/author_c9ceb171>,
+        <https://sappho-digital.com/person/author_cb7d98c5>,
+        <https://sappho-digital.com/person/author_cbcfb9fa>,
+        <https://sappho-digital.com/person/author_cc996ae4>,
+        <https://sappho-digital.com/person/author_ccb6fb51>,
+        <https://sappho-digital.com/person/author_d25d3d67>,
+        <https://sappho-digital.com/person/author_d386b7e7>,
+        <https://sappho-digital.com/person/author_d4f2ce92>,
+        <https://sappho-digital.com/person/author_d71837ad>,
+        <https://sappho-digital.com/person/author_d942331e>,
+        <https://sappho-digital.com/person/author_db9d367b>,
+        <https://sappho-digital.com/person/author_ddebefa6>,
+        <https://sappho-digital.com/person/author_e2d6568e>,
+        <https://sappho-digital.com/person/author_e96f2e01>,
+        <https://sappho-digital.com/person/author_ea1416c6>,
+        <https://sappho-digital.com/person/author_f468f7e6>,
+        <https://sappho-digital.com/person/author_f7114165>,
+        <https://sappho-digital.com/person/author_f7e862d9>,
+        <https://sappho-digital.com/person/author_l85pac83> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6581072> .
 
 <https://sappho-digital.com/expression/bibl_sappho_19> a lrmoo:F2_Expression ;
     rdfs:label "Expression of Fragment 19 Voigt"@en ;
@@ -448950,9 +449017,6 @@ ecrm:E40_Legal_Body owl:equivalentClass crm:E40_Legal_Body .
         <https://sappho-digital.com/relation/bibl_fa4c6f94_bibl_56775306>,
         <https://sappho-digital.com/relation/bibl_ffadfa01_bibl_56775306> .
 
-<https://sappho-digital.com/id_type/dbpedia> a ecrm:E55_Type ;
-    rdfs:label "DBpedia ID"@en .
-
 <https://sappho-digital.com/expression/bibl_b53a5020> a lrmoo:F2_Expression ;
     rdfs:label """Wie Lewfrid an eines Graffen Hoff in die Küchen kam/un Küchebub ward/wie in
                     der meisterkoch fast Lieb gewan: weiter von seinem Wolsingen"""@de ;
@@ -449358,6 +449422,9 @@ ecrm:E40_Legal_Body owl:equivalentClass crm:E40_Legal_Body .
         <https://sappho-digital.com/relation/bibl_fa064c2f_bibl_b53a5020>,
         <https://sappho-digital.com/relation/bibl_fa4c6f94_bibl_b53a5020>,
         <https://sappho-digital.com/relation/bibl_ffadfa01_bibl_b53a5020> .
+
+<https://sappho-digital.com/id_type/dbpedia> a ecrm:E55_Type ;
+    rdfs:label "DBpedia ID"@en .
 
 ecrm:E67_Birth owl:equivalentClass crm:E67_Birth .
 
@@ -454446,9 +454513,6 @@ ecrm:E67_Birth owl:equivalentClass crm:E67_Birth .
         <https://sappho-digital.com/relation/bibl_fa4c6f94_bibl_0bd2c59f>,
         <https://sappho-digital.com/relation/bibl_ffadfa01_bibl_0bd2c59f> .
 
-<https://sappho-digital.com/id_type/gnd> a ecrm:E55_Type ;
-    rdfs:label "GND ID"@en .
-
 <https://sappho-digital.com/expression/bibl_0434022c> a lrmoo:F2_Expression ;
     rdfs:label "Sappho an Phaon"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_0434022c> ;
@@ -454891,6 +454955,9 @@ ecrm:E67_Birth owl:equivalentClass crm:E67_Birth .
         <https://sappho-digital.com/relation/bibl_fa064c2f_bibl_0434022c>,
         <https://sappho-digital.com/relation/bibl_fa4c6f94_bibl_0434022c>,
         <https://sappho-digital.com/relation/bibl_ffadfa01_bibl_0434022c> .
+
+<https://sappho-digital.com/id_type/gnd> a ecrm:E55_Type ;
+    rdfs:label "GND ID"@en .
 
 <https://sappho-digital.com/expression/bibl_3d6a534d> a lrmoo:F2_Expression ;
     rdfs:label "Sappho"@de ;
@@ -467552,8 +467619,6 @@ ecrm:E67_Birth owl:equivalentClass crm:E67_Birth .
         <https://sappho-digital.com/relation/bibl_fa4c6f94_bibl_e2546c7f>,
         <https://sappho-digital.com/relation/bibl_ffadfa01_bibl_e2546c7f> .
 
-ecrm:E53_Place owl:equivalentClass crm:E53_Place .
-
 <https://sappho-digital.com/expression/bibl_ba71b2e5> a lrmoo:F2_Expression ;
     rdfs:label "Sappho. Trauerspiel in fünf Aufzügen"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_ba71b2e5> ;
@@ -468075,6 +468140,8 @@ ecrm:E53_Place owl:equivalentClass crm:E53_Place .
         <https://sappho-digital.com/relation/bibl_fa064c2f_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_fa4c6f94_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_ffadfa01_bibl_ba71b2e5> .
+
+ecrm:E53_Place owl:equivalentClass crm:E53_Place .
 
 <https://sappho-digital.com/expression/bibl_2660d82e> a lrmoo:F2_Expression ;
     rdfs:label "Sappho träumt eine zweite Fahrt ins Exil"@de ;
