@@ -9165,6 +9165,10 @@
     rdfs:label "Interpretation of intertextual relation between »wenn man nicht« and »Sappho’s Work«"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_63ea39bf_sappho-work> .
 
+<https://sappho-digital.com/feature/interpretation/bibl_63h6e84v_sappho-work> a intro:INT_Interpretation ;
+    rdfs:label "Interpretation of intertextual relation between »Hoch die Ärmel. Gedichte und Schritte« and »Sappho’s Work«"@en ;
+    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_63h6e84v_sappho-work> .
+
 <https://sappho-digital.com/feature/interpretation/bibl_64372df5_sappho-work> a intro:INT_Interpretation ;
     rdfs:label "Interpretation of intertextual relation between »… Bin spaltung« and »Sappho’s Work«"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_64372df5_sappho-work> .
@@ -40141,6 +40145,10 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     rdfs:label "Interpretation of intertextual relation between »Expression of Fragment 9 Voigt« and »Expression of Fragment 17 Voigt«"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_sappho_9_bibl_sappho_17> .
 
+<https://sappho-digital.com/feature/interpretation/bibl_ui5a596f_sappho-work> a intro:INT_Interpretation ;
+    rdfs:label "Interpretation of intertextual relation between »Der Pantoffel der Sappho. 1819« and »Sappho’s Work«"@en ;
+    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_ui5a596f_sappho-work> .
+
 <https://sappho-digital.com/feature/motif/motif_01c3eb8edb59de39> intro:R22_providesSimilarityForRelation <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_b53e5151> .
 
 <https://sappho-digital.com/feature/motif/motif_04b4fca3d10aab24> intro:R22_providesSimilarityForRelation <https://sappho-digital.com/relation/bibl_efcd32b0_bibl_5ca5f0b6> .
@@ -51800,6 +51808,11 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     rdfs:label "Interpretation of intertextual relation between »wenn man nicht« and »Sappho’s Work«"@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_63ea39bf_sappho-work> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_63ea39bf_sappho-work> .
+
+<https://sappho-digital.com/actualization/interpretation/bibl_63h6e84v_sappho-work> a intro:INT2_ActualizationOfFeature ;
+    rdfs:label "Interpretation of intertextual relation between »Hoch die Ärmel. Gedichte und Schritte« and »Sappho’s Work«"@en ;
+    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_63h6e84v_sappho-work> ;
+    intro:R21_identifies <https://sappho-digital.com/relation/bibl_63h6e84v_sappho-work> .
 
 <https://sappho-digital.com/actualization/interpretation/bibl_64372df5_sappho-work> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Interpretation of intertextual relation between »… Bin spaltung« and »Sappho’s Work«"@en ;
@@ -90489,6 +90502,11 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_sappho_9_bibl_sappho_17> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_sappho_9_bibl_sappho_17> .
 
+<https://sappho-digital.com/actualization/interpretation/bibl_ui5a596f_sappho-work> a intro:INT2_ActualizationOfFeature ;
+    rdfs:label "Interpretation of intertextual relation between »Der Pantoffel der Sappho. 1819« and »Sappho’s Work«"@en ;
+    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_ui5a596f_sappho-work> ;
+    intro:R21_identifies <https://sappho-digital.com/relation/bibl_ui5a596f_sappho-work> .
+
 <https://sappho-digital.com/actualization/motif/bibl_00e9aff1_motif_8bd0b4436d2c2211> intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_4e970562_bibl_00e9aff1> .
 
 <https://sappho-digital.com/actualization/motif/bibl_00e9aff1_motif_9cdcb44dabe9cfde> intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_ec11b447_bibl_00e9aff1> .
@@ -93852,6 +93870,14 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_63ea39bf> ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_63ea39bf_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_63ea39bf_sappho-work> .
+
+<https://sappho-digital.com/expression/bibl_63h6e84v> a lrmoo:F2_Expression ;
+    rdfs:label "Hoch die Ärmel. Gedichte und Schritte"@de ;
+    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_63h6e84v> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_63h6e84v> ;
+    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_63h6e84v> ;
+    intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_63h6e84v_sappho-work> ;
+    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_63h6e84v_sappho-work> .
 
 <https://sappho-digital.com/expression/bibl_64372df5> a lrmoo:F2_Expression ;
     rdfs:label "… Bin spaltung"@de ;
@@ -98990,6 +99016,15 @@ Philosophen zu Sanssouci"""@de ;
     intro:R18_showsActualization <https://sappho-digital.com/actualization/person_ref/bibl_sappho_91_person_a766e76721189267> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_sappho_91_bibl_sappho_135> .
 
+<https://sappho-digital.com/expression/bibl_ui5a596f> a lrmoo:F2_Expression ;
+    rdfs:label "Der Pantoffel der Sappho. 1819"@de ;
+    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_ui5a596f> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_ui5a596f> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_ui5a596f> ;
+    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_ui5a596f> ;
+    intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_ui5a596f_sappho-work> ;
+    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_ui5a596f_sappho-work> .
+
 <https://sappho-digital.com/actualization/motif/bibl_0434022c_motif_15d689c1f40b1d56> intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_9ef5617d_bibl_0434022c>,
         <https://sappho-digital.com/relation/bibl_ec11b447_bibl_0434022c> .
 
@@ -103764,6 +103799,14 @@ Philosophen zu Sanssouci"""@de ;
     intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_63ea39bf> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_63ea39bf_sappho-work> ;
     intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_63ea39bf>,
+        <https://sappho-digital.com/work/sappho-work> .
+
+<https://sappho-digital.com/relation/bibl_63h6e84v_sappho-work> a intro:INT31_IntertextualRelation ;
+    rdfs:label "Intertextual relation between »Hoch die Ärmel. Gedichte und Schritte« and »Sappho’s Work«"@en ;
+    intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
+    intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_63h6e84v> ;
+    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_63h6e84v_sappho-work> ;
+    intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_63h6e84v>,
         <https://sappho-digital.com/work/sappho-work> .
 
 <https://sappho-digital.com/relation/bibl_64372df5_sappho-work> a intro:INT31_IntertextualRelation ;
@@ -108589,6 +108632,14 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_o708fh9l> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_o708fh9l_sappho-work> ;
     intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_o708fh9l>,
+        <https://sappho-digital.com/work/sappho-work> .
+
+<https://sappho-digital.com/relation/bibl_ui5a596f_sappho-work> a intro:INT31_IntertextualRelation ;
+    rdfs:label "Intertextual relation between »Der Pantoffel der Sappho. 1819« and »Sappho’s Work«"@en ;
+    intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
+    intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_ui5a596f> ;
+    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_ui5a596f_sappho-work> ;
+    intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_ui5a596f>,
         <https://sappho-digital.com/work/sappho-work> .
 
 <https://sappho-digital.com/actualization/motif/bibl_0491bde2_motif_c10f460a9ccb3510> intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_0bd2c59f_bibl_0491bde2>,
@@ -346798,6 +346849,7 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
         <https://sappho-digital.com/relation/bibl_6327edc7_sappho-work>,
         <https://sappho-digital.com/relation/bibl_633e1efb_sappho-work>,
         <https://sappho-digital.com/relation/bibl_63ea39bf_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_63h6e84v_sappho-work>,
         <https://sappho-digital.com/relation/bibl_64372df5_sappho-work>,
         <https://sappho-digital.com/relation/bibl_643f9997_sappho-work>,
         <https://sappho-digital.com/relation/bibl_650a9426_sappho-work>,
@@ -347400,7 +347452,8 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
         <https://sappho-digital.com/relation/bibl_ff22fb94_sappho-work>,
         <https://sappho-digital.com/relation/bibl_ffa09bcd_sappho-work>,
         <https://sappho-digital.com/relation/bibl_ffc59e54_sappho-work>,
-        <https://sappho-digital.com/relation/bibl_o708fh9l_sappho-work> ;
+        <https://sappho-digital.com/relation/bibl_o708fh9l_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_ui5a596f_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_009ef370_sappho-work>,
         <https://sappho-digital.com/relation/bibl_00e10174_sappho-work>,
         <https://sappho-digital.com/relation/bibl_0111d6f5_sappho-work>,
@@ -347756,6 +347809,7 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
         <https://sappho-digital.com/relation/bibl_6327edc7_sappho-work>,
         <https://sappho-digital.com/relation/bibl_633e1efb_sappho-work>,
         <https://sappho-digital.com/relation/bibl_63ea39bf_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_63h6e84v_sappho-work>,
         <https://sappho-digital.com/relation/bibl_64372df5_sappho-work>,
         <https://sappho-digital.com/relation/bibl_643f9997_sappho-work>,
         <https://sappho-digital.com/relation/bibl_650a9426_sappho-work>,
@@ -348358,7 +348412,8 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
         <https://sappho-digital.com/relation/bibl_ff22fb94_sappho-work>,
         <https://sappho-digital.com/relation/bibl_ffa09bcd_sappho-work>,
         <https://sappho-digital.com/relation/bibl_ffc59e54_sappho-work>,
-        <https://sappho-digital.com/relation/bibl_o708fh9l_sappho-work> .
+        <https://sappho-digital.com/relation/bibl_o708fh9l_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_ui5a596f_sappho-work> .
 
 <https://sappho-digital.com/feature/person_ref/person_e585b2a779019b7e> intro:R22_providesSimilarityForRelation <https://sappho-digital.com/relation/bibl_0434022c_bibl_sappho_1>,
         <https://sappho-digital.com/relation/bibl_0434022c_bibl_sappho_133>,
