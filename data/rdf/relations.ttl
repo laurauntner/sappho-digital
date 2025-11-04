@@ -14546,7 +14546,7 @@
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_9143a07d_sappho-work> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_921425bb_sappho-work> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation of intertextual relation between »Sappho« and »Sappho’s Work«"@en ;
+    rdfs:label "Interpretation of intertextual relation between »Sappho [56 Gedichte]« and »Sappho’s Work«"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_921425bb_sappho-work> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_92474bdf_sappho-work> a intro:INT_Interpretation ;
@@ -25050,7 +25050,7 @@
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_c2705125_sappho-work> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_c2dd7f46_sappho-work> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation of intertextual relation between »II PALADE [BLANKVERSE AUS WIEPERSDORF / GÖTTERBILDER]« and »Sappho’s Work«"@en ;
+    rdfs:label "Interpretation of intertextual relation between »II PALADE« and »Sappho’s Work«"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_c2dd7f46_sappho-work> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_c2e4ff2f_sappho-work> a intro:INT_Interpretation ;
@@ -35135,6 +35135,10 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
 <https://sappho-digital.com/feature/interpretation/bibl_fd9efcbc_sappho-work> a intro:INT_Interpretation ;
     rdfs:label "Interpretation of intertextual relation between »Eine kranke Braut an ihren Geliebten« and »Sappho’s Work«"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_fd9efcbc_sappho-work> .
+
+<https://sappho-digital.com/feature/interpretation/bibl_fea98265_sappho-work> a intro:INT_Interpretation ;
+    rdfs:label "Interpretation of intertextual relation between »Zwei Schwestern sah ich heut geschmückt« and »Sappho’s Work«"@en ;
+    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_fea98265_sappho-work> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_fea98267_sappho-work> a intro:INT_Interpretation ;
     rdfs:label "Interpretation of intertextual relation between »Beim Mondesuntergange« and »Sappho’s Work«"@en ;
@@ -58535,7 +58539,7 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_9143a07d_sappho-work> .
 
 <https://sappho-digital.com/actualization/interpretation/bibl_921425bb_sappho-work> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation of intertextual relation between »Sappho« and »Sappho’s Work«"@en ;
+    rdfs:label "Interpretation of intertextual relation between »Sappho [56 Gedichte]« and »Sappho’s Work«"@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_921425bb_sappho-work> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_921425bb_sappho-work> .
 
@@ -71638,7 +71642,7 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_c2705125_sappho-work> .
 
 <https://sappho-digital.com/actualization/interpretation/bibl_c2dd7f46_sappho-work> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation of intertextual relation between »II PALADE [BLANKVERSE AUS WIEPERSDORF / GÖTTERBILDER]« and »Sappho’s Work«"@en ;
+    rdfs:label "Interpretation of intertextual relation between »II PALADE« and »Sappho’s Work«"@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_c2dd7f46_sappho-work> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_c2dd7f46_sappho-work> .
 
@@ -84241,6 +84245,11 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_fd9efcbc_sappho-work> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_fd9efcbc_sappho-work> .
 
+<https://sappho-digital.com/actualization/interpretation/bibl_fea98265_sappho-work> a intro:INT2_ActualizationOfFeature ;
+    rdfs:label "Interpretation of intertextual relation between »Zwei Schwestern sah ich heut geschmückt« and »Sappho’s Work«"@en ;
+    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_fea98265_sappho-work> ;
+    intro:R21_identifies <https://sappho-digital.com/relation/bibl_fea98265_sappho-work> .
+
 <https://sappho-digital.com/actualization/interpretation/bibl_fea98267_sappho-work> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Interpretation of intertextual relation between »Beim Mondesuntergange« and »Sappho’s Work«"@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_fea98267_sappho-work> ;
@@ -95260,7 +95269,7 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_9143a07d_sappho-work> .
 
 <https://sappho-digital.com/expression/bibl_921425bb> a lrmoo:F2_Expression ;
-    rdfs:label "Sappho"@de ;
+    rdfs:label "Sappho [56 Gedichte]"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_921425bb> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_921425bb> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_921425bb> ;
@@ -96814,7 +96823,7 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_c2705125_sappho-work> .
 
 <https://sappho-digital.com/expression/bibl_c2dd7f46> a lrmoo:F2_Expression ;
-    rdfs:label "II PALADE [BLANKVERSE AUS WIEPERSDORF / GÖTTERBILDER]"@de ;
+    rdfs:label "II PALADE"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_c2dd7f46> ;
     ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_c2dd7f46> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_c2dd7f46> ;
@@ -98904,6 +98913,15 @@ Philosophen zu Sanssouci"""@de ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_fd9efcbc> ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_fd9efcbc_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_fd9efcbc_sappho-work> .
+
+<https://sappho-digital.com/expression/bibl_fea98265> a lrmoo:F2_Expression ;
+    rdfs:label "Zwei Schwestern sah ich heut geschmückt"@de ;
+    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_fea98265> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_fea98265> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_fea98265> ;
+    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_fea98265> ;
+    intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_fea98265_sappho-work> ;
+    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_fea98265_sappho-work> .
 
 <https://sappho-digital.com/expression/bibl_fea98267> a lrmoo:F2_Expression ;
     rdfs:label "Beim Mondesuntergange"@de ;
@@ -105106,7 +105124,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/work/sappho-work> .
 
 <https://sappho-digital.com/relation/bibl_921425bb_sappho-work> a intro:INT31_IntertextualRelation ;
-    rdfs:label "Intertextual relation between »Sappho« and »Sappho’s Work«"@en ;
+    rdfs:label "Intertextual relation between »Sappho [56 Gedichte]« and »Sappho’s Work«"@en ;
     intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
     intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_921425bb> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_921425bb_sappho-work> ;
@@ -106594,7 +106612,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/work/sappho-work> .
 
 <https://sappho-digital.com/relation/bibl_c2dd7f46_sappho-work> a intro:INT31_IntertextualRelation ;
-    rdfs:label "Intertextual relation between »II PALADE [BLANKVERSE AUS WIEPERSDORF / GÖTTERBILDER]« and »Sappho’s Work«"@en ;
+    rdfs:label "Intertextual relation between »II PALADE« and »Sappho’s Work«"@en ;
     intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
     intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_c2dd7f46> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_c2dd7f46_sappho-work> ;
@@ -108568,6 +108586,14 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_fd9efcbc> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_fd9efcbc_sappho-work> ;
     intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_fd9efcbc>,
+        <https://sappho-digital.com/work/sappho-work> .
+
+<https://sappho-digital.com/relation/bibl_fea98265_sappho-work> a intro:INT31_IntertextualRelation ;
+    rdfs:label "Intertextual relation between »Zwei Schwestern sah ich heut geschmückt« and »Sappho’s Work«"@en ;
+    intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
+    intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_fea98265> ;
+    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_fea98265_sappho-work> ;
+    intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_fea98265>,
         <https://sappho-digital.com/work/sappho-work> .
 
 <https://sappho-digital.com/relation/bibl_fea98267_sappho-work> a intro:INT31_IntertextualRelation ;
@@ -347445,6 +347471,7 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
         <https://sappho-digital.com/relation/bibl_fcb32a5a_sappho-work>,
         <https://sappho-digital.com/relation/bibl_fce454f6_sappho-work>,
         <https://sappho-digital.com/relation/bibl_fd9efcbc_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_fea98265_sappho-work>,
         <https://sappho-digital.com/relation/bibl_fea98267_sappho-work>,
         <https://sappho-digital.com/relation/bibl_feb31bf5_sappho-work>,
         <https://sappho-digital.com/relation/bibl_febf6892_sappho-work>,
@@ -348405,6 +348432,7 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
         <https://sappho-digital.com/relation/bibl_fcb32a5a_sappho-work>,
         <https://sappho-digital.com/relation/bibl_fce454f6_sappho-work>,
         <https://sappho-digital.com/relation/bibl_fd9efcbc_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_fea98265_sappho-work>,
         <https://sappho-digital.com/relation/bibl_fea98267_sappho-work>,
         <https://sappho-digital.com/relation/bibl_feb31bf5_sappho-work>,
         <https://sappho-digital.com/relation/bibl_febf6892_sappho-work>,
