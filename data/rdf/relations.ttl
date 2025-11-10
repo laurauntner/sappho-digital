@@ -97693,6 +97693,7 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
 <https://sappho-digital.com/expression/bibl_dc90edfe> a lrmoo:F2_Expression ;
     rdfs:label "Sappho. Drama in einem Aufzuge"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_dc90edfe> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_dc90edfe> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_dc90edfe> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_dc90edfe> ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_dc90edfe_sappho-work> ;
