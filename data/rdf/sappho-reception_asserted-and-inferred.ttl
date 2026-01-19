@@ -1,4 +1,3 @@
-@prefix : <https://w3id.org/sappho-digital/graph#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix xml: <http://www.w3.org/XML/1998/namespace> .
@@ -9,10 +8,11 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix intro: <https://w3id.org/lso/intro/currentbeta#> .
 @prefix lrmoo: <http://www.cidoc-crm.org/lrmoo/> .
-@base <https://w3id.org/sappho-digital/graph> .
+@base <http://www.w3.org/2002/07/owl#> .
 
-<https://w3id.org/sappho-digital/graph> rdf:type owl:Ontology ;
-                                         rdfs:label "Sappho Digital Graph"@en .
+[ rdf:type owl:Ontology ;
+   rdfs:label "Sappho Digital Graph – Asserted and Inferred Triples"@en
+ ] .
 
 #################################################################
 #    Annotation properties
