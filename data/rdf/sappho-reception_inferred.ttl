@@ -7,7 +7,7 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix intro: <https://w3id.org/lso/intro/currentbeta#> .
-@prefix lrmoo: <http://www.cidoc-crm.org/lrmoo/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
 @base <http://www.w3.org/2002/07/owl#> .
 
 [ rdf:type owl:Ontology ;
@@ -86,27 +86,27 @@ ecrm:E82_Actor_Appellation rdf:type owl:Class .
 ecrm:E90_Symbolic_Object rdf:type owl:Class .
 
 
-###  http://www.cidoc-crm.org/lrmoo/F1_Work
+###  http://iflastandards.info/ns/lrm/lrmoo/F1_Work
 lrmoo:F1_Work rdf:type owl:Class .
 
 
-###  http://www.cidoc-crm.org/lrmoo/F27_Work_Creation
+###  http://iflastandards.info/ns/lrm/lrmoo/F27_Work_Creation
 lrmoo:F27_Work_Creation rdf:type owl:Class .
 
 
-###  http://www.cidoc-crm.org/lrmoo/F28_Expression_Creation
+###  http://iflastandards.info/ns/lrm/lrmoo/F28_Expression_Creation
 lrmoo:F28_Expression_Creation rdf:type owl:Class .
 
 
-###  http://www.cidoc-crm.org/lrmoo/F2_Expression
+###  http://iflastandards.info/ns/lrm/lrmoo/F2_Expression
 lrmoo:F2_Expression rdf:type owl:Class .
 
 
-###  http://www.cidoc-crm.org/lrmoo/F30_Manifestation_Creation
+###  http://iflastandards.info/ns/lrm/lrmoo/F30_Manifestation_Creation
 lrmoo:F30_Manifestation_Creation rdf:type owl:Class .
 
 
-###  http://www.cidoc-crm.org/lrmoo/F3_Manifestation
+###  http://iflastandards.info/ns/lrm/lrmoo/F3_Manifestation
 lrmoo:F3_Manifestation rdf:type owl:Class .
 
 

@@ -7,7 +7,7 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix intro: <https://w3id.org/lso/intro/currentbeta#> .
-@prefix lrmoo: <http://www.cidoc-crm.org/lrmoo/> .
+@prefix lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/> .
 @base <http://www.w3.org/2002/07/owl#> .
 
 [ rdf:type owl:Ontology ;
@@ -134,47 +134,47 @@ ecrm:P98_brought_into_life rdf:type owl:AnnotationProperty .
 ecrm:P98i_was_born rdf:type owl:AnnotationProperty .
 
 
-###  http://www.cidoc-crm.org/lrmoo/R10_has_member
+###  http://iflastandards.info/ns/lrm/lrmoo/R10_has_member
 lrmoo:R10_has_member rdf:type owl:AnnotationProperty .
 
 
-###  http://www.cidoc-crm.org/lrmoo/R10i_is_member_of
+###  http://iflastandards.info/ns/lrm/lrmoo/R10i_is_member_of
 lrmoo:R10i_is_member_of rdf:type owl:AnnotationProperty .
 
 
-###  http://www.cidoc-crm.org/lrmoo/R16_created
+###  http://iflastandards.info/ns/lrm/lrmoo/R16_created
 lrmoo:R16_created rdf:type owl:AnnotationProperty .
 
 
-###  http://www.cidoc-crm.org/lrmoo/R16i_was_created_by
+###  http://iflastandards.info/ns/lrm/lrmoo/R16i_was_created_by
 lrmoo:R16i_was_created_by rdf:type owl:AnnotationProperty .
 
 
-###  http://www.cidoc-crm.org/lrmoo/R17_created
+###  http://iflastandards.info/ns/lrm/lrmoo/R17_created
 lrmoo:R17_created rdf:type owl:AnnotationProperty .
 
 
-###  http://www.cidoc-crm.org/lrmoo/R17i_was_created_by
+###  http://iflastandards.info/ns/lrm/lrmoo/R17i_was_created_by
 lrmoo:R17i_was_created_by rdf:type owl:AnnotationProperty .
 
 
-###  http://www.cidoc-crm.org/lrmoo/R19_created_a_realisation_of
+###  http://iflastandards.info/ns/lrm/lrmoo/R19_created_a_realisation_of
 lrmoo:R19_created_a_realisation_of rdf:type owl:AnnotationProperty .
 
 
-###  http://www.cidoc-crm.org/lrmoo/R24_created
+###  http://iflastandards.info/ns/lrm/lrmoo/R24_created
 lrmoo:R24_created rdf:type owl:AnnotationProperty .
 
 
-###  http://www.cidoc-crm.org/lrmoo/R24i_was_created_through
+###  http://iflastandards.info/ns/lrm/lrmoo/R24i_was_created_through
 lrmoo:R24i_was_created_through rdf:type owl:AnnotationProperty .
 
 
-###  http://www.cidoc-crm.org/lrmoo/R3i_realises
+###  http://iflastandards.info/ns/lrm/lrmoo/R3i_realises
 lrmoo:R3i_realises rdf:type owl:AnnotationProperty .
 
 
-###  http://www.cidoc-crm.org/lrmoo/R4_embodies
+###  http://iflastandards.info/ns/lrm/lrmoo/R4_embodies
 lrmoo:R4_embodies rdf:type owl:AnnotationProperty .
 
 
@@ -254,7 +254,7 @@ ecrm:P148_has_component rdf:type owl:ObjectProperty .
 ecrm:P148i_is_component_of rdf:type owl:ObjectProperty .
 
 
-###  http://www.cidoc-crm.org/lrmoo/R3_is_realised_in
+###  http://iflastandards.info/ns/lrm/lrmoo/R3_is_realised_in
 lrmoo:R3_is_realised_in rdf:type owl:ObjectProperty .
 
 
@@ -441,27 +441,27 @@ ecrm:E82_Actor_Appellation rdf:type owl:Class .
 ecrm:E90_Symbolic_Object rdf:type owl:Class .
 
 
-###  http://www.cidoc-crm.org/lrmoo/F1_Work
+###  http://iflastandards.info/ns/lrm/lrmoo/F1_Work
 lrmoo:F1_Work rdf:type owl:Class .
 
 
-###  http://www.cidoc-crm.org/lrmoo/F27_Work_Creation
+###  http://iflastandards.info/ns/lrm/lrmoo/F27_Work_Creation
 lrmoo:F27_Work_Creation rdf:type owl:Class .
 
 
-###  http://www.cidoc-crm.org/lrmoo/F28_Expression_Creation
+###  http://iflastandards.info/ns/lrm/lrmoo/F28_Expression_Creation
 lrmoo:F28_Expression_Creation rdf:type owl:Class .
 
 
-###  http://www.cidoc-crm.org/lrmoo/F2_Expression
+###  http://iflastandards.info/ns/lrm/lrmoo/F2_Expression
 lrmoo:F2_Expression rdf:type owl:Class .
 
 
-###  http://www.cidoc-crm.org/lrmoo/F30_Manifestation_Creation
+###  http://iflastandards.info/ns/lrm/lrmoo/F30_Manifestation_Creation
 lrmoo:F30_Manifestation_Creation rdf:type owl:Class .
 
 
-###  http://www.cidoc-crm.org/lrmoo/F3_Manifestation
+###  http://iflastandards.info/ns/lrm/lrmoo/F3_Manifestation
 lrmoo:F3_Manifestation rdf:type owl:Class .
 
 
