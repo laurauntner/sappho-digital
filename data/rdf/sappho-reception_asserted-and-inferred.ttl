@@ -716627,17 +716627,8 @@ Philosophen zu Sanssouci"""@de .
                                                     owl:Thing .
 
 
-[ owl:maxCardinality "1"^^xsd:nonNegativeInteger
-] .
-
-[ owl:minCardinality "2"^^xsd:int
- ] .
-
-[ owl:maxCardinality "1"^^xsd:nonNegativeInteger
- ] .
-
 [ owl:minCardinality "2"^^xsd:nonNegativeInteger
- ] .
+] .
 
 [ owl:minCardinality "0"^^xsd:nonNegativeInteger
  ] .
@@ -716646,6 +716637,15 @@ Philosophen zu Sanssouci"""@de .
  ] .
 
 [ owl:minCardinality "2"^^xsd:nonNegativeInteger
+ ] .
+
+[ owl:minCardinality "2"^^xsd:int
+ ] .
+
+[ owl:maxCardinality "1"^^xsd:nonNegativeInteger
+ ] .
+
+[ owl:maxCardinality "1"^^xsd:nonNegativeInteger
  ] .
 
 #################################################################

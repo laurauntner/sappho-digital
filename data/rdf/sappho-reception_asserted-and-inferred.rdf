@@ -941446,15 +941446,6 @@ Philosophen zu Sanssouci</rdfs:label>
         <rdf:type rdf:resource="http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object"/>
     </Thing>
     <rdf:Description>
-        <maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</maxCardinality>
-    </rdf:Description>
-    <rdf:Description>
-        <minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">2</minCardinality>
-    </rdf:Description>
-    <rdf:Description>
-        <maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</maxCardinality>
-    </rdf:Description>
-    <rdf:Description>
         <minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</minCardinality>
     </rdf:Description>
     <rdf:Description>
@@ -941465,6 +941456,15 @@ Philosophen zu Sanssouci</rdfs:label>
     </rdf:Description>
     <rdf:Description>
         <minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</minCardinality>
+    </rdf:Description>
+    <rdf:Description>
+        <minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#int">2</minCardinality>
+    </rdf:Description>
+    <rdf:Description>
+        <maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</maxCardinality>
+    </rdf:Description>
+    <rdf:Description>
+        <maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</maxCardinality>
     </rdf:Description>
     
 
