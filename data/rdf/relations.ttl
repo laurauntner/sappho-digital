@@ -28995,7 +28995,7 @@
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_c732c63d_sappho-work> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_c76430f0_sappho-work> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation of intertextual relation between »An den Verfasser des Lebens der Sappho [d. i. Wilhelm Heinse]« and »Sappho’s Work«"@en ;
+    rdfs:label "Interpretation of intertextual relation between »An den Verfasser des Lebens der Sappho [d. i. Johann Jakob Wilhelm Heinse]« and »Sappho’s Work«"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_c76430f0_sappho-work> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_c7770133_sappho-work> a intro:INT_Interpretation ;
@@ -78235,7 +78235,7 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_c732c63d_sappho-work> .
 
 <https://sappho-digital.com/actualization/interpretation/bibl_c76430f0_sappho-work> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation of intertextual relation between »An den Verfasser des Lebens der Sappho [d. i. Wilhelm Heinse]« and »Sappho’s Work«"@en ;
+    rdfs:label "Interpretation of intertextual relation between »An den Verfasser des Lebens der Sappho [d. i. Johann Jakob Wilhelm Heinse]« and »Sappho’s Work«"@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_c76430f0_sappho-work> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_c76430f0_sappho-work> .
 
@@ -101868,7 +101868,7 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_c732c63d_sappho-work> .
 
 <https://sappho-digital.com/expression/bibl_c76430f0> a lrmoo:F2_Expression ;
-    rdfs:label "An den Verfasser des Lebens der Sappho [d. i. Wilhelm Heinse]"@de ;
+    rdfs:label "An den Verfasser des Lebens der Sappho [d. i. Johann Jakob Wilhelm Heinse]"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_c76430f0> ;
     ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_c76430f0> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_c76430f0> ;
@@ -102660,6 +102660,7 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
 <https://sappho-digital.com/expression/bibl_db188eae> a lrmoo:F2_Expression ;
     rdfs:label "Sappho. Novelle"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_db188eae> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_db188eae> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_db188eae> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_db188eae> ;
@@ -111435,7 +111436,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/work/sappho-work> .
 
 <https://sappho-digital.com/relation/bibl_c76430f0_sappho-work> a intro:INT31_IntertextualRelation ;
-    rdfs:label "Intertextual relation between »An den Verfasser des Lebens der Sappho [d. i. Wilhelm Heinse]« and »Sappho’s Work«"@en ;
+    rdfs:label "Intertextual relation between »An den Verfasser des Lebens der Sappho [d. i. Johann Jakob Wilhelm Heinse]« and »Sappho’s Work«"@en ;
     intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
     intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_c76430f0> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_c76430f0_sappho-work> ;
