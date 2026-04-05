@@ -8000,10 +8000,6 @@
     rdfs:label "Interpretation of intertextual relation between »Die Kunstausstellung« and »Sappho’s Work«"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_3fbe3ed3_sappho-work> .
 
-<https://sappho-digital.com/feature/interpretation/bibl_3fd78a10_sappho-work> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation of intertextual relation between »Die sieben Wort am Kreuz« and »Sappho’s Work«"@en ;
-    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_3fd78a10_sappho-work> .
-
 <https://sappho-digital.com/feature/interpretation/bibl_4029bfaa_sappho-work> a intro:INT_Interpretation ;
     rdfs:label "Interpretation of intertextual relation between »nur ich schlafe« and »Sappho’s Work«"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_4029bfaa_sappho-work> .
@@ -25094,7 +25090,7 @@
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_afd1088f_sappho-work> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_afe2492c_sappho-work> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation of intertextual relation between »Dietätische Lebensregeln« and »Sappho’s Work«"@en ;
+    rdfs:label "Interpretation of intertextual relation between »Die Getränke« and »Sappho’s Work«"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_afe2492c_sappho-work> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_afeba87d_sappho-work> a intro:INT_Interpretation ;
@@ -31938,10 +31934,6 @@
 <https://sappho-digital.com/feature/interpretation/bibl_e6dbb488_sappho-work> a intro:INT_Interpretation ;
     rdfs:label "Interpretation of intertextual relation between »Die Rettung« and »Sappho’s Work«"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_e6dbb488_sappho-work> .
-
-<https://sappho-digital.com/feature/interpretation/bibl_e6e74ba6_sappho-work> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation of intertextual relation between »Der Sprung ins Leben. Roman« and »Sappho’s Work«"@en ;
-    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_e6e74ba6_sappho-work> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_e745799e_bibl_0434022c> a intro:INT_Interpretation ;
     rdfs:label "Interpretation of intertextual relation between »Sappho. Drama in fünf Akten und einem Vor- und Nachspiel mit Berücksichtigung geschichtlicher und legendärer Züge aus Sapphos Leben« and »Sappho an Phaon«"@en ;
@@ -52008,11 +52000,6 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     rdfs:label "Interpretation of intertextual relation between »Die Kunstausstellung« and »Sappho’s Work«"@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_3fbe3ed3_sappho-work> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_3fbe3ed3_sappho-work> .
-
-<https://sappho-digital.com/actualization/interpretation/bibl_3fd78a10_sappho-work> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation of intertextual relation between »Die sieben Wort am Kreuz« and »Sappho’s Work«"@en ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_3fd78a10_sappho-work> ;
-    intro:R21_identifies <https://sappho-digital.com/relation/bibl_3fd78a10_sappho-work> .
 
 <https://sappho-digital.com/actualization/interpretation/bibl_4029bfaa_sappho-work> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Interpretation of intertextual relation between »nur ich schlafe« and »Sappho’s Work«"@en ;
@@ -73365,7 +73352,7 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_afd1088f_sappho-work> .
 
 <https://sappho-digital.com/actualization/interpretation/bibl_afe2492c_sappho-work> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation of intertextual relation between »Dietätische Lebensregeln« and »Sappho’s Work«"@en ;
+    rdfs:label "Interpretation of intertextual relation between »Die Getränke« and »Sappho’s Work«"@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_afe2492c_sappho-work> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_afe2492c_sappho-work> .
 
@@ -81910,11 +81897,6 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     rdfs:label "Interpretation of intertextual relation between »Die Rettung« and »Sappho’s Work«"@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_e6dbb488_sappho-work> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_e6dbb488_sappho-work> .
-
-<https://sappho-digital.com/actualization/interpretation/bibl_e6e74ba6_sappho-work> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation of intertextual relation between »Der Sprung ins Leben. Roman« and »Sappho’s Work«"@en ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_e6e74ba6_sappho-work> ;
-    intro:R21_identifies <https://sappho-digital.com/relation/bibl_e6e74ba6_sappho-work> .
 
 <https://sappho-digital.com/actualization/interpretation/bibl_e745799e_bibl_0434022c> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Interpretation of intertextual relation between »Sappho. Drama in fünf Akten und einem Vor- und Nachspiel mit Berücksichtigung geschichtlicher und legendärer Züge aus Sapphos Leben« and »Sappho an Phaon«"@en ;
@@ -96737,15 +96719,6 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_3fbe3ed3_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_3fbe3ed3_sappho-work> .
 
-<https://sappho-digital.com/expression/bibl_3fd78a10> a lrmoo:F2_Expression ;
-    rdfs:label "Die sieben Wort am Kreuz"@de ;
-    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_3fd78a10> ;
-    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_3fd78a10> ;
-    ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
-    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_3fd78a10> ;
-    intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_3fd78a10_sappho-work> ;
-    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_3fd78a10_sappho-work> .
-
 <https://sappho-digital.com/expression/bibl_4029bfaa> a lrmoo:F2_Expression ;
     rdfs:label "nur ich schlafe"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_4029bfaa> ;
@@ -100965,7 +100938,7 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_afd1088f_sappho-work> .
 
 <https://sappho-digital.com/expression/bibl_afe2492c> a lrmoo:F2_Expression ;
-    rdfs:label "Dietätische Lebensregeln"@de ;
+    rdfs:label "Die Getränke"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_afe2492c> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_afe2492c> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
@@ -102591,6 +102564,7 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
 <https://sappho-digital.com/expression/bibl_d942939e> a lrmoo:F2_Expression ;
     rdfs:label "Scenen aus meinem Leben"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_d942939e> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_d942939e> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_d942939e> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_d942939e> ;
@@ -103227,6 +103201,7 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
 <https://sappho-digital.com/expression/bibl_e66096f3> a lrmoo:F2_Expression ;
     rdfs:label "Jenes Lied der liebedurchglühten Sappho"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_e66096f3> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_e66096f3> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_e66096f3> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_e66096f3> ;
@@ -103264,16 +103239,6 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
     lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_da54ba99> ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_e6dbb488_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_e6dbb488_sappho-work> .
-
-<https://sappho-digital.com/expression/bibl_e6e74ba6> a lrmoo:F2_Expression ;
-    rdfs:label "Der Sprung ins Leben. Roman"@de ;
-    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_e6e74ba6> ;
-    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_e6e74ba6> ;
-    ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
-    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_e6e74ba6> ;
-    lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_0c7e3721> ;
-    intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_e6e74ba6_sappho-work> ;
-    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_e6e74ba6_sappho-work> .
 
 <https://sappho-digital.com/expression/bibl_e759e3ad> a lrmoo:F2_Expression ;
     rdfs:label "Historia. Der liebhabend könig Antiochus"@de ;
@@ -106912,14 +106877,6 @@ Philosophen zu Sanssouci"""@de ;
     intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_3fbe3ed3> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_3fbe3ed3_sappho-work> ;
     intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_3fbe3ed3>,
-        <https://sappho-digital.com/work/sappho-work> .
-
-<https://sappho-digital.com/relation/bibl_3fd78a10_sappho-work> a intro:INT31_IntertextualRelation ;
-    rdfs:label "Intertextual relation between »Die sieben Wort am Kreuz« and »Sappho’s Work«"@en ;
-    intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
-    intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_3fd78a10> ;
-    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_3fd78a10_sappho-work> ;
-    intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_3fd78a10>,
         <https://sappho-digital.com/work/sappho-work> .
 
 <https://sappho-digital.com/relation/bibl_4029bfaa_sappho-work> a intro:INT31_IntertextualRelation ;
@@ -110611,7 +110568,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/work/sappho-work> .
 
 <https://sappho-digital.com/relation/bibl_afe2492c_sappho-work> a intro:INT31_IntertextualRelation ;
-    rdfs:label "Intertextual relation between »Dietätische Lebensregeln« and »Sappho’s Work«"@en ;
+    rdfs:label "Intertextual relation between »Die Getränke« and »Sappho’s Work«"@en ;
     intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
     intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_afe2492c> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_afe2492c_sappho-work> ;
@@ -112586,14 +112543,6 @@ Philosophen zu Sanssouci"""@de ;
     intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_e6dbb488> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_e6dbb488_sappho-work> ;
     intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_e6dbb488>,
-        <https://sappho-digital.com/work/sappho-work> .
-
-<https://sappho-digital.com/relation/bibl_e6e74ba6_sappho-work> a intro:INT31_IntertextualRelation ;
-    rdfs:label "Intertextual relation between »Der Sprung ins Leben. Roman« and »Sappho’s Work«"@en ;
-    intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
-    intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_e6e74ba6> ;
-    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_e6e74ba6_sappho-work> ;
-    intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_e6e74ba6>,
         <https://sappho-digital.com/work/sappho-work> .
 
 <https://sappho-digital.com/relation/bibl_e745799e_sappho-work> a intro:INT31_IntertextualRelation ;
@@ -280046,7 +279995,6 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
         <https://sappho-digital.com/relation/bibl_3efaf809_sappho-work>,
         <https://sappho-digital.com/relation/bibl_3f666a87_sappho-work>,
         <https://sappho-digital.com/relation/bibl_3fbe3ed3_sappho-work>,
-        <https://sappho-digital.com/relation/bibl_3fd78a10_sappho-work>,
         <https://sappho-digital.com/relation/bibl_4029bfaa_sappho-work>,
         <https://sappho-digital.com/relation/bibl_407a0d29_sappho-work>,
         <https://sappho-digital.com/relation/bibl_408e515e_sappho-work>,
@@ -280739,7 +280687,6 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
         <https://sappho-digital.com/relation/bibl_e6bb83f8_sappho-work>,
         <https://sappho-digital.com/relation/bibl_e6cac312_sappho-work>,
         <https://sappho-digital.com/relation/bibl_e6dbb488_sappho-work>,
-        <https://sappho-digital.com/relation/bibl_e6e74ba6_sappho-work>,
         <https://sappho-digital.com/relation/bibl_e745799e_sappho-work>,
         <https://sappho-digital.com/relation/bibl_e759e3ad_sappho-work>,
         <https://sappho-digital.com/relation/bibl_e768ff9d_sappho-work>,
@@ -281106,7 +281053,6 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
         <https://sappho-digital.com/relation/bibl_3efaf809_sappho-work>,
         <https://sappho-digital.com/relation/bibl_3f666a87_sappho-work>,
         <https://sappho-digital.com/relation/bibl_3fbe3ed3_sappho-work>,
-        <https://sappho-digital.com/relation/bibl_3fd78a10_sappho-work>,
         <https://sappho-digital.com/relation/bibl_4029bfaa_sappho-work>,
         <https://sappho-digital.com/relation/bibl_407a0d29_sappho-work>,
         <https://sappho-digital.com/relation/bibl_408e515e_sappho-work>,
@@ -281799,7 +281745,6 @@ Philosophen zu Sanssouci« and »Sappho’s Work«"""@en ;
         <https://sappho-digital.com/relation/bibl_e6bb83f8_sappho-work>,
         <https://sappho-digital.com/relation/bibl_e6cac312_sappho-work>,
         <https://sappho-digital.com/relation/bibl_e6dbb488_sappho-work>,
-        <https://sappho-digital.com/relation/bibl_e6e74ba6_sappho-work>,
         <https://sappho-digital.com/relation/bibl_e745799e_sappho-work>,
         <https://sappho-digital.com/relation/bibl_e759e3ad_sappho-work>,
         <https://sappho-digital.com/relation/bibl_e768ff9d_sappho-work>,
