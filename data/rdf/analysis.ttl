@@ -293,6 +293,15 @@
     lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/sappho_bagordo> ;
     owl:sameAs <http://www.wikidata.org/entity/Q119289679> .
 
+<https://sappho-digital.com/expression/bibl_0a0e461e> a lrmoo:F2_Expression ;
+    rdfs:label "computergedicht nr. 2"@de ;
+    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_0a0e461e> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_0a0e461e> ;
+    ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
+    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_0a0e461e> ;
+    lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_645d1366> ;
+    intro:R18_showsActualization <https://sappho-digital.com/actualization/person_ref/bibl_0a0e461e_person_e585b2a779019b7e> .
+
 <https://sappho-digital.com/expression/bibl_11a107f7> a lrmoo:F2_Expression ;
     rdfs:label "Post-Ode, sapphisch"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_11a107f7> ;
@@ -1300,14 +1309,6 @@
     rdfs:label "Interpretation of Saffo Sapfo Zapfo (person) in computergedicht nr. 2"@de ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_0a0e461e_person_e585b2a779019b7e> .
 
-<https://sappho-digital.com/feature/interpretation/bibl_0a0e461e_plot_011312b82eb4fc98> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sapphos Suizid (plot) in computergedicht nr. 2"@de ;
-    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_0a0e461e_plot_011312b82eb4fc98> .
-
-<https://sappho-digital.com/feature/interpretation/bibl_0a0e461e_plot_86a1ad47f8e7fa03> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sappho als große Dichterin (plot) in computergedicht nr. 2"@de ;
-    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_0a0e461e_plot_86a1ad47f8e7fa03> .
-
 <https://sappho-digital.com/feature/interpretation/bibl_0bd2c59f_motif_751896a2b642d52f> a intro:INT_Interpretation ;
     rdfs:label "Interpretation of Fragmenthaftigkeit (motif) in THE MOST BEAUTIFUL"@de ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_0bd2c59f_motif_751896a2b642d52f> .
@@ -1407,10 +1408,6 @@
 <https://sappho-digital.com/feature/interpretation/bibl_1585db9d_place_c7da5f2e77438154> a intro:INT_Interpretation ;
     rdfs:label "Interpretation of Leukasfelsen (place) in Dies Buch gehört dem König"@de ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_1585db9d_place_c7da5f2e77438154> .
-
-<https://sappho-digital.com/feature/interpretation/bibl_1585db9d_plot_011312b82eb4fc98> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sapphos Suizid (plot) in Dies Buch gehört dem König"@de ;
-    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_1585db9d_plot_011312b82eb4fc98> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_1585db9d_topic_f6d80c8d012ca95d> a intro:INT_Interpretation ;
     rdfs:label "Interpretation of Suizid (topic) in Dies Buch gehört dem König"@de ;
@@ -3869,7 +3866,7 @@
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_632dac82_plot_0a6119efed4bdf7d> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_632dac82_plot_3b2a78ce1bd49c2f> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf die Sappho-Phaon-Legende (plot) in Sapho. Ein Melodrama"@de ;
+    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf die Sappho-Phaon-Legende (Dekonstruktion) (plot) in Sapho. Ein Melodrama"@de ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_632dac82_plot_3b2a78ce1bd49c2f> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_632dac82_plot_42557e8d70c24751> a intro:INT_Interpretation ;
@@ -4829,7 +4826,7 @@
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_8665dcc5_plot_414bc4680cad7ddc> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_8665dcc5_plot_47b732cf0edd2f7e> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sapphos Suizid (plot) in Eine Aegyptische Königstochter. Historischer Roman. Erster Band"@de ;
+    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sapphos Suizid (Ablehnung) (plot) in Eine Aegyptische Königstochter. Historischer Roman. Erster Band"@de ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_8665dcc5_plot_47b732cf0edd2f7e> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_8665dcc5_plot_7bd4c599c42360db> a intro:INT_Interpretation ;
@@ -4853,7 +4850,7 @@
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_8665dcc5_plot_9b9d5a40ffdaaaba> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_8665dcc5_plot_cce03921076cb7bf> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sappho als homoerotisch Begehrende (plot) in Eine Aegyptische Königstochter. Historischer Roman. Erster Band"@de ;
+    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sappho als homoerotisch Begehrende (Ablehnung) (plot) in Eine Aegyptische Königstochter. Historischer Roman. Erster Band"@de ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_8665dcc5_plot_cce03921076cb7bf> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_8665dcc5_plot_d761685e20e4c05d> a intro:INT_Interpretation ;
@@ -4865,7 +4862,7 @@
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_8665dcc5_plot_efe620bf3882fa2f> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_8665dcc5_plot_f69b5676eae739bc> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf die Sappho-Phaon-Legende (plot) in Eine Aegyptische Königstochter. Historischer Roman. Erster Band"@de ;
+    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf die Sappho-Phaon-Legende (Ablehnung) (plot) in Eine Aegyptische Königstochter. Historischer Roman. Erster Band"@de ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_8665dcc5_plot_f69b5676eae739bc> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_8665dcc5_topic_0424470816a8c5ac> a intro:INT_Interpretation ;
@@ -6509,7 +6506,7 @@
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_b0693a0e_plot_1d09led62af39159> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_b0693a0e_plot_3b2a78ce1bd49c2f> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf die Sappho-Phaon-Legende (plot) in Faon, Nireus, hernach Saffo, zuletzt noch Anakreon"@de ;
+    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf die Sappho-Phaon-Legende (Dekonstruktion) (plot) in Faon, Nireus, hernach Saffo, zuletzt noch Anakreon"@de ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_b0693a0e_plot_3b2a78ce1bd49c2f> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_b0693a0e_plot_42557e8d70c24751> a intro:INT_Interpretation ;
@@ -6886,26 +6883,6 @@
 <https://sappho-digital.com/feature/interpretation/bibl_b705febf_person_f9d48292bc61bb67> a intro:INT_Interpretation ;
     rdfs:label "Interpretation of Eros (person) in SAPPHO »und dass ich dich lieben werde …«. Erinnerungen der Poetin und ihrer Hetären"@de ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_b705febf_person_f9d48292bc61bb67> .
-
-<https://sappho-digital.com/feature/interpretation/bibl_b705febf_plot_08ad0013a591aa17> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation of Charaxos-Stoff mit Fokus auf Charaxos als Mundschenk (plot) in SAPPHO »und dass ich dich lieben werde …«. Erinnerungen der Poetin und ihrer Hetären"@de ;
-    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_b705febf_plot_08ad0013a591aa17> .
-
-<https://sappho-digital.com/feature/interpretation/bibl_b705febf_plot_43b59f052f3dc73e> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sappho als homoerotisch Begehrende (plot) in SAPPHO »und dass ich dich lieben werde …«. Erinnerungen der Poetin und ihrer Hetären"@de ;
-    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_b705febf_plot_43b59f052f3dc73e> .
-
-<https://sappho-digital.com/feature/interpretation/bibl_b705febf_plot_dedcc9b1e7fb8e79> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sapphos Mädchenkreis (plot) in SAPPHO »und dass ich dich lieben werde …«. Erinnerungen der Poetin und ihrer Hetären"@de ;
-    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_b705febf_plot_dedcc9b1e7fb8e79> .
-
-<https://sappho-digital.com/feature/interpretation/bibl_b705febf_plot_efe620bf3882fa2f> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sappho als Mutter von Kleis (plot) in SAPPHO »und dass ich dich lieben werde …«. Erinnerungen der Poetin und ihrer Hetären"@de ;
-    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_b705febf_plot_efe620bf3882fa2f> .
-
-<https://sappho-digital.com/feature/interpretation/bibl_b705febf_plot_fd168d9b2224361d> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sappho als Dichterin (plot) in SAPPHO »und dass ich dich lieben werde …«. Erinnerungen der Poetin und ihrer Hetären"@de ;
-    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_b705febf_plot_fd168d9b2224361d> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_b8a3a15a_motif_24f6269abdf1c989> a intro:INT_Interpretation ;
     rdfs:label "Interpretation of Erinnerung (motif) in An diesem Morgen war"@de ;
@@ -11111,10 +11088,6 @@
     rdfs:label "Interpretation of Atthis (person) in Expression of Fragment 49 Voigt"@de ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_sappho_49_person_fe179d791732151d> .
 
-<https://sappho-digital.com/feature/interpretation/bibl_sappho_49_plot_43b59f052f3dc73e> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sappho als homoerotisch Begehrende (plot) in Expression of Fragment 49 Voigt"@de ;
-    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_sappho_49_plot_43b59f052f3dc73e> .
-
 <https://sappho-digital.com/feature/interpretation/bibl_sappho_49_topic_a10417e468b798b0> a intro:INT_Interpretation ;
     rdfs:label "Interpretation of Liebe (topic) in Expression of Fragment 49 Voigt"@de ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_sappho_49_topic_a10417e468b798b0> .
@@ -13272,11 +13245,6 @@
     ecrm:P1i_identifies <https://sappho-digital.com/feature/plot/plot_011312b82eb4fc98> ;
     ecrm:P2_has_type <https://sappho-digital.com/id_type/sappho-digital> .
 
-<https://sappho-digital.com/identifier/plot_08ad0013a591aa17> a ecrm:E42_Identifier ;
-    rdfs:label "plot_08ad0013a591aa17"@en ;
-    ecrm:P1i_identifies <https://sappho-digital.com/feature/plot/plot_08ad0013a591aa17> ;
-    ecrm:P2_has_type <https://sappho-digital.com/id_type/sappho-digital> .
-
 <https://sappho-digital.com/identifier/plot_0a6119efed4bdf7d> a ecrm:E42_Identifier ;
     rdfs:label "plot_0a6119efed4bdf7d"@en ;
     ecrm:P1i_identifies <https://sappho-digital.com/feature/plot/plot_0a6119efed4bdf7d> ;
@@ -14438,16 +14406,6 @@
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_0a0e461e_person_e585b2a779019b7e> ;
     intro:R21_identifies <https://sappho-digital.com/actualization/person_ref/bibl_0a0e461e_person_e585b2a779019b7e> .
 
-<https://sappho-digital.com/actualization/interpretation/bibl_0a0e461e_plot_011312b82eb4fc98> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sapphos Suizid (plot) in computergedicht nr. 2"@de ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_0a0e461e_plot_011312b82eb4fc98> ;
-    intro:R21_identifies <https://sappho-digital.com/actualization/plot/bibl_0a0e461e_plot_011312b82eb4fc98> .
-
-<https://sappho-digital.com/actualization/interpretation/bibl_0a0e461e_plot_86a1ad47f8e7fa03> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sappho als große Dichterin (plot) in computergedicht nr. 2"@de ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_0a0e461e_plot_86a1ad47f8e7fa03> ;
-    intro:R21_identifies <https://sappho-digital.com/actualization/plot/bibl_0a0e461e_plot_86a1ad47f8e7fa03> .
-
 <https://sappho-digital.com/actualization/interpretation/bibl_0bd2c59f_motif_751896a2b642d52f> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Interpretation of Fragmenthaftigkeit (motif) in THE MOST BEAUTIFUL"@de ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_0bd2c59f_motif_751896a2b642d52f> ;
@@ -14572,11 +14530,6 @@
     rdfs:label "Interpretation of Leukasfelsen (place) in Dies Buch gehört dem König"@de ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_1585db9d_place_c7da5f2e77438154> ;
     intro:R21_identifies <https://sappho-digital.com/actualization/place_ref/bibl_1585db9d_place_c7da5f2e77438154> .
-
-<https://sappho-digital.com/actualization/interpretation/bibl_1585db9d_plot_011312b82eb4fc98> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sapphos Suizid (plot) in Dies Buch gehört dem König"@de ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_1585db9d_plot_011312b82eb4fc98> ;
-    intro:R21_identifies <https://sappho-digital.com/actualization/plot/bibl_1585db9d_plot_011312b82eb4fc98> .
 
 <https://sappho-digital.com/actualization/interpretation/bibl_1585db9d_topic_f6d80c8d012ca95d> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Interpretation of Suizid (topic) in Dies Buch gehört dem König"@de ;
@@ -17649,7 +17602,7 @@
     intro:R21_identifies <https://sappho-digital.com/actualization/plot/bibl_632dac82_plot_0a6119efed4bdf7d> .
 
 <https://sappho-digital.com/actualization/interpretation/bibl_632dac82_plot_3b2a78ce1bd49c2f> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf die Sappho-Phaon-Legende (plot) in Sapho. Ein Melodrama"@de ;
+    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf die Sappho-Phaon-Legende (Dekonstruktion) (plot) in Sapho. Ein Melodrama"@de ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_632dac82_plot_3b2a78ce1bd49c2f> ;
     intro:R21_identifies <https://sappho-digital.com/actualization/plot/bibl_632dac82_plot_3b2a78ce1bd49c2f> .
 
@@ -18849,7 +18802,7 @@
     intro:R21_identifies <https://sappho-digital.com/actualization/plot/bibl_8665dcc5_plot_414bc4680cad7ddc> .
 
 <https://sappho-digital.com/actualization/interpretation/bibl_8665dcc5_plot_47b732cf0edd2f7e> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sapphos Suizid (plot) in Eine Aegyptische Königstochter. Historischer Roman. Erster Band"@de ;
+    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sapphos Suizid (Ablehnung) (plot) in Eine Aegyptische Königstochter. Historischer Roman. Erster Band"@de ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_8665dcc5_plot_47b732cf0edd2f7e> ;
     intro:R21_identifies <https://sappho-digital.com/actualization/plot/bibl_8665dcc5_plot_47b732cf0edd2f7e> .
 
@@ -18879,7 +18832,7 @@
     intro:R21_identifies <https://sappho-digital.com/actualization/plot/bibl_8665dcc5_plot_9b9d5a40ffdaaaba> .
 
 <https://sappho-digital.com/actualization/interpretation/bibl_8665dcc5_plot_cce03921076cb7bf> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sappho als homoerotisch Begehrende (plot) in Eine Aegyptische Königstochter. Historischer Roman. Erster Band"@de ;
+    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sappho als homoerotisch Begehrende (Ablehnung) (plot) in Eine Aegyptische Königstochter. Historischer Roman. Erster Band"@de ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_8665dcc5_plot_cce03921076cb7bf> ;
     intro:R21_identifies <https://sappho-digital.com/actualization/plot/bibl_8665dcc5_plot_cce03921076cb7bf> .
 
@@ -18894,7 +18847,7 @@
     intro:R21_identifies <https://sappho-digital.com/actualization/plot/bibl_8665dcc5_plot_efe620bf3882fa2f> .
 
 <https://sappho-digital.com/actualization/interpretation/bibl_8665dcc5_plot_f69b5676eae739bc> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf die Sappho-Phaon-Legende (plot) in Eine Aegyptische Königstochter. Historischer Roman. Erster Band"@de ;
+    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf die Sappho-Phaon-Legende (Ablehnung) (plot) in Eine Aegyptische Königstochter. Historischer Roman. Erster Band"@de ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_8665dcc5_plot_f69b5676eae739bc> ;
     intro:R21_identifies <https://sappho-digital.com/actualization/plot/bibl_8665dcc5_plot_f69b5676eae739bc> .
 
@@ -20949,7 +20902,7 @@
     intro:R21_identifies <https://sappho-digital.com/actualization/plot/bibl_b0693a0e_plot_1d09led62af39159> .
 
 <https://sappho-digital.com/actualization/interpretation/bibl_b0693a0e_plot_3b2a78ce1bd49c2f> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf die Sappho-Phaon-Legende (plot) in Faon, Nireus, hernach Saffo, zuletzt noch Anakreon"@de ;
+    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf die Sappho-Phaon-Legende (Dekonstruktion) (plot) in Faon, Nireus, hernach Saffo, zuletzt noch Anakreon"@de ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_b0693a0e_plot_3b2a78ce1bd49c2f> ;
     intro:R21_identifies <https://sappho-digital.com/actualization/plot/bibl_b0693a0e_plot_3b2a78ce1bd49c2f> .
 
@@ -21418,31 +21371,6 @@
     rdfs:label "Interpretation of Eros (person) in SAPPHO »und dass ich dich lieben werde …«. Erinnerungen der Poetin und ihrer Hetären"@de ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_b705febf_person_f9d48292bc61bb67> ;
     intro:R21_identifies <https://sappho-digital.com/actualization/person_ref/bibl_b705febf_person_f9d48292bc61bb67> .
-
-<https://sappho-digital.com/actualization/interpretation/bibl_b705febf_plot_08ad0013a591aa17> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation of Charaxos-Stoff mit Fokus auf Charaxos als Mundschenk (plot) in SAPPHO »und dass ich dich lieben werde …«. Erinnerungen der Poetin und ihrer Hetären"@de ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_b705febf_plot_08ad0013a591aa17> ;
-    intro:R21_identifies <https://sappho-digital.com/actualization/plot/bibl_b705febf_plot_08ad0013a591aa17> .
-
-<https://sappho-digital.com/actualization/interpretation/bibl_b705febf_plot_43b59f052f3dc73e> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sappho als homoerotisch Begehrende (plot) in SAPPHO »und dass ich dich lieben werde …«. Erinnerungen der Poetin und ihrer Hetären"@de ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_b705febf_plot_43b59f052f3dc73e> ;
-    intro:R21_identifies <https://sappho-digital.com/actualization/plot/bibl_b705febf_plot_43b59f052f3dc73e> .
-
-<https://sappho-digital.com/actualization/interpretation/bibl_b705febf_plot_dedcc9b1e7fb8e79> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sapphos Mädchenkreis (plot) in SAPPHO »und dass ich dich lieben werde …«. Erinnerungen der Poetin und ihrer Hetären"@de ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_b705febf_plot_dedcc9b1e7fb8e79> ;
-    intro:R21_identifies <https://sappho-digital.com/actualization/plot/bibl_b705febf_plot_dedcc9b1e7fb8e79> .
-
-<https://sappho-digital.com/actualization/interpretation/bibl_b705febf_plot_efe620bf3882fa2f> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sappho als Mutter von Kleis (plot) in SAPPHO »und dass ich dich lieben werde …«. Erinnerungen der Poetin und ihrer Hetären"@de ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_b705febf_plot_efe620bf3882fa2f> ;
-    intro:R21_identifies <https://sappho-digital.com/actualization/plot/bibl_b705febf_plot_efe620bf3882fa2f> .
-
-<https://sappho-digital.com/actualization/interpretation/bibl_b705febf_plot_fd168d9b2224361d> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sappho als Dichterin (plot) in SAPPHO »und dass ich dich lieben werde …«. Erinnerungen der Poetin und ihrer Hetären"@de ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_b705febf_plot_fd168d9b2224361d> ;
-    intro:R21_identifies <https://sappho-digital.com/actualization/plot/bibl_b705febf_plot_fd168d9b2224361d> .
 
 <https://sappho-digital.com/actualization/interpretation/bibl_b8a3a15a_motif_24f6269abdf1c989> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Interpretation of Erinnerung (motif) in An diesem Morgen war"@de ;
@@ -26699,11 +26627,6 @@
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_sappho_49_person_fe179d791732151d> ;
     intro:R21_identifies <https://sappho-digital.com/actualization/person_ref/bibl_sappho_49_person_fe179d791732151d> .
 
-<https://sappho-digital.com/actualization/interpretation/bibl_sappho_49_plot_43b59f052f3dc73e> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation of Sappho-Stoff mit Fokus auf Sappho als homoerotisch Begehrende (plot) in Expression of Fragment 49 Voigt"@de ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_sappho_49_plot_43b59f052f3dc73e> ;
-    intro:R21_identifies <https://sappho-digital.com/actualization/plot/bibl_sappho_49_plot_43b59f052f3dc73e> .
-
 <https://sappho-digital.com/actualization/interpretation/bibl_sappho_49_topic_a10417e468b798b0> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Interpretation of Liebe (topic) in Expression of Fragment 49 Voigt"@de ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_sappho_49_topic_a10417e468b798b0> ;
@@ -28434,11 +28357,6 @@
     rdfs:label "Reference to Delos (place)"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/place_ref/bibl_4e970562_place_fb64d1e49976fb8c>,
         <https://sappho-digital.com/actualization/place_ref/bibl_sappho_44a_place_fb64d1e49976fb8c> .
-
-<https://sappho-digital.com/feature/plot/plot_08ad0013a591aa17> a intro:INT_Plot ;
-    rdfs:label "Plot: Charaxos-Stoff mit Fokus auf Charaxos als Mundschenk"@de ;
-    skos:exactMatch <https://w3id.org/sappho-digital/vocab/plot_08ad0013a591aa17> ;
-    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/plot/bibl_b705febf_plot_08ad0013a591aa17> .
 
 <https://sappho-digital.com/feature/plot/plot_0b99wedh4a136n57> a intro:INT_Plot ;
     rdfs:label "Plot: Sappho-Stoff mit Fokus auf die verheiratete Sappho"@de ;
@@ -38189,29 +38107,11 @@
     intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_0491bde2> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_0491bde2_plot_86a1ad47f8e7fa03> .
 
-<https://sappho-digital.com/actualization/plot/bibl_0a0e461e_plot_011312b82eb4fc98> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Sappho-Stoff mit Fokus auf Sapphos Suizid (plot) in computergedicht nr. 2"@de ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/plot/plot_011312b82eb4fc98> ;
-    intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_0a0e461e> ;
-    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_0a0e461e_plot_011312b82eb4fc98> .
-
-<https://sappho-digital.com/actualization/plot/bibl_0a0e461e_plot_86a1ad47f8e7fa03> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Sappho-Stoff mit Fokus auf Sappho als große Dichterin (plot) in computergedicht nr. 2"@de ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/plot/plot_86a1ad47f8e7fa03> ;
-    intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_0a0e461e> ;
-    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_0a0e461e_plot_86a1ad47f8e7fa03> .
-
 <https://sappho-digital.com/actualization/plot/bibl_0bd2c59f_plot_43b59f052f3dc73e> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Sappho-Stoff mit Fokus auf Sappho als homoerotisch Begehrende (plot) in THE MOST BEAUTIFUL"@de ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/plot/plot_43b59f052f3dc73e> ;
     intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_0bd2c59f> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_0bd2c59f_plot_43b59f052f3dc73e> .
-
-<https://sappho-digital.com/actualization/plot/bibl_1585db9d_plot_011312b82eb4fc98> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Sappho-Stoff mit Fokus auf Sapphos Suizid (plot) in Dies Buch gehört dem König"@de ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/plot/plot_011312b82eb4fc98> ;
-    intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_1585db9d> ;
-    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_1585db9d_plot_011312b82eb4fc98> .
 
 <https://sappho-digital.com/actualization/plot/bibl_19d5a7ab_plot_1bd6cf31c44d00e5> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Sappho-Stoff mit Fokus auf Sappho als Lehrerin (plot) in Erinna an Sappho"@de ;
@@ -38622,7 +38522,7 @@
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_632dac82_plot_0a6119efed4bdf7d> .
 
 <https://sappho-digital.com/actualization/plot/bibl_632dac82_plot_3b2a78ce1bd49c2f> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Sappho-Stoff mit Fokus auf die Sappho-Phaon-Legende (plot) in Sapho. Ein Melodrama"@de ;
+    rdfs:label "Sappho-Stoff mit Fokus auf die Sappho-Phaon-Legende (Dekonstruktion) (plot) in Sapho. Ein Melodrama"@de ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/plot/plot_3b2a78ce1bd49c2f> ;
     intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_632dac82> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_632dac82_plot_3b2a78ce1bd49c2f> .
@@ -38790,7 +38690,7 @@
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_8665dcc5_plot_414bc4680cad7ddc> .
 
 <https://sappho-digital.com/actualization/plot/bibl_8665dcc5_plot_47b732cf0edd2f7e> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Sappho-Stoff mit Fokus auf Sapphos Suizid (plot) in Eine Aegyptische Königstochter. Historischer Roman. Erster Band"@de ;
+    rdfs:label "Sappho-Stoff mit Fokus auf Sapphos Suizid (Ablehnung) (plot) in Eine Aegyptische Königstochter. Historischer Roman. Erster Band"@de ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/plot/plot_47b732cf0edd2f7e> ;
     intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_8665dcc5> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_8665dcc5_plot_47b732cf0edd2f7e> .
@@ -38826,7 +38726,7 @@
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_8665dcc5_plot_9b9d5a40ffdaaaba> .
 
 <https://sappho-digital.com/actualization/plot/bibl_8665dcc5_plot_cce03921076cb7bf> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Sappho-Stoff mit Fokus auf Sappho als homoerotisch Begehrende (plot) in Eine Aegyptische Königstochter. Historischer Roman. Erster Band"@de ;
+    rdfs:label "Sappho-Stoff mit Fokus auf Sappho als homoerotisch Begehrende (Ablehnung) (plot) in Eine Aegyptische Königstochter. Historischer Roman. Erster Band"@de ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/plot/plot_cce03921076cb7bf> ;
     intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_8665dcc5> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_8665dcc5_plot_cce03921076cb7bf> .
@@ -38844,7 +38744,7 @@
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_8665dcc5_plot_efe620bf3882fa2f> .
 
 <https://sappho-digital.com/actualization/plot/bibl_8665dcc5_plot_f69b5676eae739bc> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Sappho-Stoff mit Fokus auf die Sappho-Phaon-Legende (plot) in Eine Aegyptische Königstochter. Historischer Roman. Erster Band"@de ;
+    rdfs:label "Sappho-Stoff mit Fokus auf die Sappho-Phaon-Legende (Ablehnung) (plot) in Eine Aegyptische Königstochter. Historischer Roman. Erster Band"@de ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/plot/plot_f69b5676eae739bc> ;
     intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_8665dcc5> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_8665dcc5_plot_f69b5676eae739bc> .
@@ -39108,7 +39008,7 @@
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_b0693a0e_plot_1d09led62af39159> .
 
 <https://sappho-digital.com/actualization/plot/bibl_b0693a0e_plot_3b2a78ce1bd49c2f> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Sappho-Stoff mit Fokus auf die Sappho-Phaon-Legende (plot) in Faon, Nireus, hernach Saffo, zuletzt noch Anakreon"@de ;
+    rdfs:label "Sappho-Stoff mit Fokus auf die Sappho-Phaon-Legende (Dekonstruktion) (plot) in Faon, Nireus, hernach Saffo, zuletzt noch Anakreon"@de ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/plot/plot_3b2a78ce1bd49c2f> ;
     intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_b0693a0e> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_b0693a0e_plot_3b2a78ce1bd49c2f> .
@@ -39152,36 +39052,6 @@
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/plot/plot_ebb7046704a8c30c> ;
     intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_b53a5020> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_b53a5020_plot_ebb7046704a8c30c> .
-
-<https://sappho-digital.com/actualization/plot/bibl_b705febf_plot_08ad0013a591aa17> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Charaxos-Stoff mit Fokus auf Charaxos als Mundschenk (plot) in SAPPHO »und dass ich dich lieben werde …«. Erinnerungen der Poetin und ihrer Hetären"@de ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/plot/plot_08ad0013a591aa17> ;
-    intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_b705febf> ;
-    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_b705febf_plot_08ad0013a591aa17> .
-
-<https://sappho-digital.com/actualization/plot/bibl_b705febf_plot_43b59f052f3dc73e> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Sappho-Stoff mit Fokus auf Sappho als homoerotisch Begehrende (plot) in SAPPHO »und dass ich dich lieben werde …«. Erinnerungen der Poetin und ihrer Hetären"@de ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/plot/plot_43b59f052f3dc73e> ;
-    intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_b705febf> ;
-    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_b705febf_plot_43b59f052f3dc73e> .
-
-<https://sappho-digital.com/actualization/plot/bibl_b705febf_plot_dedcc9b1e7fb8e79> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Sappho-Stoff mit Fokus auf Sapphos Mädchenkreis (plot) in SAPPHO »und dass ich dich lieben werde …«. Erinnerungen der Poetin und ihrer Hetären"@de ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/plot/plot_dedcc9b1e7fb8e79> ;
-    intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_b705febf> ;
-    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_b705febf_plot_dedcc9b1e7fb8e79> .
-
-<https://sappho-digital.com/actualization/plot/bibl_b705febf_plot_efe620bf3882fa2f> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Sappho-Stoff mit Fokus auf Sappho als Mutter von Kleis (plot) in SAPPHO »und dass ich dich lieben werde …«. Erinnerungen der Poetin und ihrer Hetären"@de ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/plot/plot_efe620bf3882fa2f> ;
-    intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_b705febf> ;
-    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_b705febf_plot_efe620bf3882fa2f> .
-
-<https://sappho-digital.com/actualization/plot/bibl_b705febf_plot_fd168d9b2224361d> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Sappho-Stoff mit Fokus auf Sappho als Dichterin (plot) in SAPPHO »und dass ich dich lieben werde …«. Erinnerungen der Poetin und ihrer Hetären"@de ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/plot/plot_fd168d9b2224361d> ;
-    intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_b705febf> ;
-    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_b705febf_plot_fd168d9b2224361d> .
 
 <https://sappho-digital.com/actualization/plot/bibl_b8a3a15a_plot_fd168d9b2224361d> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Sappho-Stoff mit Fokus auf Sappho als Dichterin (plot) in An diesem Morgen war"@de ;
@@ -39602,12 +39472,6 @@
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/plot/plot_531e3c7365ed869a> ;
     intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_sappho_33> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_sappho_33_plot_531e3c7365ed869a> .
-
-<https://sappho-digital.com/actualization/plot/bibl_sappho_49_plot_43b59f052f3dc73e> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Sappho-Stoff mit Fokus auf Sappho als homoerotisch Begehrende (plot) in Expression of Fragment 49 Voigt"@de ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/plot/plot_43b59f052f3dc73e> ;
-    intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_sappho_49> ;
-    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_sappho_49_plot_43b59f052f3dc73e> .
 
 <https://sappho-digital.com/actualization/plot/bibl_sappho_58_plot_7088a192832d9d0c> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Sappho-Stoff mit Fokus auf die alternde Sappho (plot) in Expression of Fragment 58 Voigt"@de ;
@@ -41062,17 +40926,6 @@
     intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_a0bace6b> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_a0bace6b_work_dd5a96c631b854f4> .
 
-<https://sappho-digital.com/expression/bibl_0a0e461e> a lrmoo:F2_Expression ;
-    rdfs:label "computergedicht nr. 2"@de ;
-    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_0a0e461e> ;
-    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_0a0e461e> ;
-    ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
-    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_0a0e461e> ;
-    lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_645d1366> ;
-    intro:R18_showsActualization <https://sappho-digital.com/actualization/person_ref/bibl_0a0e461e_person_e585b2a779019b7e>,
-        <https://sappho-digital.com/actualization/plot/bibl_0a0e461e_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_0a0e461e_plot_86a1ad47f8e7fa03> .
-
 <https://sappho-digital.com/expression/bibl_295bbaf8> a lrmoo:F2_Expression ;
     rdfs:label "Sappho an Eranna"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_295bbaf8> ;
@@ -41325,6 +41178,18 @@
     intro:R18_showsActualization <https://sappho-digital.com/actualization/motif/bibl_sappho_48_motif_2d730412302b3df0>,
         <https://sappho-digital.com/actualization/motif/bibl_sappho_48_motif_64a381d1facbb9aa>,
         <https://sappho-digital.com/actualization/motif/bibl_sappho_48_motif_736eb7ef6202472f> .
+
+<https://sappho-digital.com/expression/bibl_sappho_49> a lrmoo:F2_Expression ;
+    rdfs:label "Expression of Fragment 49 Voigt"@en ;
+    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_sappho_49> ;
+    ecrm:P165_incorporates <https://sappho-digital.com/fragment/bibl_sappho_49> ;
+    ecrm:P2_has_type <https://sappho-digital.com/genre/lyrik> ;
+    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_sappho_49> ;
+    lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/sappho_bagordo> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q119288897> ;
+    intro:R18_showsActualization <https://sappho-digital.com/actualization/character/bibl_sappho_49_character_person_fe179d791732151d>,
+        <https://sappho-digital.com/actualization/person_ref/bibl_sappho_49_person_fe179d791732151d>,
+        <https://sappho-digital.com/actualization/topic/bibl_sappho_49_topic_a10417e468b798b0> .
 
 <https://sappho-digital.com/expression/bibl_sappho_56> a lrmoo:F2_Expression ;
     rdfs:label "Expression of Fragment 56 Voigt"@en ;
@@ -47441,6 +47306,23 @@
         <https://sappho-digital.com/textpassage/textpassage_a3ebb012> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_f4da59f4_work_da4bf9fda473cc89> .
 
+<https://sappho-digital.com/expression/bibl_1585db9d> a lrmoo:F2_Expression ;
+    rdfs:label "Dies Buch gehört dem König"@de ;
+    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_1585db9d> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_1585db9d> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/4353041-2>,
+        <https://sappho-digital.com/identifier/Q105721918>,
+        <https://sappho-digital.com/identifier/bibl_1585db9d> ;
+    ecrm:P2_has_type <https://sappho-digital.com/genre/Drama> ;
+    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_1585db9d> ;
+    lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_1585db9d> ;
+    owl:sameAs <https://d-nb.info/gnd/4353041-2>,
+        <https://www.wikidata.org/entity/Q105721918> ;
+    intro:R18_showsActualization <https://sappho-digital.com/actualization/person_ref/bibl_1585db9d_person_c408a1bcd63c420f>,
+        <https://sappho-digital.com/actualization/person_ref/bibl_1585db9d_person_e585b2a779019b7e>,
+        <https://sappho-digital.com/actualization/place_ref/bibl_1585db9d_place_c7da5f2e77438154>,
+        <https://sappho-digital.com/actualization/topic/bibl_1585db9d_topic_f6d80c8d012ca95d> .
+
 <https://sappho-digital.com/expression/bibl_e9d96eef> a lrmoo:F2_Expression ;
     rdfs:label "Aufnahmen: Sappho"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_e9d96eef> ;
@@ -47645,19 +47527,6 @@
         <https://sappho-digital.com/actualization/character/bibl_sappho_29_character_person_c4b1fa4084e429c3>,
         <https://sappho-digital.com/actualization/person_ref/bibl_sappho_29_person_86ef94ea68ce0fe0>,
         <https://sappho-digital.com/actualization/person_ref/bibl_sappho_29_person_c4b1fa4084e429c3> .
-
-<https://sappho-digital.com/expression/bibl_sappho_49> a lrmoo:F2_Expression ;
-    rdfs:label "Expression of Fragment 49 Voigt"@en ;
-    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_sappho_49> ;
-    ecrm:P165_incorporates <https://sappho-digital.com/fragment/bibl_sappho_49> ;
-    ecrm:P2_has_type <https://sappho-digital.com/genre/lyrik> ;
-    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_sappho_49> ;
-    lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/sappho_bagordo> ;
-    owl:sameAs <http://www.wikidata.org/entity/Q119288897> ;
-    intro:R18_showsActualization <https://sappho-digital.com/actualization/character/bibl_sappho_49_character_person_fe179d791732151d>,
-        <https://sappho-digital.com/actualization/person_ref/bibl_sappho_49_person_fe179d791732151d>,
-        <https://sappho-digital.com/actualization/plot/bibl_sappho_49_plot_43b59f052f3dc73e>,
-        <https://sappho-digital.com/actualization/topic/bibl_sappho_49_topic_a10417e468b798b0> .
 
 <https://sappho-digital.com/expression/bibl_sappho_54> a lrmoo:F2_Expression ;
     rdfs:label "Expression of Fragment 54 Voigt"@en ;
@@ -48395,24 +48264,6 @@
         <https://sappho-digital.com/actualization/motif/bibl_0f7a6b8d_motif_78fe5e7fce1afcba>,
         <https://sappho-digital.com/actualization/motif/bibl_0f7a6b8d_motif_7b4f6bd41d20b520>,
         <https://sappho-digital.com/actualization/motif/bibl_0f7a6b8d_motif_ee611d65b870ad00> .
-
-<https://sappho-digital.com/expression/bibl_1585db9d> a lrmoo:F2_Expression ;
-    rdfs:label "Dies Buch gehört dem König"@de ;
-    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_1585db9d> ;
-    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_1585db9d> ;
-    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/4353041-2>,
-        <https://sappho-digital.com/identifier/Q105721918>,
-        <https://sappho-digital.com/identifier/bibl_1585db9d> ;
-    ecrm:P2_has_type <https://sappho-digital.com/genre/Drama> ;
-    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_1585db9d> ;
-    lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_1585db9d> ;
-    owl:sameAs <https://d-nb.info/gnd/4353041-2>,
-        <https://www.wikidata.org/entity/Q105721918> ;
-    intro:R18_showsActualization <https://sappho-digital.com/actualization/person_ref/bibl_1585db9d_person_c408a1bcd63c420f>,
-        <https://sappho-digital.com/actualization/person_ref/bibl_1585db9d_person_e585b2a779019b7e>,
-        <https://sappho-digital.com/actualization/place_ref/bibl_1585db9d_place_c7da5f2e77438154>,
-        <https://sappho-digital.com/actualization/plot/bibl_1585db9d_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/topic/bibl_1585db9d_topic_f6d80c8d012ca95d> .
 
 <https://sappho-digital.com/expression/bibl_7dffe8b1> a lrmoo:F2_Expression ;
     rdfs:label "An die Dichterinnen"@de ;
@@ -50648,6 +50499,18 @@
         <https://sappho-digital.com/actualization/plot/bibl_sappho_21351_9-12_21376r_1-8_plot_7088a192832d9d0c>,
         <https://sappho-digital.com/actualization/plot/bibl_sappho_58_plot_7088a192832d9d0c> .
 
+<https://sappho-digital.com/feature/plot/plot_efe620bf3882fa2f> a intro:INT_Plot ;
+    rdfs:label "Plot: Sappho-Stoff mit Fokus auf Sappho als Mutter von Kleis"@de ;
+    skos:exactMatch <https://w3id.org/sappho-digital/vocab/plot_efe620bf3882fa2f> ;
+    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/plot/bibl_458b7c88_plot_efe620bf3882fa2f>,
+        <https://sappho-digital.com/actualization/plot/bibl_4e970562_plot_efe620bf3882fa2f>,
+        <https://sappho-digital.com/actualization/plot/bibl_69a9167e_plot_efe620bf3882fa2f>,
+        <https://sappho-digital.com/actualization/plot/bibl_8665dcc5_plot_efe620bf3882fa2f>,
+        <https://sappho-digital.com/actualization/plot/bibl_e745799e_plot_efe620bf3882fa2f>,
+        <https://sappho-digital.com/actualization/plot/bibl_ebc1bb1f_plot_efe620bf3882fa2f>,
+        <https://sappho-digital.com/actualization/plot/bibl_sappho_132_plot_efe620bf3882fa2f>,
+        <https://sappho-digital.com/actualization/plot/bibl_sappho_98_plot_efe620bf3882fa2f> .
+
 <https://sappho-digital.com/feature/topic/topic_f83ec0822d1cce6e> a intro:INT_Topic ;
     rdfs:label "Topic: Dichtkunst von Frauen"@de ;
     skos:exactMatch <https://w3id.org/sappho-digital/vocab/topic_f83ec0822d1cce6e> ;
@@ -50915,19 +50778,6 @@
         <https://sappho-digital.com/actualization/motif/bibl_sappho_73_motif_c2ec495b51738811>,
         <https://sappho-digital.com/actualization/motif/bibl_sappho_95_motif_c2ec495b51738811>,
         <https://sappho-digital.com/actualization/motif/bibl_sappho_96_motif_c2ec495b51738811> .
-
-<https://sappho-digital.com/feature/plot/plot_efe620bf3882fa2f> a intro:INT_Plot ;
-    rdfs:label "Plot: Sappho-Stoff mit Fokus auf Sappho als Mutter von Kleis"@de ;
-    skos:exactMatch <https://w3id.org/sappho-digital/vocab/plot_efe620bf3882fa2f> ;
-    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/plot/bibl_458b7c88_plot_efe620bf3882fa2f>,
-        <https://sappho-digital.com/actualization/plot/bibl_4e970562_plot_efe620bf3882fa2f>,
-        <https://sappho-digital.com/actualization/plot/bibl_69a9167e_plot_efe620bf3882fa2f>,
-        <https://sappho-digital.com/actualization/plot/bibl_8665dcc5_plot_efe620bf3882fa2f>,
-        <https://sappho-digital.com/actualization/plot/bibl_b705febf_plot_efe620bf3882fa2f>,
-        <https://sappho-digital.com/actualization/plot/bibl_e745799e_plot_efe620bf3882fa2f>,
-        <https://sappho-digital.com/actualization/plot/bibl_ebc1bb1f_plot_efe620bf3882fa2f>,
-        <https://sappho-digital.com/actualization/plot/bibl_sappho_132_plot_efe620bf3882fa2f>,
-        <https://sappho-digital.com/actualization/plot/bibl_sappho_98_plot_efe620bf3882fa2f> .
 
 <https://sappho-digital.com/feature/topic/topic_1de543cc588d6ee3> a intro:INT_Topic ;
     rdfs:label "Topic: Geschlechterrollen"@de ;
@@ -51371,6 +51221,36 @@
         <https://sappho-digital.com/actualization/place_ref/bibl_b0693a0e_place_c7da5f2e77438154>,
         <https://sappho-digital.com/actualization/place_ref/bibl_e745799e_place_c7da5f2e77438154> .
 
+<https://sappho-digital.com/feature/plot/plot_43b59f052f3dc73e> a intro:INT_Plot ;
+    rdfs:label "Plot: Sappho-Stoff mit Fokus auf Sappho als homoerotisch Begehrende"@de ;
+    skos:exactMatch <https://w3id.org/sappho-digital/vocab/plot_43b59f052f3dc73e> ;
+    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/plot/bibl_0bd2c59f_plot_43b59f052f3dc73e>,
+        <https://sappho-digital.com/actualization/plot/bibl_339f7bbc_plot_43b59f052f3dc73e>,
+        <https://sappho-digital.com/actualization/plot/bibl_4e970562_plot_43b59f052f3dc73e>,
+        <https://sappho-digital.com/actualization/plot/bibl_5283cfa8_plot_43b59f052f3dc73e>,
+        <https://sappho-digital.com/actualization/plot/bibl_5ae4b5fe_plot_43b59f052f3dc73e>,
+        <https://sappho-digital.com/actualization/plot/bibl_69a9167e_plot_43b59f052f3dc73e>,
+        <https://sappho-digital.com/actualization/plot/bibl_a0bace6b_plot_43b59f052f3dc73e>,
+        <https://sappho-digital.com/actualization/plot/bibl_a53d809b_plot_43b59f052f3dc73e>,
+        <https://sappho-digital.com/actualization/plot/bibl_e2546c7f_plot_43b59f052f3dc73e>,
+        <https://sappho-digital.com/actualization/plot/bibl_sappho_16_plot_43b59f052f3dc73e>,
+        <https://sappho-digital.com/actualization/plot/bibl_sappho_1_plot_43b59f052f3dc73e> .
+
+<https://sappho-digital.com/feature/plot/plot_dedcc9b1e7fb8e79> a intro:INT_Plot ;
+    rdfs:label "Plot: Sappho-Stoff mit Fokus auf Sapphos Mädchenkreis"@de ;
+    skos:exactMatch <https://w3id.org/sappho-digital/vocab/plot_dedcc9b1e7fb8e79> ;
+    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/plot/bibl_00e9aff1_plot_dedcc9b1e7fb8e79>,
+        <https://sappho-digital.com/actualization/plot/bibl_19d5a7ab_plot_dedcc9b1e7fb8e79>,
+        <https://sappho-digital.com/actualization/plot/bibl_407a0d29_plot_dedcc9b1e7fb8e79>,
+        <https://sappho-digital.com/actualization/plot/bibl_4e970562_plot_dedcc9b1e7fb8e79>,
+        <https://sappho-digital.com/actualization/plot/bibl_8fc572e2_plot_dedcc9b1e7fb8e79>,
+        <https://sappho-digital.com/actualization/plot/bibl_936bf0a5_plot_dedcc9b1e7fb8e79>,
+        <https://sappho-digital.com/actualization/plot/bibl_b53a5020_plot_dedcc9b1e7fb8e79>,
+        <https://sappho-digital.com/actualization/plot/bibl_e58bccae_plot_dedcc9b1e7fb8e79>,
+        <https://sappho-digital.com/actualization/plot/bibl_e745799e_plot_dedcc9b1e7fb8e79>,
+        <https://sappho-digital.com/actualization/plot/bibl_sappho_150_plot_dedcc9b1e7fb8e79>,
+        <https://sappho-digital.com/actualization/plot/bibl_sappho_58_plot_dedcc9b1e7fb8e79> .
+
 <https://sappho-digital.com/person/person_4054b50081c54a12> a ecrm:E21_Person ;
     rdfs:label "Charis"@en ;
     ecrm:P67i_is_referred_to_by <https://sappho-digital.com/actualization/person_ref/bibl_0434022c_person_4054b50081c54a12>,
@@ -51662,22 +51542,6 @@
         <https://sappho-digital.com/actualization/place_ref/bibl_f4da59f4_place_21104b06fd2e1311>,
         <https://sappho-digital.com/actualization/place_ref/bibl_sappho_98_place_21104b06fd2e1311> .
 
-<https://sappho-digital.com/feature/plot/plot_dedcc9b1e7fb8e79> a intro:INT_Plot ;
-    rdfs:label "Plot: Sappho-Stoff mit Fokus auf Sapphos Mädchenkreis"@de ;
-    skos:exactMatch <https://w3id.org/sappho-digital/vocab/plot_dedcc9b1e7fb8e79> ;
-    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/plot/bibl_00e9aff1_plot_dedcc9b1e7fb8e79>,
-        <https://sappho-digital.com/actualization/plot/bibl_19d5a7ab_plot_dedcc9b1e7fb8e79>,
-        <https://sappho-digital.com/actualization/plot/bibl_407a0d29_plot_dedcc9b1e7fb8e79>,
-        <https://sappho-digital.com/actualization/plot/bibl_4e970562_plot_dedcc9b1e7fb8e79>,
-        <https://sappho-digital.com/actualization/plot/bibl_8fc572e2_plot_dedcc9b1e7fb8e79>,
-        <https://sappho-digital.com/actualization/plot/bibl_936bf0a5_plot_dedcc9b1e7fb8e79>,
-        <https://sappho-digital.com/actualization/plot/bibl_b53a5020_plot_dedcc9b1e7fb8e79>,
-        <https://sappho-digital.com/actualization/plot/bibl_b705febf_plot_dedcc9b1e7fb8e79>,
-        <https://sappho-digital.com/actualization/plot/bibl_e58bccae_plot_dedcc9b1e7fb8e79>,
-        <https://sappho-digital.com/actualization/plot/bibl_e745799e_plot_dedcc9b1e7fb8e79>,
-        <https://sappho-digital.com/actualization/plot/bibl_sappho_150_plot_dedcc9b1e7fb8e79>,
-        <https://sappho-digital.com/actualization/plot/bibl_sappho_58_plot_dedcc9b1e7fb8e79> .
-
 <https://sappho-digital.com/feature/topic/topic_91fbce010840c414> a intro:INT_Topic ;
     rdfs:label "Topic: Dichtkunst"@de ;
     skos:exactMatch <https://w3id.org/sappho-digital/vocab/topic_91fbce010840c414> ;
@@ -51948,23 +51812,6 @@
         <https://sappho-digital.com/actualization/person_ref/bibl_sappho_117_person_05e200db9312b803>,
         <https://sappho-digital.com/actualization/person_ref/bibl_sappho_141_person_05e200db9312b803>,
         <https://sappho-digital.com/actualization/person_ref/bibl_sappho_30_person_05e200db9312b803> .
-
-<https://sappho-digital.com/feature/plot/plot_43b59f052f3dc73e> a intro:INT_Plot ;
-    rdfs:label "Plot: Sappho-Stoff mit Fokus auf Sappho als homoerotisch Begehrende"@de ;
-    skos:exactMatch <https://w3id.org/sappho-digital/vocab/plot_43b59f052f3dc73e> ;
-    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/plot/bibl_0bd2c59f_plot_43b59f052f3dc73e>,
-        <https://sappho-digital.com/actualization/plot/bibl_339f7bbc_plot_43b59f052f3dc73e>,
-        <https://sappho-digital.com/actualization/plot/bibl_4e970562_plot_43b59f052f3dc73e>,
-        <https://sappho-digital.com/actualization/plot/bibl_5283cfa8_plot_43b59f052f3dc73e>,
-        <https://sappho-digital.com/actualization/plot/bibl_5ae4b5fe_plot_43b59f052f3dc73e>,
-        <https://sappho-digital.com/actualization/plot/bibl_69a9167e_plot_43b59f052f3dc73e>,
-        <https://sappho-digital.com/actualization/plot/bibl_a0bace6b_plot_43b59f052f3dc73e>,
-        <https://sappho-digital.com/actualization/plot/bibl_a53d809b_plot_43b59f052f3dc73e>,
-        <https://sappho-digital.com/actualization/plot/bibl_b705febf_plot_43b59f052f3dc73e>,
-        <https://sappho-digital.com/actualization/plot/bibl_e2546c7f_plot_43b59f052f3dc73e>,
-        <https://sappho-digital.com/actualization/plot/bibl_sappho_16_plot_43b59f052f3dc73e>,
-        <https://sappho-digital.com/actualization/plot/bibl_sappho_1_plot_43b59f052f3dc73e>,
-        <https://sappho-digital.com/actualization/plot/bibl_sappho_49_plot_43b59f052f3dc73e> .
 
 <https://sappho-digital.com/feature/plot/plot_531e3c7365ed869a> a intro:INT_Plot ;
     rdfs:label "Plot: Sappho-Stoff mit Fokus auf Sappho als Aphrodite-Verehrerin"@de ;
@@ -52328,6 +52175,33 @@
         <https://sappho-digital.com/actualization/work_ref/bibl_78d95d8c_work_bd94b08706bbf1d8> ;
     intro:R30_hasTextPassage <https://sappho-digital.com/textpassage/textpassage_8aa7dbc7> .
 
+<https://sappho-digital.com/expression/bibl_b705febf> a lrmoo:F2_Expression ;
+    rdfs:label "SAPPHO »und dass ich dich lieben werde …«. Erinnerungen der Poetin und ihrer Hetären"@de ;
+    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_b705febf> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/Q120165385>,
+        <https://sappho-digital.com/identifier/bibl_b705febf> ;
+    ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
+    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_b705febf> ;
+    lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_b705febf> ;
+    owl:sameAs <https://www.wikidata.org/entity/Q120165385> ;
+    intro:R18_showsActualization <https://sappho-digital.com/actualization/character/bibl_b705febf_character_person_2603b095dc14c9fd>,
+        <https://sappho-digital.com/actualization/character/bibl_b705febf_character_person_278199322209770d>,
+        <https://sappho-digital.com/actualization/character/bibl_b705febf_character_person_4fa8ba6e36329b8d>,
+        <https://sappho-digital.com/actualization/character/bibl_b705febf_character_person_55cb3a6f391d86db>,
+        <https://sappho-digital.com/actualization/character/bibl_b705febf_character_person_a2f67175618331bf>,
+        <https://sappho-digital.com/actualization/character/bibl_b705febf_character_person_b793a3807d130de0>,
+        <https://sappho-digital.com/actualization/character/bibl_b705febf_character_person_e585b2a779019b7e>,
+        <https://sappho-digital.com/actualization/person_ref/bibl_b705febf_person_2603b095dc14c9fd>,
+        <https://sappho-digital.com/actualization/person_ref/bibl_b705febf_person_278199322209770d>,
+        <https://sappho-digital.com/actualization/person_ref/bibl_b705febf_person_4fa8ba6e36329b8d>,
+        <https://sappho-digital.com/actualization/person_ref/bibl_b705febf_person_55cb3a6f391d86db>,
+        <https://sappho-digital.com/actualization/person_ref/bibl_b705febf_person_669b106539453871>,
+        <https://sappho-digital.com/actualization/person_ref/bibl_b705febf_person_a2f67175618331bf>,
+        <https://sappho-digital.com/actualization/person_ref/bibl_b705febf_person_a92154dba89f764f>,
+        <https://sappho-digital.com/actualization/person_ref/bibl_b705febf_person_b793a3807d130de0>,
+        <https://sappho-digital.com/actualization/person_ref/bibl_b705febf_person_e585b2a779019b7e>,
+        <https://sappho-digital.com/actualization/person_ref/bibl_b705febf_person_f9d48292bc61bb67> .
+
 <https://sappho-digital.com/feature/motif/motif_a93562355b8f336c> a intro:INT_Motif ;
     rdfs:label "Motif: Vogel"@de ;
     skos:exactMatch <https://w3id.org/sappho-digital/vocab/motif_a93562355b8f336c> ;
@@ -52367,6 +52241,26 @@
         <https://sappho-digital.com/actualization/plot/bibl_d85ade6a_plot_6ec13f66820264d7>,
         <https://sappho-digital.com/actualization/plot/bibl_e745799e_plot_6ec13f66820264d7>,
         <https://sappho-digital.com/actualization/plot/bibl_ec11b447_plot_6ec13f66820264d7> .
+
+<https://sappho-digital.com/feature/plot/plot_fd168d9b2224361d> a intro:INT_Plot ;
+    rdfs:label "Plot: Sappho-Stoff mit Fokus auf Sappho als Dichterin"@de ;
+    skos:exactMatch <https://w3id.org/sappho-digital/vocab/plot_fd168d9b2224361d> ;
+    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/plot/bibl_19d5a7ab_plot_fd168d9b2224361d>,
+        <https://sappho-digital.com/actualization/plot/bibl_2660d82e_plot_fd168d9b2224361d>,
+        <https://sappho-digital.com/actualization/plot/bibl_3759bef5_plot_fd168d9b2224361d>,
+        <https://sappho-digital.com/actualization/plot/bibl_39b012ab_plot_fd168d9b2224361d>,
+        <https://sappho-digital.com/actualization/plot/bibl_5ca5f0b6_plot_fd168d9b2224361d>,
+        <https://sappho-digital.com/actualization/plot/bibl_684109f1_plot_fd168d9b2224361d>,
+        <https://sappho-digital.com/actualization/plot/bibl_843e4821_plot_fd168d9b2224361d>,
+        <https://sappho-digital.com/actualization/plot/bibl_8df69e81_plot_fd168d9b2224361d>,
+        <https://sappho-digital.com/actualization/plot/bibl_a0bace6b_plot_fd168d9b2224361d>,
+        <https://sappho-digital.com/actualization/plot/bibl_a53d809b_plot_fd168d9b2224361d>,
+        <https://sappho-digital.com/actualization/plot/bibl_a88a263f_plot_fd168d9b2224361d>,
+        <https://sappho-digital.com/actualization/plot/bibl_b8a3a15a_plot_fd168d9b2224361d>,
+        <https://sappho-digital.com/actualization/plot/bibl_db8dfab9_plot_fd168d9b2224361d>,
+        <https://sappho-digital.com/actualization/plot/bibl_e58bccae_plot_fd168d9b2224361d>,
+        <https://sappho-digital.com/actualization/plot/bibl_efcd32b0_plot_fd168d9b2224361d>,
+        <https://sappho-digital.com/actualization/plot/bibl_sappho_160_plot_fd168d9b2224361d> .
 
 <https://sappho-digital.com/expression/bibl_9ade79f7> a lrmoo:F2_Expression ;
     rdfs:label "Sapho an Amor"@de ;
@@ -52547,27 +52441,6 @@
         <https://sappho-digital.com/actualization/motif/bibl_ec11b447_motif_f4fe687d6a816b49>,
         <https://sappho-digital.com/actualization/motif/bibl_f8609041_motif_f4fe687d6a816b49>,
         <https://sappho-digital.com/actualization/motif/bibl_sappho_168b_motif_f4fe687d6a816b49> .
-
-<https://sappho-digital.com/feature/plot/plot_fd168d9b2224361d> a intro:INT_Plot ;
-    rdfs:label "Plot: Sappho-Stoff mit Fokus auf Sappho als Dichterin"@de ;
-    skos:exactMatch <https://w3id.org/sappho-digital/vocab/plot_fd168d9b2224361d> ;
-    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/plot/bibl_19d5a7ab_plot_fd168d9b2224361d>,
-        <https://sappho-digital.com/actualization/plot/bibl_2660d82e_plot_fd168d9b2224361d>,
-        <https://sappho-digital.com/actualization/plot/bibl_3759bef5_plot_fd168d9b2224361d>,
-        <https://sappho-digital.com/actualization/plot/bibl_39b012ab_plot_fd168d9b2224361d>,
-        <https://sappho-digital.com/actualization/plot/bibl_5ca5f0b6_plot_fd168d9b2224361d>,
-        <https://sappho-digital.com/actualization/plot/bibl_684109f1_plot_fd168d9b2224361d>,
-        <https://sappho-digital.com/actualization/plot/bibl_843e4821_plot_fd168d9b2224361d>,
-        <https://sappho-digital.com/actualization/plot/bibl_8df69e81_plot_fd168d9b2224361d>,
-        <https://sappho-digital.com/actualization/plot/bibl_a0bace6b_plot_fd168d9b2224361d>,
-        <https://sappho-digital.com/actualization/plot/bibl_a53d809b_plot_fd168d9b2224361d>,
-        <https://sappho-digital.com/actualization/plot/bibl_a88a263f_plot_fd168d9b2224361d>,
-        <https://sappho-digital.com/actualization/plot/bibl_b705febf_plot_fd168d9b2224361d>,
-        <https://sappho-digital.com/actualization/plot/bibl_b8a3a15a_plot_fd168d9b2224361d>,
-        <https://sappho-digital.com/actualization/plot/bibl_db8dfab9_plot_fd168d9b2224361d>,
-        <https://sappho-digital.com/actualization/plot/bibl_e58bccae_plot_fd168d9b2224361d>,
-        <https://sappho-digital.com/actualization/plot/bibl_efcd32b0_plot_fd168d9b2224361d>,
-        <https://sappho-digital.com/actualization/plot/bibl_sappho_160_plot_fd168d9b2224361d> .
 
 <https://sappho-digital.com/person/person_fe179d791732151d> a ecrm:E21_Person ;
     rdfs:label "Atthis"@en ;
@@ -52914,38 +52787,6 @@
         <https://sappho-digital.com/actualization/plot/bibl_0491bde2_plot_531e3c7365ed869a>,
         <https://sappho-digital.com/actualization/plot/bibl_0491bde2_plot_86a1ad47f8e7fa03>,
         <https://sappho-digital.com/actualization/topic/bibl_0491bde2_topic_216c06ff845256fe> .
-
-<https://sappho-digital.com/expression/bibl_b705febf> a lrmoo:F2_Expression ;
-    rdfs:label "SAPPHO »und dass ich dich lieben werde …«. Erinnerungen der Poetin und ihrer Hetären"@de ;
-    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_b705febf> ;
-    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/Q120165385>,
-        <https://sappho-digital.com/identifier/bibl_b705febf> ;
-    ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
-    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_b705febf> ;
-    lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_b705febf> ;
-    owl:sameAs <https://www.wikidata.org/entity/Q120165385> ;
-    intro:R18_showsActualization <https://sappho-digital.com/actualization/character/bibl_b705febf_character_person_2603b095dc14c9fd>,
-        <https://sappho-digital.com/actualization/character/bibl_b705febf_character_person_278199322209770d>,
-        <https://sappho-digital.com/actualization/character/bibl_b705febf_character_person_4fa8ba6e36329b8d>,
-        <https://sappho-digital.com/actualization/character/bibl_b705febf_character_person_55cb3a6f391d86db>,
-        <https://sappho-digital.com/actualization/character/bibl_b705febf_character_person_a2f67175618331bf>,
-        <https://sappho-digital.com/actualization/character/bibl_b705febf_character_person_b793a3807d130de0>,
-        <https://sappho-digital.com/actualization/character/bibl_b705febf_character_person_e585b2a779019b7e>,
-        <https://sappho-digital.com/actualization/person_ref/bibl_b705febf_person_2603b095dc14c9fd>,
-        <https://sappho-digital.com/actualization/person_ref/bibl_b705febf_person_278199322209770d>,
-        <https://sappho-digital.com/actualization/person_ref/bibl_b705febf_person_4fa8ba6e36329b8d>,
-        <https://sappho-digital.com/actualization/person_ref/bibl_b705febf_person_55cb3a6f391d86db>,
-        <https://sappho-digital.com/actualization/person_ref/bibl_b705febf_person_669b106539453871>,
-        <https://sappho-digital.com/actualization/person_ref/bibl_b705febf_person_a2f67175618331bf>,
-        <https://sappho-digital.com/actualization/person_ref/bibl_b705febf_person_a92154dba89f764f>,
-        <https://sappho-digital.com/actualization/person_ref/bibl_b705febf_person_b793a3807d130de0>,
-        <https://sappho-digital.com/actualization/person_ref/bibl_b705febf_person_e585b2a779019b7e>,
-        <https://sappho-digital.com/actualization/person_ref/bibl_b705febf_person_f9d48292bc61bb67>,
-        <https://sappho-digital.com/actualization/plot/bibl_b705febf_plot_08ad0013a591aa17>,
-        <https://sappho-digital.com/actualization/plot/bibl_b705febf_plot_43b59f052f3dc73e>,
-        <https://sappho-digital.com/actualization/plot/bibl_b705febf_plot_dedcc9b1e7fb8e79>,
-        <https://sappho-digital.com/actualization/plot/bibl_b705febf_plot_efe620bf3882fa2f>,
-        <https://sappho-digital.com/actualization/plot/bibl_b705febf_plot_fd168d9b2224361d> .
 
 <https://sappho-digital.com/expression/bibl_c908fde2> a lrmoo:F2_Expression ;
     rdfs:label "Lob der Dichterinnen"@de ;
@@ -53691,6 +53532,35 @@
         <https://sappho-digital.com/actualization/motif/bibl_sappho_34_motif_ee611d65b870ad00>,
         <https://sappho-digital.com/actualization/motif/bibl_sappho_96_motif_ee611d65b870ad00> .
 
+<https://sappho-digital.com/feature/plot/plot_011312b82eb4fc98> a intro:INT_Plot ;
+    rdfs:label "Plot: Sappho-Stoff mit Fokus auf Sapphos Suizid"@de ;
+    skos:exactMatch <https://w3id.org/sappho-digital/vocab/plot_011312b82eb4fc98> ;
+    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/plot/bibl_00e9aff1_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_0434022c_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_31f96313_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_3759bef5_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_3761b97f_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_4110fba1_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_4422d6d6_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_5aa55e45_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_5f1d7d40_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_63209746_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_632dac82_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_69a9167e_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_69eddc38_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_8819a3b3_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_8df69e81_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_8fc572e2_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_926d0a7c_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_b0693a0e_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_ba71b2e5_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_cbfea792_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_d85ade6a_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_e2546c7f_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_e58bccae_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_e745799e_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_ec11b447_plot_011312b82eb4fc98> .
+
 <https://sappho-digital.com/expression/bibl_a53d809b> a lrmoo:F2_Expression ;
     rdfs:label "Sappho und alle die danach kamen"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_a53d809b> ;
@@ -53942,38 +53812,6 @@
         <https://sappho-digital.com/actualization/character/bibl_sappho_44_character_person_40792a88ba634e66>,
         <https://sappho-digital.com/actualization/character/bibl_sappho_56_character_person_40792a88ba634e66>,
         <https://sappho-digital.com/actualization/character/bibl_sappho_58_character_person_40792a88ba634e66> .
-
-<https://sappho-digital.com/feature/plot/plot_011312b82eb4fc98> a intro:INT_Plot ;
-    rdfs:label "Plot: Sappho-Stoff mit Fokus auf Sapphos Suizid"@de,
-        "Plot: Sappho-Stoff mit Fokus auf Sapphos Suizid (Dekonstruktion)"@de ;
-    skos:exactMatch <https://w3id.org/sappho-digital/vocab/plot_011312b82eb4fc98> ;
-    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/plot/bibl_00e9aff1_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_0434022c_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_0a0e461e_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_1585db9d_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_31f96313_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_3759bef5_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_3761b97f_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_4110fba1_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_4422d6d6_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_5aa55e45_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_5f1d7d40_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_63209746_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_632dac82_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_69a9167e_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_69eddc38_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_8819a3b3_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_8df69e81_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_8fc572e2_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_926d0a7c_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_b0693a0e_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_ba71b2e5_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_cbfea792_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_d85ade6a_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_e2546c7f_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_e58bccae_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_e745799e_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_ec11b447_plot_011312b82eb4fc98> .
 
 <https://sappho-digital.com/feature/topic/topic_ccb502909ffa7cd8> a intro:INT_Topic ;
     rdfs:label "Topic: Unglückliche Liebe"@de ;
@@ -54454,6 +54292,44 @@
         <https://sappho-digital.com/actualization/topic/bibl_2660d82e_topic_b0049a9652bca00f>,
         <https://sappho-digital.com/actualization/topic/bibl_2660d82e_topic_d8a87ac0faded437> .
 
+<https://sappho-digital.com/feature/plot/plot_86a1ad47f8e7fa03> a intro:INT_Plot ;
+    rdfs:label "Plot: Sappho-Stoff mit Fokus auf Sappho als große Dichterin"@de ;
+    skos:exactMatch <https://w3id.org/sappho-digital/vocab/plot_86a1ad47f8e7fa03> ;
+    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/plot/bibl_0491bde2_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_2838b3d9_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_29dac241_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_31f96313_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_3d6a534d_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_4110fba1_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_458b7c88_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_4e970562_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_56775306_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_5f1d7d40_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_63209746_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_632dac82_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_69a9167e_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_69eddc38_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_7dffe8b1_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_8665dcc5_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_8ab38a85_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_8ebf0c28_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_8fc572e2_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_936bf0a5_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_97722fa3_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_9ef5617d_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_a5889140_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_b0693a0e_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_b53a5020_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_ba71b2e5_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_c908fde2_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_cbfea792_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_d85ade6a_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_e745799e_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_ebc1bb1f_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_ec11b447_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_f5e2fa88_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_fa4c6f94_plot_86a1ad47f8e7fa03> .
+
 <https://sappho-digital.com/expression/bibl_a0bace6b> a lrmoo:F2_Expression ;
     rdfs:label "Die Frau im Brunnen. Roman"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_a0bace6b> ;
@@ -54545,45 +54421,6 @@
         <https://sappho-digital.com/actualization/topic/bibl_ec11b447_topic_f6d80c8d012ca95d>,
         <https://sappho-digital.com/actualization/work_ref/bibl_ec11b447_work_0b367126b900439f> ;
     intro:R30_hasTextPassage <https://sappho-digital.com/textpassage/textpassage_0b3967ce> .
-
-<https://sappho-digital.com/feature/plot/plot_86a1ad47f8e7fa03> a intro:INT_Plot ;
-    rdfs:label "Plot: Sappho-Stoff mit Fokus auf Sappho als große Dichterin"@de ;
-    skos:exactMatch <https://w3id.org/sappho-digital/vocab/plot_86a1ad47f8e7fa03> ;
-    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/plot/bibl_0491bde2_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_0a0e461e_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_2838b3d9_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_29dac241_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_31f96313_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_3d6a534d_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_4110fba1_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_458b7c88_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_4e970562_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_56775306_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_5f1d7d40_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_63209746_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_632dac82_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_69a9167e_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_69eddc38_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_7dffe8b1_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_8665dcc5_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_8ab38a85_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_8ebf0c28_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_8fc572e2_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_936bf0a5_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_97722fa3_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_9ef5617d_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_a5889140_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_b0693a0e_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_b53a5020_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_ba71b2e5_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_c908fde2_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_cbfea792_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_d85ade6a_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_e745799e_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_ebc1bb1f_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_ec11b447_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_f5e2fa88_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_fa4c6f94_plot_86a1ad47f8e7fa03> .
 
 <https://sappho-digital.com/expression/bibl_19d5a7ab> a lrmoo:F2_Expression ;
     rdfs:label "Erinna an Sappho"@de ;
@@ -56494,7 +56331,6 @@
         <https://sappho-digital.com/identifier/place_fb64d1e49976fb8c>,
         <https://sappho-digital.com/identifier/place_ff6c437a4ca1c9b1>,
         <https://sappho-digital.com/identifier/plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/identifier/plot_08ad0013a591aa17>,
         <https://sappho-digital.com/identifier/plot_0a6119efed4bdf7d>,
         <https://sappho-digital.com/identifier/plot_0b092ed64a936159>,
         <https://sappho-digital.com/identifier/plot_0b99wedh4a136n57>,
