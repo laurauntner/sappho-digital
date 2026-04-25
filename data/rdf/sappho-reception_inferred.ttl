@@ -314236,6 +314236,14 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                                            owl:Thing .
 
 
+###  https://sappho-digital.com/place/place_98b13b5x
+<https://sappho-digital.com/place/place_98b13b5x> rdf:type owl:NamedIndividual ,
+                                                           ecrm:E1_CRM_Entity ,
+                                                           ecrm:E53_Place ,
+                                                           <http://org.semanticweb.owlapi/error#Error1> ,
+                                                           owl:Thing .
+
+
 ###  https://sappho-digital.com/place/place_98c3bc28
 <https://sappho-digital.com/place/place_98c3bc28> rdf:type owl:NamedIndividual ,
                                                            ecrm:E1_CRM_Entity ,
@@ -318111,17 +318119,6 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                                                    owl:Thing .
 
 
-###  https://sappho-digital.com/publisher/publisher_7b364dff
-<https://sappho-digital.com/publisher/publisher_7b364dff> rdf:type owl:NamedIndividual ,
-                                                                   ecrm:E39_Actor ,
-                                                                   ecrm:E74_Group ,
-                                                                   <http://org.semanticweb.owlapi/error#Error2> ,
-                                                                   <http://org.semanticweb.owlapi/error#Error3> ,
-                                                                   <http://org.semanticweb.owlapi/error#Error4> ,
-                                                                   <http://org.semanticweb.owlapi/error#Error5> ,
-                                                                   owl:Thing .
-
-
 ###  https://sappho-digital.com/publisher/publisher_7b402267
 <https://sappho-digital.com/publisher/publisher_7b402267> rdf:type owl:NamedIndividual ,
                                                                    ecrm:E39_Actor ,
@@ -318254,30 +318251,8 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                                                    owl:Thing .
 
 
-###  https://sappho-digital.com/publisher/publisher_86fd64f6
-<https://sappho-digital.com/publisher/publisher_86fd64f6> rdf:type owl:NamedIndividual ,
-                                                                   ecrm:E39_Actor ,
-                                                                   ecrm:E74_Group ,
-                                                                   <http://org.semanticweb.owlapi/error#Error2> ,
-                                                                   <http://org.semanticweb.owlapi/error#Error3> ,
-                                                                   <http://org.semanticweb.owlapi/error#Error4> ,
-                                                                   <http://org.semanticweb.owlapi/error#Error5> ,
-                                                                   owl:Thing .
-
-
 ###  https://sappho-digital.com/publisher/publisher_87308a85
 <https://sappho-digital.com/publisher/publisher_87308a85> rdf:type owl:NamedIndividual ,
-                                                                   ecrm:E39_Actor ,
-                                                                   ecrm:E74_Group ,
-                                                                   <http://org.semanticweb.owlapi/error#Error2> ,
-                                                                   <http://org.semanticweb.owlapi/error#Error3> ,
-                                                                   <http://org.semanticweb.owlapi/error#Error4> ,
-                                                                   <http://org.semanticweb.owlapi/error#Error5> ,
-                                                                   owl:Thing .
-
-
-###  https://sappho-digital.com/publisher/publisher_87c29e77
-<https://sappho-digital.com/publisher/publisher_87c29e77> rdf:type owl:NamedIndividual ,
                                                                    ecrm:E39_Actor ,
                                                                    ecrm:E74_Group ,
                                                                    <http://org.semanticweb.owlapi/error#Error2> ,
@@ -318452,17 +318427,6 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                                                    owl:Thing .
 
 
-###  https://sappho-digital.com/publisher/publisher_95a221fa
-<https://sappho-digital.com/publisher/publisher_95a221fa> rdf:type owl:NamedIndividual ,
-                                                                   ecrm:E39_Actor ,
-                                                                   ecrm:E74_Group ,
-                                                                   <http://org.semanticweb.owlapi/error#Error2> ,
-                                                                   <http://org.semanticweb.owlapi/error#Error3> ,
-                                                                   <http://org.semanticweb.owlapi/error#Error4> ,
-                                                                   <http://org.semanticweb.owlapi/error#Error5> ,
-                                                                   owl:Thing .
-
-
 ###  https://sappho-digital.com/publisher/publisher_95e290fb
 <https://sappho-digital.com/publisher/publisher_95e290fb> rdf:type owl:NamedIndividual ,
                                                                    ecrm:E39_Actor ,
@@ -318584,17 +318548,6 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                                                    owl:Thing .
 
 
-###  https://sappho-digital.com/publisher/publisher_a163ee88
-<https://sappho-digital.com/publisher/publisher_a163ee88> rdf:type owl:NamedIndividual ,
-                                                                   ecrm:E39_Actor ,
-                                                                   ecrm:E74_Group ,
-                                                                   <http://org.semanticweb.owlapi/error#Error2> ,
-                                                                   <http://org.semanticweb.owlapi/error#Error3> ,
-                                                                   <http://org.semanticweb.owlapi/error#Error4> ,
-                                                                   <http://org.semanticweb.owlapi/error#Error5> ,
-                                                                   owl:Thing .
-
-
 ###  https://sappho-digital.com/publisher/publisher_a277906d
 <https://sappho-digital.com/publisher/publisher_a277906d> rdf:type owl:NamedIndividual ,
                                                                    ecrm:E39_Actor ,
@@ -318608,17 +318561,6 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
 
 ###  https://sappho-digital.com/publisher/publisher_a2cb3e64
 <https://sappho-digital.com/publisher/publisher_a2cb3e64> rdf:type owl:NamedIndividual ,
-                                                                   ecrm:E39_Actor ,
-                                                                   ecrm:E74_Group ,
-                                                                   <http://org.semanticweb.owlapi/error#Error2> ,
-                                                                   <http://org.semanticweb.owlapi/error#Error3> ,
-                                                                   <http://org.semanticweb.owlapi/error#Error4> ,
-                                                                   <http://org.semanticweb.owlapi/error#Error5> ,
-                                                                   owl:Thing .
-
-
-###  https://sappho-digital.com/publisher/publisher_a3306f3f
-<https://sappho-digital.com/publisher/publisher_a3306f3f> rdf:type owl:NamedIndividual ,
                                                                    ecrm:E39_Actor ,
                                                                    ecrm:E74_Group ,
                                                                    <http://org.semanticweb.owlapi/error#Error2> ,
@@ -320016,17 +319958,6 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
 
 ###  https://sappho-digital.com/publisher/publisher_j86126fl
 <https://sappho-digital.com/publisher/publisher_j86126fl> rdf:type owl:NamedIndividual ,
-                                                                   ecrm:E39_Actor ,
-                                                                   ecrm:E74_Group ,
-                                                                   <http://org.semanticweb.owlapi/error#Error2> ,
-                                                                   <http://org.semanticweb.owlapi/error#Error3> ,
-                                                                   <http://org.semanticweb.owlapi/error#Error4> ,
-                                                                   <http://org.semanticweb.owlapi/error#Error5> ,
-                                                                   owl:Thing .
-
-
-###  https://sappho-digital.com/publisher/publisher_mg4958r1
-<https://sappho-digital.com/publisher/publisher_mg4958r1> rdf:type owl:NamedIndividual ,
                                                                    ecrm:E39_Actor ,
                                                                    ecrm:E74_Group ,
                                                                    <http://org.semanticweb.owlapi/error#Error2> ,
@@ -421168,6 +421099,17 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                                       owl:Thing .
 
 
+###  https://www.wikidata.org/entity/Q1175841
+<https://www.wikidata.org/entity/Q1175841> rdf:type owl:NamedIndividual ,
+                                                    ecrm:E39_Actor ,
+                                                    ecrm:E74_Group ,
+                                                    <http://org.semanticweb.owlapi/error#Error2> ,
+                                                    <http://org.semanticweb.owlapi/error#Error3> ,
+                                                    <http://org.semanticweb.owlapi/error#Error4> ,
+                                                    <http://org.semanticweb.owlapi/error#Error5> ,
+                                                    owl:Thing .
+
+
 ###  https://www.wikidata.org/entity/Q118669868
 <https://www.wikidata.org/entity/Q118669868> rdf:type owl:NamedIndividual ,
                                                       ecrm:E39_Actor ,
@@ -421831,6 +421773,17 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                                      owl:Thing .
 
 
+###  https://www.wikidata.org/entity/Q1281837
+<https://www.wikidata.org/entity/Q1281837> rdf:type owl:NamedIndividual ,
+                                                    ecrm:E39_Actor ,
+                                                    ecrm:E74_Group ,
+                                                    <http://org.semanticweb.owlapi/error#Error2> ,
+                                                    <http://org.semanticweb.owlapi/error#Error3> ,
+                                                    <http://org.semanticweb.owlapi/error#Error4> ,
+                                                    <http://org.semanticweb.owlapi/error#Error5> ,
+                                                    owl:Thing .
+
+
 ###  https://www.wikidata.org/entity/Q1285297
 <https://www.wikidata.org/entity/Q1285297> rdf:type owl:NamedIndividual ,
                                                     ecrm:E39_Actor ,
@@ -422046,6 +421999,17 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                                       owl:Thing .
 
 
+###  https://www.wikidata.org/entity/Q131865912
+<https://www.wikidata.org/entity/Q131865912> rdf:type owl:NamedIndividual ,
+                                                      ecrm:E39_Actor ,
+                                                      ecrm:E74_Group ,
+                                                      <http://org.semanticweb.owlapi/error#Error2> ,
+                                                      <http://org.semanticweb.owlapi/error#Error3> ,
+                                                      <http://org.semanticweb.owlapi/error#Error4> ,
+                                                      <http://org.semanticweb.owlapi/error#Error5> ,
+                                                      owl:Thing .
+
+
 ###  https://www.wikidata.org/entity/Q131866012
 <https://www.wikidata.org/entity/Q131866012> rdf:type owl:NamedIndividual ,
                                                       ecrm:E39_Actor ,
@@ -422199,6 +422163,17 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                                     owl:Thing .
 
 
+###  https://www.wikidata.org/entity/Q134900964
+<https://www.wikidata.org/entity/Q134900964> rdf:type owl:NamedIndividual ,
+                                                      ecrm:E39_Actor ,
+                                                      ecrm:E74_Group ,
+                                                      <http://org.semanticweb.owlapi/error#Error2> ,
+                                                      <http://org.semanticweb.owlapi/error#Error3> ,
+                                                      <http://org.semanticweb.owlapi/error#Error4> ,
+                                                      <http://org.semanticweb.owlapi/error#Error5> ,
+                                                      owl:Thing .
+
+
 ###  https://www.wikidata.org/entity/Q1349981
 <https://www.wikidata.org/entity/Q1349981> rdf:type owl:NamedIndividual ,
                                                     ecrm:E39_Actor ,
@@ -422281,6 +422256,17 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                                   ecrm:E53_Place ,
                                                   <http://org.semanticweb.owlapi/error#Error1> ,
                                                   owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q1367987
+<https://www.wikidata.org/entity/Q1367987> rdf:type owl:NamedIndividual ,
+                                                    ecrm:E39_Actor ,
+                                                    ecrm:E74_Group ,
+                                                    <http://org.semanticweb.owlapi/error#Error2> ,
+                                                    <http://org.semanticweb.owlapi/error#Error3> ,
+                                                    <http://org.semanticweb.owlapi/error#Error4> ,
+                                                    <http://org.semanticweb.owlapi/error#Error5> ,
+                                                    owl:Thing .
 
 
 ###  https://www.wikidata.org/entity/Q136865646
@@ -423531,6 +423517,215 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
 
 ###  https://www.wikidata.org/entity/Q139329220
 <https://www.wikidata.org/entity/Q139329220> rdf:type owl:NamedIndividual ,
+                                                      ecrm:E39_Actor ,
+                                                      ecrm:E74_Group ,
+                                                      <http://org.semanticweb.owlapi/error#Error2> ,
+                                                      <http://org.semanticweb.owlapi/error#Error3> ,
+                                                      <http://org.semanticweb.owlapi/error#Error4> ,
+                                                      <http://org.semanticweb.owlapi/error#Error5> ,
+                                                      owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q139329238
+<https://www.wikidata.org/entity/Q139329238> rdf:type owl:NamedIndividual ,
+                                                      ecrm:E39_Actor ,
+                                                      ecrm:E74_Group ,
+                                                      <http://org.semanticweb.owlapi/error#Error2> ,
+                                                      <http://org.semanticweb.owlapi/error#Error3> ,
+                                                      <http://org.semanticweb.owlapi/error#Error4> ,
+                                                      <http://org.semanticweb.owlapi/error#Error5> ,
+                                                      owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q139329244
+<https://www.wikidata.org/entity/Q139329244> rdf:type owl:NamedIndividual ,
+                                                      ecrm:E39_Actor ,
+                                                      ecrm:E74_Group ,
+                                                      <http://org.semanticweb.owlapi/error#Error2> ,
+                                                      <http://org.semanticweb.owlapi/error#Error3> ,
+                                                      <http://org.semanticweb.owlapi/error#Error4> ,
+                                                      <http://org.semanticweb.owlapi/error#Error5> ,
+                                                      owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q139329253
+<https://www.wikidata.org/entity/Q139329253> rdf:type owl:NamedIndividual ,
+                                                      ecrm:E39_Actor ,
+                                                      ecrm:E74_Group ,
+                                                      <http://org.semanticweb.owlapi/error#Error2> ,
+                                                      <http://org.semanticweb.owlapi/error#Error3> ,
+                                                      <http://org.semanticweb.owlapi/error#Error4> ,
+                                                      <http://org.semanticweb.owlapi/error#Error5> ,
+                                                      owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q139552562
+<https://www.wikidata.org/entity/Q139552562> rdf:type owl:NamedIndividual ,
+                                                      ecrm:E39_Actor ,
+                                                      ecrm:E74_Group ,
+                                                      <http://org.semanticweb.owlapi/error#Error2> ,
+                                                      <http://org.semanticweb.owlapi/error#Error3> ,
+                                                      <http://org.semanticweb.owlapi/error#Error4> ,
+                                                      <http://org.semanticweb.owlapi/error#Error5> ,
+                                                      owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q139552573
+<https://www.wikidata.org/entity/Q139552573> rdf:type owl:NamedIndividual ,
+                                                      ecrm:E39_Actor ,
+                                                      ecrm:E74_Group ,
+                                                      <http://org.semanticweb.owlapi/error#Error2> ,
+                                                      <http://org.semanticweb.owlapi/error#Error3> ,
+                                                      <http://org.semanticweb.owlapi/error#Error4> ,
+                                                      <http://org.semanticweb.owlapi/error#Error5> ,
+                                                      owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q139552762
+<https://www.wikidata.org/entity/Q139552762> rdf:type owl:NamedIndividual ,
+                                                      ecrm:E39_Actor ,
+                                                      ecrm:E74_Group ,
+                                                      <http://org.semanticweb.owlapi/error#Error2> ,
+                                                      <http://org.semanticweb.owlapi/error#Error3> ,
+                                                      <http://org.semanticweb.owlapi/error#Error4> ,
+                                                      <http://org.semanticweb.owlapi/error#Error5> ,
+                                                      owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q139552783
+<https://www.wikidata.org/entity/Q139552783> rdf:type owl:NamedIndividual ,
+                                                      ecrm:E39_Actor ,
+                                                      ecrm:E74_Group ,
+                                                      <http://org.semanticweb.owlapi/error#Error2> ,
+                                                      <http://org.semanticweb.owlapi/error#Error3> ,
+                                                      <http://org.semanticweb.owlapi/error#Error4> ,
+                                                      <http://org.semanticweb.owlapi/error#Error5> ,
+                                                      owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q139552797
+<https://www.wikidata.org/entity/Q139552797> rdf:type owl:NamedIndividual ,
+                                                      ecrm:E39_Actor ,
+                                                      ecrm:E74_Group ,
+                                                      <http://org.semanticweb.owlapi/error#Error2> ,
+                                                      <http://org.semanticweb.owlapi/error#Error3> ,
+                                                      <http://org.semanticweb.owlapi/error#Error4> ,
+                                                      <http://org.semanticweb.owlapi/error#Error5> ,
+                                                      owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q139552862
+<https://www.wikidata.org/entity/Q139552862> rdf:type owl:NamedIndividual ,
+                                                      ecrm:E39_Actor ,
+                                                      ecrm:E74_Group ,
+                                                      <http://org.semanticweb.owlapi/error#Error2> ,
+                                                      <http://org.semanticweb.owlapi/error#Error3> ,
+                                                      <http://org.semanticweb.owlapi/error#Error4> ,
+                                                      <http://org.semanticweb.owlapi/error#Error5> ,
+                                                      owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q139552936
+<https://www.wikidata.org/entity/Q139552936> rdf:type owl:NamedIndividual ,
+                                                      ecrm:E39_Actor ,
+                                                      ecrm:E74_Group ,
+                                                      <http://org.semanticweb.owlapi/error#Error2> ,
+                                                      <http://org.semanticweb.owlapi/error#Error3> ,
+                                                      <http://org.semanticweb.owlapi/error#Error4> ,
+                                                      <http://org.semanticweb.owlapi/error#Error5> ,
+                                                      owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q139553011
+<https://www.wikidata.org/entity/Q139553011> rdf:type owl:NamedIndividual ,
+                                                      ecrm:E39_Actor ,
+                                                      ecrm:E74_Group ,
+                                                      <http://org.semanticweb.owlapi/error#Error2> ,
+                                                      <http://org.semanticweb.owlapi/error#Error3> ,
+                                                      <http://org.semanticweb.owlapi/error#Error4> ,
+                                                      <http://org.semanticweb.owlapi/error#Error5> ,
+                                                      owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q139553085
+<https://www.wikidata.org/entity/Q139553085> rdf:type owl:NamedIndividual ,
+                                                      ecrm:E39_Actor ,
+                                                      ecrm:E74_Group ,
+                                                      <http://org.semanticweb.owlapi/error#Error2> ,
+                                                      <http://org.semanticweb.owlapi/error#Error3> ,
+                                                      <http://org.semanticweb.owlapi/error#Error4> ,
+                                                      <http://org.semanticweb.owlapi/error#Error5> ,
+                                                      owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q139553111
+<https://www.wikidata.org/entity/Q139553111> rdf:type owl:NamedIndividual ,
+                                                      ecrm:E39_Actor ,
+                                                      ecrm:E74_Group ,
+                                                      <http://org.semanticweb.owlapi/error#Error2> ,
+                                                      <http://org.semanticweb.owlapi/error#Error3> ,
+                                                      <http://org.semanticweb.owlapi/error#Error4> ,
+                                                      <http://org.semanticweb.owlapi/error#Error5> ,
+                                                      owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q139553183
+<https://www.wikidata.org/entity/Q139553183> rdf:type owl:NamedIndividual ,
+                                                      ecrm:E39_Actor ,
+                                                      ecrm:E74_Group ,
+                                                      <http://org.semanticweb.owlapi/error#Error2> ,
+                                                      <http://org.semanticweb.owlapi/error#Error3> ,
+                                                      <http://org.semanticweb.owlapi/error#Error4> ,
+                                                      <http://org.semanticweb.owlapi/error#Error5> ,
+                                                      owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q139553195
+<https://www.wikidata.org/entity/Q139553195> rdf:type owl:NamedIndividual ,
+                                                      ecrm:E39_Actor ,
+                                                      ecrm:E74_Group ,
+                                                      <http://org.semanticweb.owlapi/error#Error2> ,
+                                                      <http://org.semanticweb.owlapi/error#Error3> ,
+                                                      <http://org.semanticweb.owlapi/error#Error4> ,
+                                                      <http://org.semanticweb.owlapi/error#Error5> ,
+                                                      owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q139553272
+<https://www.wikidata.org/entity/Q139553272> rdf:type owl:NamedIndividual ,
+                                                      ecrm:E39_Actor ,
+                                                      ecrm:E74_Group ,
+                                                      <http://org.semanticweb.owlapi/error#Error2> ,
+                                                      <http://org.semanticweb.owlapi/error#Error3> ,
+                                                      <http://org.semanticweb.owlapi/error#Error4> ,
+                                                      <http://org.semanticweb.owlapi/error#Error5> ,
+                                                      owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q139553278
+<https://www.wikidata.org/entity/Q139553278> rdf:type owl:NamedIndividual ,
+                                                      ecrm:E39_Actor ,
+                                                      ecrm:E74_Group ,
+                                                      <http://org.semanticweb.owlapi/error#Error2> ,
+                                                      <http://org.semanticweb.owlapi/error#Error3> ,
+                                                      <http://org.semanticweb.owlapi/error#Error4> ,
+                                                      <http://org.semanticweb.owlapi/error#Error5> ,
+                                                      owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q139553280
+<https://www.wikidata.org/entity/Q139553280> rdf:type owl:NamedIndividual ,
+                                                      ecrm:E39_Actor ,
+                                                      ecrm:E74_Group ,
+                                                      <http://org.semanticweb.owlapi/error#Error2> ,
+                                                      <http://org.semanticweb.owlapi/error#Error3> ,
+                                                      <http://org.semanticweb.owlapi/error#Error4> ,
+                                                      <http://org.semanticweb.owlapi/error#Error5> ,
+                                                      owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q139553320
+<https://www.wikidata.org/entity/Q139553320> rdf:type owl:NamedIndividual ,
                                                       ecrm:E39_Actor ,
                                                       ecrm:E74_Group ,
                                                       <http://org.semanticweb.owlapi/error#Error2> ,
@@ -425850,8 +426045,8 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                                     owl:Thing .
 
 
-###  https://www.wikidata.org/entity/Q2145655
-<https://www.wikidata.org/entity/Q2145655> rdf:type owl:NamedIndividual ,
+###  https://www.wikidata.org/entity/Q2145159
+<https://www.wikidata.org/entity/Q2145159> rdf:type owl:NamedIndividual ,
                                                     ecrm:E39_Actor ,
                                                     ecrm:E74_Group ,
                                                     <http://org.semanticweb.owlapi/error#Error2> ,
@@ -425861,12 +426056,15 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                                     owl:Thing .
 
 
-###  https://www.wikidata.org/entity/Q214640
-<https://www.wikidata.org/entity/Q214640> rdf:type owl:NamedIndividual ,
-                                                   ecrm:E1_CRM_Entity ,
-                                                   ecrm:E53_Place ,
-                                                   <http://org.semanticweb.owlapi/error#Error1> ,
-                                                   owl:Thing .
+###  https://www.wikidata.org/entity/Q2145655
+<https://www.wikidata.org/entity/Q2145655> rdf:type owl:NamedIndividual ,
+                                                    ecrm:E39_Actor ,
+                                                    ecrm:E74_Group ,
+                                                    <http://org.semanticweb.owlapi/error#Error2> ,
+                                                    <http://org.semanticweb.owlapi/error#Error3> ,
+                                                    <http://org.semanticweb.owlapi/error#Error4> ,
+                                                    <http://org.semanticweb.owlapi/error#Error5> ,
+                                                    owl:Thing .
 
 
 ###  https://www.wikidata.org/entity/Q215090
@@ -426018,6 +426216,17 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
 
 ###  https://www.wikidata.org/entity/Q21745455
 <https://www.wikidata.org/entity/Q21745455> rdf:type owl:NamedIndividual ,
+                                                     ecrm:E39_Actor ,
+                                                     ecrm:E74_Group ,
+                                                     <http://org.semanticweb.owlapi/error#Error2> ,
+                                                     <http://org.semanticweb.owlapi/error#Error3> ,
+                                                     <http://org.semanticweb.owlapi/error#Error4> ,
+                                                     <http://org.semanticweb.owlapi/error#Error5> ,
+                                                     owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q21898136
+<https://www.wikidata.org/entity/Q21898136> rdf:type owl:NamedIndividual ,
                                                      ecrm:E39_Actor ,
                                                      ecrm:E74_Group ,
                                                      <http://org.semanticweb.owlapi/error#Error2> ,
@@ -426387,6 +426596,17 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
 
 ###  https://www.wikidata.org/entity/Q2516783
 <https://www.wikidata.org/entity/Q2516783> rdf:type owl:NamedIndividual ,
+                                                    ecrm:E39_Actor ,
+                                                    ecrm:E74_Group ,
+                                                    <http://org.semanticweb.owlapi/error#Error2> ,
+                                                    <http://org.semanticweb.owlapi/error#Error3> ,
+                                                    <http://org.semanticweb.owlapi/error#Error4> ,
+                                                    <http://org.semanticweb.owlapi/error#Error5> ,
+                                                    owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q2516815
+<https://www.wikidata.org/entity/Q2516815> rdf:type owl:NamedIndividual ,
                                                     ecrm:E39_Actor ,
                                                     ecrm:E74_Group ,
                                                     <http://org.semanticweb.owlapi/error#Error2> ,
@@ -427860,6 +428080,17 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                                   owl:Thing .
 
 
+###  https://www.wikidata.org/entity/Q453381
+<https://www.wikidata.org/entity/Q453381> rdf:type owl:NamedIndividual ,
+                                                   ecrm:E39_Actor ,
+                                                   ecrm:E74_Group ,
+                                                   <http://org.semanticweb.owlapi/error#Error2> ,
+                                                   <http://org.semanticweb.owlapi/error#Error3> ,
+                                                   <http://org.semanticweb.owlapi/error#Error4> ,
+                                                   <http://org.semanticweb.owlapi/error#Error5> ,
+                                                   owl:Thing .
+
+
 ###  https://www.wikidata.org/entity/Q457865
 <https://www.wikidata.org/entity/Q457865> rdf:type owl:NamedIndividual ,
                                                    ecrm:E1_CRM_Entity ,
@@ -429256,6 +429487,14 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                                   ecrm:E21_Person ,
                                                   ecrm:E39_Actor ,
                                                   <http://org.semanticweb.owlapi/error#Error7> ,
+                                                  owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q61909
+<https://www.wikidata.org/entity/Q61909> rdf:type owl:NamedIndividual ,
+                                                  ecrm:E1_CRM_Entity ,
+                                                  ecrm:E53_Place ,
+                                                  <http://org.semanticweb.owlapi/error#Error1> ,
                                                   owl:Thing .
 
 
@@ -432016,6 +432255,17 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                                      owl:Thing .
 
 
+###  https://www.wikidata.org/entity/Q94761045
+<https://www.wikidata.org/entity/Q94761045> rdf:type owl:NamedIndividual ,
+                                                     ecrm:E39_Actor ,
+                                                     ecrm:E74_Group ,
+                                                     <http://org.semanticweb.owlapi/error#Error2> ,
+                                                     <http://org.semanticweb.owlapi/error#Error3> ,
+                                                     <http://org.semanticweb.owlapi/error#Error4> ,
+                                                     <http://org.semanticweb.owlapi/error#Error5> ,
+                                                     owl:Thing .
+
+
 ###  https://www.wikidata.org/entity/Q94763349
 <https://www.wikidata.org/entity/Q94763349> rdf:type owl:NamedIndividual ,
                                                      ecrm:E20_Biological_Object ,
@@ -432047,6 +432297,28 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
 
 ###  https://www.wikidata.org/entity/Q94790620
 <https://www.wikidata.org/entity/Q94790620> rdf:type owl:NamedIndividual ,
+                                                     ecrm:E39_Actor ,
+                                                     ecrm:E74_Group ,
+                                                     <http://org.semanticweb.owlapi/error#Error2> ,
+                                                     <http://org.semanticweb.owlapi/error#Error3> ,
+                                                     <http://org.semanticweb.owlapi/error#Error4> ,
+                                                     <http://org.semanticweb.owlapi/error#Error5> ,
+                                                     owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q94795600
+<https://www.wikidata.org/entity/Q94795600> rdf:type owl:NamedIndividual ,
+                                                     ecrm:E39_Actor ,
+                                                     ecrm:E74_Group ,
+                                                     <http://org.semanticweb.owlapi/error#Error2> ,
+                                                     <http://org.semanticweb.owlapi/error#Error3> ,
+                                                     <http://org.semanticweb.owlapi/error#Error4> ,
+                                                     <http://org.semanticweb.owlapi/error#Error5> ,
+                                                     owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q94796935
+<https://www.wikidata.org/entity/Q94796935> rdf:type owl:NamedIndividual ,
                                                      ecrm:E39_Actor ,
                                                      ecrm:E74_Group ,
                                                      <http://org.semanticweb.owlapi/error#Error2> ,

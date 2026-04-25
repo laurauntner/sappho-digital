@@ -482265,6 +482265,18 @@
     
 
 
+    <!-- https://sappho-digital.com/place/place_98b13b5x -->
+
+
+    <Thing rdf:about="https://sappho-digital.com/place/place_98b13b5x">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E1_CRM_Entity"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E53_Place"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error1"/>
+    </Thing>
+    
+
+
     <!-- https://sappho-digital.com/place/place_98c3bc28 -->
 
 
@@ -487836,21 +487848,6 @@
     
 
 
-    <!-- https://sappho-digital.com/publisher/publisher_7b364dff -->
-
-
-    <Thing rdf:about="https://sappho-digital.com/publisher/publisher_7b364dff">
-        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
-        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
-    </Thing>
-    
-
-
     <!-- https://sappho-digital.com/publisher/publisher_7b402267 -->
 
 
@@ -488031,40 +488028,10 @@
     
 
 
-    <!-- https://sappho-digital.com/publisher/publisher_86fd64f6 -->
-
-
-    <Thing rdf:about="https://sappho-digital.com/publisher/publisher_86fd64f6">
-        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
-        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
-    </Thing>
-    
-
-
     <!-- https://sappho-digital.com/publisher/publisher_87308a85 -->
 
 
     <Thing rdf:about="https://sappho-digital.com/publisher/publisher_87308a85">
-        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
-        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
-    </Thing>
-    
-
-
-    <!-- https://sappho-digital.com/publisher/publisher_87c29e77 -->
-
-
-    <Thing rdf:about="https://sappho-digital.com/publisher/publisher_87c29e77">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
@@ -488301,21 +488268,6 @@
     
 
 
-    <!-- https://sappho-digital.com/publisher/publisher_95a221fa -->
-
-
-    <Thing rdf:about="https://sappho-digital.com/publisher/publisher_95a221fa">
-        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
-        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
-    </Thing>
-    
-
-
     <!-- https://sappho-digital.com/publisher/publisher_95e290fb -->
 
 
@@ -488481,21 +488433,6 @@
     
 
 
-    <!-- https://sappho-digital.com/publisher/publisher_a163ee88 -->
-
-
-    <Thing rdf:about="https://sappho-digital.com/publisher/publisher_a163ee88">
-        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
-        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
-    </Thing>
-    
-
-
     <!-- https://sappho-digital.com/publisher/publisher_a277906d -->
 
 
@@ -488515,21 +488452,6 @@
 
 
     <Thing rdf:about="https://sappho-digital.com/publisher/publisher_a2cb3e64">
-        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
-        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
-    </Thing>
-    
-
-
-    <!-- https://sappho-digital.com/publisher/publisher_a3306f3f -->
-
-
-    <Thing rdf:about="https://sappho-digital.com/publisher/publisher_a3306f3f">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
@@ -490435,21 +490357,6 @@
 
 
     <Thing rdf:about="https://sappho-digital.com/publisher/publisher_j86126fl">
-        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
-        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
-    </Thing>
-    
-
-
-    <!-- https://sappho-digital.com/publisher/publisher_mg4958r1 -->
-
-
-    <Thing rdf:about="https://sappho-digital.com/publisher/publisher_mg4958r1">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
@@ -647173,6 +647080,21 @@
     
 
 
+    <!-- https://www.wikidata.org/entity/Q1175841 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q1175841">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
     <!-- https://www.wikidata.org/entity/Q118669868 -->
 
 
@@ -648120,6 +648042,21 @@
     
 
 
+    <!-- https://www.wikidata.org/entity/Q1281837 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q1281837">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
     <!-- https://www.wikidata.org/entity/Q1285297 -->
 
 
@@ -648427,6 +648364,21 @@
     
 
 
+    <!-- https://www.wikidata.org/entity/Q131865912 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q131865912">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
     <!-- https://www.wikidata.org/entity/Q131866012 -->
 
 
@@ -648644,6 +648596,21 @@
     
 
 
+    <!-- https://www.wikidata.org/entity/Q134900964 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q134900964">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
     <!-- https://www.wikidata.org/entity/Q1349981 -->
 
 
@@ -648760,6 +648727,21 @@
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E1_CRM_Entity"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E53_Place"/>
         <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error1"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q1367987 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q1367987">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
     </Thing>
     
 
@@ -650514,6 +650496,291 @@
 
 
     <Thing rdf:about="https://www.wikidata.org/entity/Q139329220">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q139329238 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q139329238">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q139329244 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q139329244">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q139329253 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q139329253">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q139552562 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q139552562">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q139552573 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q139552573">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q139552762 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q139552762">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q139552783 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q139552783">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q139552797 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q139552797">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q139552862 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q139552862">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q139552936 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q139552936">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q139553011 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q139553011">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q139553085 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q139553085">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q139553111 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q139553111">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q139553183 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q139553183">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q139553195 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q139553195">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q139553272 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q139553272">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q139553278 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q139553278">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q139553280 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q139553280">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q139553320 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q139553320">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
@@ -653879,10 +654146,10 @@
     
 
 
-    <!-- https://www.wikidata.org/entity/Q2145655 -->
+    <!-- https://www.wikidata.org/entity/Q2145159 -->
 
 
-    <Thing rdf:about="https://www.wikidata.org/entity/Q2145655">
+    <Thing rdf:about="https://www.wikidata.org/entity/Q2145159">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
@@ -653894,14 +654161,17 @@
     
 
 
-    <!-- https://www.wikidata.org/entity/Q214640 -->
+    <!-- https://www.wikidata.org/entity/Q2145655 -->
 
 
-    <Thing rdf:about="https://www.wikidata.org/entity/Q214640">
+    <Thing rdf:about="https://www.wikidata.org/entity/Q2145655">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-        <rdf:type rdf:resource="http://erlangen-crm.org/current/E1_CRM_Entity"/>
-        <rdf:type rdf:resource="http://erlangen-crm.org/current/E53_Place"/>
-        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error1"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
     </Thing>
     
 
@@ -654121,6 +654391,21 @@
 
 
     <Thing rdf:about="https://www.wikidata.org/entity/Q21745455">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q21898136 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q21898136">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
@@ -654650,6 +654935,21 @@
 
 
     <Thing rdf:about="https://www.wikidata.org/entity/Q2516783">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q2516815 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q2516815">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
@@ -656821,6 +657121,21 @@
     
 
 
+    <!-- https://www.wikidata.org/entity/Q453381 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q453381">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
     <!-- https://www.wikidata.org/entity/Q457865 -->
 
 
@@ -658864,6 +659179,18 @@
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E21_Person"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
         <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error7"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q61909 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q61909">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E1_CRM_Entity"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E53_Place"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error1"/>
     </Thing>
     
 
@@ -662881,6 +663208,21 @@
     
 
 
+    <!-- https://www.wikidata.org/entity/Q94761045 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q94761045">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
     <!-- https://www.wikidata.org/entity/Q94763349 -->
 
 
@@ -662926,6 +663268,36 @@
 
 
     <Thing rdf:about="https://www.wikidata.org/entity/Q94790620">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q94795600 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q94795600">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error2"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error3"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error4"/>
+        <rdf:type rdf:resource="http://org.semanticweb.owlapi/error#Error5"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q94796935 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q94796935">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
