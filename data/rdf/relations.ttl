@@ -28054,11 +28054,6 @@
         "Interpretation of Intertextual Relation between Ein Gesang wieder den Neidt and Sapphos Werk"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_a160f8ff_sappho-work> .
 
-<https://sappho-digital.com/feature/interpretation/bibl_a18dcad6_sappho-work> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation der intertextuellen Relation zwischen Lesbos und Sapphos Werk"@de,
-        "Interpretation of Intertextual Relation between Lesbos and Sapphos Werk"@en ;
-    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_a18dcad6_sappho-work> .
-
 <https://sappho-digital.com/feature/interpretation/bibl_a1f07a09_sappho-work> a intro:INT_Interpretation ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Nun aber erscheine und Sapphos Werk"@de,
         "Interpretation of Intertextual Relation between Nun aber erscheine and Sapphos Werk"@en ;
@@ -42793,11 +42788,6 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Größe der Erde und Sapphos Werk"@de,
         "Interpretation of Intertextual Relation between Größe der Erde and Sapphos Werk"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_f00b9eb2_sappho-work> .
-
-<https://sappho-digital.com/feature/interpretation/bibl_f084e33c_sappho-work> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation der intertextuellen Relation zwischen Verdammte Frauen und Sapphos Werk"@de,
-        "Interpretation of Intertextual Relation between Verdammte Frauen and Sapphos Werk"@en ;
-    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_f084e33c_sappho-work> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_f0a4aa7a_sappho-work> a intro:INT_Interpretation ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Wenn die Erde sich öffnet … und Sapphos Werk"@de,
@@ -86197,12 +86187,6 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_a160f8ff_sappho-work> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_a160f8ff_sappho-work> .
 
-<https://sappho-digital.com/actualization/interpretation/bibl_a18dcad6_sappho-work> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation der intertextuellen Relation zwischen Lesbos und Sapphos Werk"@de,
-        "Interpretation of Intertextual Relation between Lesbos and Sapphos Werk"@en ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_a18dcad6_sappho-work> ;
-    intro:R21_identifies <https://sappho-digital.com/relation/bibl_a18dcad6_sappho-work> .
-
 <https://sappho-digital.com/actualization/interpretation/bibl_a1f07a09_sappho-work> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Nun aber erscheine und Sapphos Werk"@de,
         "Interpretation of Intertextual Relation between Nun aber erscheine and Sapphos Werk"@en ;
@@ -103863,12 +103847,6 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_f00b9eb2_sappho-work> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_f00b9eb2_sappho-work> .
 
-<https://sappho-digital.com/actualization/interpretation/bibl_f084e33c_sappho-work> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation der intertextuellen Relation zwischen Verdammte Frauen und Sapphos Werk"@de,
-        "Interpretation of Intertextual Relation between Verdammte Frauen and Sapphos Werk"@en ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_f084e33c_sappho-work> ;
-    intro:R21_identifies <https://sappho-digital.com/relation/bibl_f084e33c_sappho-work> .
-
 <https://sappho-digital.com/actualization/interpretation/bibl_f0a4aa7a_sappho-work> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Wenn die Erde sich öffnet … und Sapphos Werk"@de,
         "Interpretation of Intertextual Relation between Wenn die Erde sich öffnet … and Sapphos Werk"@en ;
@@ -121386,17 +121364,6 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_a160f8ff_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_a160f8ff_sappho-work> .
 
-<https://sappho-digital.com/expression/bibl_a18dcad6> a lrmoo:F2_Expression ;
-    rdfs:label "Lesbos"@de ;
-    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_a18dcad6> ;
-    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_a18dcad6> ;
-    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_a18dcad6> ;
-    ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
-    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_a18dcad6> ;
-    lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_d01c34ae> ;
-    intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_a18dcad6_sappho-work> ;
-    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_a18dcad6_sappho-work> .
-
 <https://sappho-digital.com/expression/bibl_a1f07a09> a lrmoo:F2_Expression ;
     rdfs:label "Nun aber erscheine"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_a1f07a09> ;
@@ -124788,17 +124755,6 @@ Philosophen zu Sanssouci"""@de ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_f00b9eb2> ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_f00b9eb2_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_f00b9eb2_sappho-work> .
-
-<https://sappho-digital.com/expression/bibl_f084e33c> a lrmoo:F2_Expression ;
-    rdfs:label "Verdammte Frauen"@de ;
-    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_f084e33c> ;
-    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_f084e33c> ;
-    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_f084e33c> ;
-    ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
-    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_f084e33c> ;
-    lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_d01c34ae> ;
-    intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_f084e33c_sappho-work> ;
-    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_f084e33c_sappho-work> .
 
 <https://sappho-digital.com/expression/bibl_f0a4aa7a> a lrmoo:F2_Expression ;
     rdfs:label "Wenn die Erde sich öffnet …"@de ;
@@ -131819,15 +131775,6 @@ Philosophen zu Sanssouci"""@de ;
     intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_a160f8ff>,
         <https://sappho-digital.com/work/sappho-work> .
 
-<https://sappho-digital.com/relation/bibl_a18dcad6_sappho-work> a intro:INT31_IntertextualRelation ;
-    rdfs:label "Intertextuelle Relation zwischen Lesbos und Sapphos Werk"@de,
-        "Intertextual Relation between Lesbos and Sapphos Werk"@en ;
-    intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
-    intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_a18dcad6> ;
-    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_a18dcad6_sappho-work> ;
-    intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_a18dcad6>,
-        <https://sappho-digital.com/work/sappho-work> .
-
 <https://sappho-digital.com/relation/bibl_a1f07a09_sappho-work> a intro:INT31_IntertextualRelation ;
     rdfs:label "Intertextuelle Relation zwischen Nun aber erscheine und Sapphos Werk"@de,
         "Intertextual Relation between Nun aber erscheine and Sapphos Werk"@en ;
@@ -135175,15 +135122,6 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_f00b9eb2> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_f00b9eb2_sappho-work> ;
     intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_f00b9eb2>,
-        <https://sappho-digital.com/work/sappho-work> .
-
-<https://sappho-digital.com/relation/bibl_f084e33c_sappho-work> a intro:INT31_IntertextualRelation ;
-    rdfs:label "Intertextuelle Relation zwischen Verdammte Frauen und Sapphos Werk"@de,
-        "Intertextual Relation between Verdammte Frauen and Sapphos Werk"@en ;
-    intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
-    intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_f084e33c> ;
-    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_f084e33c_sappho-work> ;
-    intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_f084e33c>,
         <https://sappho-digital.com/work/sappho-work> .
 
 <https://sappho-digital.com/relation/bibl_f0a4aa7a_sappho-work> a intro:INT31_IntertextualRelation ;
@@ -320371,7 +320309,6 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/relation/bibl_a1063242_sappho-work>,
         <https://sappho-digital.com/relation/bibl_a137de8a_sappho-work>,
         <https://sappho-digital.com/relation/bibl_a160f8ff_sappho-work>,
-        <https://sappho-digital.com/relation/bibl_a18dcad6_sappho-work>,
         <https://sappho-digital.com/relation/bibl_a1f07a09_sappho-work>,
         <https://sappho-digital.com/relation/bibl_a25c9f19_sappho-work>,
         <https://sappho-digital.com/relation/bibl_a327d706_sappho-work>,
@@ -320728,7 +320665,6 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/relation/bibl_eff6330f_sappho-work>,
         <https://sappho-digital.com/relation/bibl_eff8a98b_sappho-work>,
         <https://sappho-digital.com/relation/bibl_f00b9eb2_sappho-work>,
-        <https://sappho-digital.com/relation/bibl_f084e33c_sappho-work>,
         <https://sappho-digital.com/relation/bibl_f0a4aa7a_sappho-work>,
         <https://sappho-digital.com/relation/bibl_f0af5748_sappho-work>,
         <https://sappho-digital.com/relation/bibl_f0d806e8_sappho-work>,
@@ -321429,7 +321365,6 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/relation/bibl_a1063242_sappho-work>,
         <https://sappho-digital.com/relation/bibl_a137de8a_sappho-work>,
         <https://sappho-digital.com/relation/bibl_a160f8ff_sappho-work>,
-        <https://sappho-digital.com/relation/bibl_a18dcad6_sappho-work>,
         <https://sappho-digital.com/relation/bibl_a1f07a09_sappho-work>,
         <https://sappho-digital.com/relation/bibl_a25c9f19_sappho-work>,
         <https://sappho-digital.com/relation/bibl_a327d706_sappho-work>,
@@ -321786,7 +321721,6 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/relation/bibl_eff6330f_sappho-work>,
         <https://sappho-digital.com/relation/bibl_eff8a98b_sappho-work>,
         <https://sappho-digital.com/relation/bibl_f00b9eb2_sappho-work>,
-        <https://sappho-digital.com/relation/bibl_f084e33c_sappho-work>,
         <https://sappho-digital.com/relation/bibl_f0a4aa7a_sappho-work>,
         <https://sappho-digital.com/relation/bibl_f0af5748_sappho-work>,
         <https://sappho-digital.com/relation/bibl_f0d806e8_sappho-work>,
