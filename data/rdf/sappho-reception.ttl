@@ -13664,11 +13664,6 @@ Philosophen zu Sanssouci"""@en ;
         "Interpretation of Intertextual Relation between An Herrn Utz, den Verfasser der lyrischen Gedichte and Sapphos Werk"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_22ad97e4_sappho-work> .
 
-<https://sappho-digital.com/feature/interpretation/bibl_22hgeq4c_sappho-work> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation der intertextuellen Relation zwischen Dante im Darkroom und Sapphos Werk"@de,
-        "Interpretation of Intertextual Relation between Dante im Darkroom and Sapphos Werk"@en ;
-    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_22hgeq4c_sappho-work> .
-
 <https://sappho-digital.com/feature/interpretation/bibl_230b90cb_sappho-work> a intro:INT_Interpretation ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Modeste: Roman und Sapphos Werk"@de,
         "Interpretation of Intertextual Relation between Modeste: Roman and Sapphos Werk"@en ;
@@ -20307,6 +20302,11 @@ Philosophen zu Sanssouci"""@en ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Griechische Küstenfahrten und Sapphos Werk"@de,
         "Interpretation of Intertextual Relation between Griechische Küstenfahrten and Sapphos Werk"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_42fbb8ad_sappho-work> .
+
+<https://sappho-digital.com/feature/interpretation/bibl_42gg1qbl_sappho-work> a intro:INT_Interpretation ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen Sappho und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between Sappho and Sapphos Werk"@en ;
+    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_42gg1qbl_sappho-work> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_431728df_sappho-work> a intro:INT_Interpretation ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Ann Tyrsis und Sapphos Werk"@de,
@@ -90083,11 +90083,6 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     ecrm:P1i_identifies <https://sappho-digital.com/expression/bibl_22ad97e4> ;
     ecrm:P2_has_type <https://sappho-digital.com/id_type/sappho-digital> .
 
-<https://sappho-digital.com/identifier/bibl_22hgeq4c> a ecrm:E42_Identifier ;
-    rdfs:label "bibl_22hgeq4c" ;
-    ecrm:P1i_identifies <https://sappho-digital.com/expression/bibl_22hgeq4c> ;
-    ecrm:P2_has_type <https://sappho-digital.com/id_type/sappho-digital> .
-
 <https://sappho-digital.com/identifier/bibl_230b90cb> a ecrm:E42_Identifier ;
     rdfs:label "bibl_230b90cb" ;
     ecrm:P1i_identifies <https://sappho-digital.com/expression/bibl_230b90cb> ;
@@ -90786,6 +90781,11 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/identifier/bibl_42fbb8ad> a ecrm:E42_Identifier ;
     rdfs:label "bibl_42fbb8ad" ;
     ecrm:P1i_identifies <https://sappho-digital.com/expression/bibl_42fbb8ad> ;
+    ecrm:P2_has_type <https://sappho-digital.com/id_type/sappho-digital> .
+
+<https://sappho-digital.com/identifier/bibl_42gg1qbl> a ecrm:E42_Identifier ;
+    rdfs:label "bibl_42gg1qbl" ;
+    ecrm:P1i_identifies <https://sappho-digital.com/expression/bibl_42gg1qbl> ;
     ecrm:P2_has_type <https://sappho-digital.com/id_type/sappho-digital> .
 
 <https://sappho-digital.com/identifier/bibl_431728df> a ecrm:E42_Identifier ;
@@ -102840,10 +102840,6 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     rdfs:label "An Herrn Utz, den Verfasser der lyrischen Gedichte"@de ;
     ecrm:P102i_is_title_of <https://sappho-digital.com/expression/bibl_22ad97e4> .
 
-<https://sappho-digital.com/title/expression/bibl_22hgeq4c> a ecrm:E35_Title ;
-    rdfs:label "Dante im Darkroom"@de ;
-    ecrm:P102i_is_title_of <https://sappho-digital.com/expression/bibl_22hgeq4c> .
-
 <https://sappho-digital.com/title/expression/bibl_230b90cb> a ecrm:E35_Title ;
     rdfs:label "Modeste: Roman"@de ;
     ecrm:P102i_is_title_of <https://sappho-digital.com/expression/bibl_230b90cb> .
@@ -103383,6 +103379,10 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/title/expression/bibl_42fbb8ad> a ecrm:E35_Title ;
     rdfs:label "Griechische Küstenfahrten"@de ;
     ecrm:P102i_is_title_of <https://sappho-digital.com/expression/bibl_42fbb8ad> .
+
+<https://sappho-digital.com/title/expression/bibl_42gg1qbl> a ecrm:E35_Title ;
+    rdfs:label "Sappho"@de ;
+    ecrm:P102i_is_title_of <https://sappho-digital.com/expression/bibl_42gg1qbl> .
 
 <https://sappho-digital.com/title/expression/bibl_431728df> a ecrm:E35_Title ;
     rdfs:label "Ann Tyrsis"@de ;
@@ -117223,12 +117223,6 @@ Philosophen zu Sanssouci"""@de ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_22ad97e4_sappho-work> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_22ad97e4_sappho-work> .
 
-<https://sappho-digital.com/actualization/interpretation/bibl_22hgeq4c_sappho-work> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation der intertextuellen Relation zwischen Dante im Darkroom und Sapphos Werk"@de,
-        "Interpretation of Intertextual Relation between Dante im Darkroom and Sapphos Werk"@en ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_22hgeq4c_sappho-work> ;
-    intro:R21_identifies <https://sappho-digital.com/relation/bibl_22hgeq4c_sappho-work> .
-
 <https://sappho-digital.com/actualization/interpretation/bibl_230b90cb_sappho-work> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Modeste: Roman und Sapphos Werk"@de,
         "Interpretation of Intertextual Relation between Modeste: Roman and Sapphos Werk"@en ;
@@ -125190,6 +125184,12 @@ Philosophen zu Sanssouci"""@de ;
         "Interpretation of Intertextual Relation between Griechische Küstenfahrten and Sapphos Werk"@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_42fbb8ad_sappho-work> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_42fbb8ad_sappho-work> .
+
+<https://sappho-digital.com/actualization/interpretation/bibl_42gg1qbl_sappho-work> a intro:INT2_ActualizationOfFeature ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen Sappho und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between Sappho and Sapphos Werk"@en ;
+    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_42gg1qbl_sappho-work> ;
+    intro:R21_identifies <https://sappho-digital.com/relation/bibl_42gg1qbl_sappho-work> .
 
 <https://sappho-digital.com/actualization/interpretation/bibl_431728df_sappho-work> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Ann Tyrsis und Sapphos Werk"@de,
@@ -193238,12 +193238,6 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     ecrm:P14_carried_out_by <https://sappho-digital.com/person/author_7240c9e7> ;
     lrmoo:R17_created <https://sappho-digital.com/expression/bibl_22ad97e4> .
 
-<https://sappho-digital.com/expression_creation/bibl_22hgeq4c> a lrmoo:F28_Expression_Creation ;
-    rdfs:label "Expressionserstellung von Dante im Darkroom"@de,
-        "Expression Creation of Dante im Darkroom"@en ;
-    ecrm:P14_carried_out_by <https://sappho-digital.com/person/author_03v8eac1> ;
-    lrmoo:R17_created <https://sappho-digital.com/expression/bibl_22hgeq4c> .
-
 <https://sappho-digital.com/expression_creation/bibl_230b90cb> a lrmoo:F28_Expression_Creation ;
     rdfs:label "Expressionserstellung von Modeste: Roman"@de,
         "Expression Creation of Modeste: Roman"@en ;
@@ -193939,6 +193933,12 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         "Expression Creation of Bonmots"@en ;
     ecrm:P14_carried_out_by <https://sappho-digital.com/person/author_653eb09d> ;
     lrmoo:R17_created <https://sappho-digital.com/expression/bibl_42ad958f> .
+
+<https://sappho-digital.com/expression_creation/bibl_42gg1qbl> a lrmoo:F28_Expression_Creation ;
+    rdfs:label "Expressionserstellung von Sappho"@de,
+        "Expression Creation of Sappho"@en ;
+    ecrm:P14_carried_out_by <https://sappho-digital.com/person/author_03v8eac1> ;
+    lrmoo:R17_created <https://sappho-digital.com/expression/bibl_42gg1qbl> .
 
 <https://sappho-digital.com/expression_creation/bibl_433612de> a lrmoo:F28_Expression_Creation ;
     rdfs:label "Expressionserstellung von Klage um den Freund"@de,
@@ -199747,7 +199747,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/manifestation/bibl_22hgeq4c> a lrmoo:F3_Manifestation ;
     rdfs:label "Dante im Darkroom"@de ;
     lrmoo:R24i_was_created_through <https://sappho-digital.com/manifestation_creation/bibl_22hgeq4c> ;
-    lrmoo:R4_embodies <https://sappho-digital.com/expression/bibl_22hgeq4c> .
+    lrmoo:R4_embodies <https://sappho-digital.com/expression/bibl_42gg1qbl> .
 
 <https://sappho-digital.com/manifestation/bibl_230b90cb> a lrmoo:F3_Manifestation ;
     rdfs:label "Modeste: Roman"@de ;
@@ -237454,15 +237454,6 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern""
     intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_22ad97e4>,
         <https://sappho-digital.com/work/sappho-work> .
 
-<https://sappho-digital.com/relation/bibl_22hgeq4c_sappho-work> a intro:INT31_IntertextualRelation ;
-    rdfs:label "Intertextuelle Relation zwischen Dante im Darkroom und Sapphos Werk"@de,
-        "Intertextual Relation between Dante im Darkroom and Sapphos Werk"@en ;
-    intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
-    intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_22hgeq4c> ;
-    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_22hgeq4c_sappho-work> ;
-    intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_22hgeq4c>,
-        <https://sappho-digital.com/work/sappho-work> .
-
 <https://sappho-digital.com/relation/bibl_230b90cb_sappho-work> a intro:INT31_IntertextualRelation ;
     rdfs:label "Intertextuelle Relation zwischen Modeste: Roman und Sapphos Werk"@de,
         "Intertextual Relation between Modeste: Roman and Sapphos Werk"@en ;
@@ -238758,6 +238749,15 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern""
     intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_42fbb8ad> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_42fbb8ad_sappho-work> ;
     intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_42fbb8ad>,
+        <https://sappho-digital.com/work/sappho-work> .
+
+<https://sappho-digital.com/relation/bibl_42gg1qbl_sappho-work> a intro:INT31_IntertextualRelation ;
+    rdfs:label "Intertextuelle Relation zwischen Sappho und Sapphos Werk"@de,
+        "Intertextual Relation between Sappho and Sapphos Werk"@en ;
+    intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
+    intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_42gg1qbl> ;
+    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_42gg1qbl_sappho-work> ;
+    intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_42gg1qbl>,
         <https://sappho-digital.com/work/sappho-work> .
 
 <https://sappho-digital.com/relation/bibl_431728df_sappho-work> a intro:INT31_IntertextualRelation ;
@@ -247279,16 +247279,6 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_229de6c8_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_229de6c8_sappho-work> .
 
-<https://sappho-digital.com/expression/bibl_22hgeq4c> a lrmoo:F2_Expression ;
-    rdfs:label "Dante im Darkroom"@de ;
-    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_22hgeq4c> ;
-    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_22hgeq4c> ;
-    ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
-    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_22hgeq4c> ;
-    lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_22hgeq4c> ;
-    intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_22hgeq4c_sappho-work> ;
-    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_22hgeq4c_sappho-work> .
-
 <https://sappho-digital.com/expression/bibl_230b90cb> a lrmoo:F2_Expression ;
     rdfs:label "Modeste: Roman"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_230b90cb> ;
@@ -248018,6 +248008,16 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_42fbb8ad> ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_42fbb8ad_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_42fbb8ad_sappho-work> .
+
+<https://sappho-digital.com/expression/bibl_42gg1qbl> a lrmoo:F2_Expression ;
+    rdfs:label "Sappho"@de ;
+    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_42gg1qbl> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_42gg1qbl> ;
+    ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
+    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_42gg1qbl> ;
+    lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_22hgeq4c> ;
+    intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_42gg1qbl_sappho-work> ;
+    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_42gg1qbl_sappho-work> .
 
 <https://sappho-digital.com/expression/bibl_431728df> a lrmoo:F2_Expression ;
     rdfs:label "Ann Tyrsis"@de ;
@@ -340817,7 +340817,7 @@ Philosophen zu Sanssouci"""@de ;
 
 <https://sappho-digital.com/person/author_03v8eac1> a ecrm:E21_Person ;
     rdfs:label "Anna Julian Mendlik"@de ;
-    ecrm:P14i_performed <https://sappho-digital.com/expression_creation/bibl_22hgeq4c>,
+    ecrm:P14i_performed <https://sappho-digital.com/expression_creation/bibl_42gg1qbl>,
         <https://sappho-digital.com/manifestation_creation/bibl_22hgeq4c> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/1076367267>,
         <https://sappho-digital.com/identifier/3151897096024071694>,
@@ -458818,7 +458818,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_229de6c8_sappho-work>,
         <https://sappho-digital.com/relation/bibl_22ab551e_sappho-work>,
         <https://sappho-digital.com/relation/bibl_22ad97e4_sappho-work>,
-        <https://sappho-digital.com/relation/bibl_22hgeq4c_sappho-work>,
         <https://sappho-digital.com/relation/bibl_230b90cb_sappho-work>,
         <https://sappho-digital.com/relation/bibl_2318415b_sappho-work>,
         <https://sappho-digital.com/relation/bibl_233e838a_sappho-work>,
@@ -458959,6 +458958,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_42ad958f_sappho-work>,
         <https://sappho-digital.com/relation/bibl_42afc9ee_sappho-work>,
         <https://sappho-digital.com/relation/bibl_42fbb8ad_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_42gg1qbl_sappho-work>,
         <https://sappho-digital.com/relation/bibl_431728df_sappho-work>,
         <https://sappho-digital.com/relation/bibl_433612de_sappho-work>,
         <https://sappho-digital.com/relation/bibl_4340002c_sappho-work>,
@@ -459875,7 +459875,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_229de6c8_sappho-work>,
         <https://sappho-digital.com/relation/bibl_22ab551e_sappho-work>,
         <https://sappho-digital.com/relation/bibl_22ad97e4_sappho-work>,
-        <https://sappho-digital.com/relation/bibl_22hgeq4c_sappho-work>,
         <https://sappho-digital.com/relation/bibl_230b90cb_sappho-work>,
         <https://sappho-digital.com/relation/bibl_2318415b_sappho-work>,
         <https://sappho-digital.com/relation/bibl_233e838a_sappho-work>,
@@ -460016,6 +460015,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_42ad958f_sappho-work>,
         <https://sappho-digital.com/relation/bibl_42afc9ee_sappho-work>,
         <https://sappho-digital.com/relation/bibl_42fbb8ad_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_42gg1qbl_sappho-work>,
         <https://sappho-digital.com/relation/bibl_431728df_sappho-work>,
         <https://sappho-digital.com/relation/bibl_433612de_sappho-work>,
         <https://sappho-digital.com/relation/bibl_4340002c_sappho-work>,
