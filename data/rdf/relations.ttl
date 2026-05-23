@@ -21834,6 +21834,11 @@
         "Interpretation of Intertextual Relation between An einen Blumengarten and Sapphos Werk"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_87edf63e_sappho-work> .
 
+<https://sappho-digital.com/feature/interpretation/bibl_87wqbh51_sappho-work> a intro:INT_Interpretation ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen Jemand wird sich an uns erinnern, sage ich, sogar in einer anderen Zeit und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between Jemand wird sich an uns erinnern, sage ich, sogar in einer anderen Zeit and Sapphos Werk"@en ;
+    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_87wqbh51_sappho-work> .
+
 <https://sappho-digital.com/feature/interpretation/bibl_8819a3b3_bibl_29dac241> a intro:INT_Interpretation ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Sapho und Ode. An Jungfer L. A. V. Kulmus [d. i. Luise Adelgunde Victorie Gottsched]. 1731. den 11 April"@de,
         "Interpretation of Intertextual Relation between Sapho and Ode. An Jungfer L. A. V. Kulmus [d. i. Luise Adelgunde Victorie Gottsched]. 1731. den 11 April"@en ;
@@ -36158,6 +36163,11 @@
         "Interpretation of Intertextual Relation between O Herr, erheb dich and Sapphos Werk"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_c0db9ef8_sappho-work> .
 
+<https://sappho-digital.com/feature/interpretation/bibl_c0wpbg52_sappho-work> a intro:INT_Interpretation ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen Noch in einer anderen Zeit und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between Noch in einer anderen Zeit and Sapphos Werk"@en ;
+    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_c0wpbg52_sappho-work> .
+
 <https://sappho-digital.com/feature/interpretation/bibl_c14808c9_sappho-work> a intro:INT_Interpretation ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen An den antiken Vers und Sapphos Werk"@de,
         "Interpretation of Intertextual Relation between An den antiken Vers and Sapphos Werk"@en ;
@@ -45775,6 +45785,16 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Ode an Sappho und Sapphos Werk"@de,
         "Interpretation of Intertextual Relation between Ode an Sappho and Sapphos Werk"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_ffc59e54_sappho-work> .
+
+<https://sappho-digital.com/feature/interpretation/bibl_o1qlf92w_sappho-work> a intro:INT_Interpretation ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen Who Lives, Who Dies, Who Tells Your Story und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between Who Lives, Who Dies, Who Tells Your Story and Sapphos Werk"@en ;
+    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_o1qlf92w_sappho-work> .
+
+<https://sappho-digital.com/feature/interpretation/bibl_o4qqfh2c_sappho-work> a intro:INT_Interpretation ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen Der verzauberte Hügel und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between Der verzauberte Hügel and Sapphos Werk"@en ;
+    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_o4qqfh2c_sappho-work> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_o708fh9l_sappho-work> a intro:INT_Interpretation ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen [??] und Sapphos Werk"@de,
@@ -78734,6 +78754,12 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_87edf63e_sappho-work> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_87edf63e_sappho-work> .
 
+<https://sappho-digital.com/actualization/interpretation/bibl_87wqbh51_sappho-work> a intro:INT2_ActualizationOfFeature ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen Jemand wird sich an uns erinnern, sage ich, sogar in einer anderen Zeit und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between Jemand wird sich an uns erinnern, sage ich, sogar in einer anderen Zeit and Sapphos Werk"@en ;
+    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_87wqbh51_sappho-work> ;
+    intro:R21_identifies <https://sappho-digital.com/relation/bibl_87wqbh51_sappho-work> .
+
 <https://sappho-digital.com/actualization/interpretation/bibl_8819a3b3_bibl_29dac241> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Sapho und Ode. An Jungfer L. A. V. Kulmus [d. i. Luise Adelgunde Victorie Gottsched]. 1731. den 11 April"@de,
         "Interpretation of Intertextual Relation between Sapho and Ode. An Jungfer L. A. V. Kulmus [d. i. Luise Adelgunde Victorie Gottsched]. 1731. den 11 April"@en ;
@@ -95900,6 +95926,12 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_c0db9ef8_sappho-work> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_c0db9ef8_sappho-work> .
 
+<https://sappho-digital.com/actualization/interpretation/bibl_c0wpbg52_sappho-work> a intro:INT2_ActualizationOfFeature ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen Noch in einer anderen Zeit und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between Noch in einer anderen Zeit and Sapphos Werk"@en ;
+    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_c0wpbg52_sappho-work> ;
+    intro:R21_identifies <https://sappho-digital.com/relation/bibl_c0wpbg52_sappho-work> .
+
 <https://sappho-digital.com/actualization/interpretation/bibl_c14808c9_sappho-work> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen An den antiken Vers und Sapphos Werk"@de,
         "Interpretation of Intertextual Relation between An den antiken Vers and Sapphos Werk"@en ;
@@ -107433,6 +107465,18 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         "Interpretation of Intertextual Relation between Ode an Sappho and Sapphos Werk"@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_ffc59e54_sappho-work> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_ffc59e54_sappho-work> .
+
+<https://sappho-digital.com/actualization/interpretation/bibl_o1qlf92w_sappho-work> a intro:INT2_ActualizationOfFeature ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen Who Lives, Who Dies, Who Tells Your Story und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between Who Lives, Who Dies, Who Tells Your Story and Sapphos Werk"@en ;
+    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_o1qlf92w_sappho-work> ;
+    intro:R21_identifies <https://sappho-digital.com/relation/bibl_o1qlf92w_sappho-work> .
+
+<https://sappho-digital.com/actualization/interpretation/bibl_o4qqfh2c_sappho-work> a intro:INT2_ActualizationOfFeature ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen Der verzauberte Hügel und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between Der verzauberte Hügel and Sapphos Werk"@en ;
+    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_o4qqfh2c_sappho-work> ;
+    intro:R21_identifies <https://sappho-digital.com/relation/bibl_o4qqfh2c_sappho-work> .
 
 <https://sappho-digital.com/actualization/interpretation/bibl_o708fh9l_sappho-work> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen [??] und Sapphos Werk"@de,
@@ -120349,6 +120393,17 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_87edf63e_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_87edf63e_sappho-work> .
 
+<https://sappho-digital.com/expression/bibl_87wqbh51> a lrmoo:F2_Expression ;
+    rdfs:label "Jemand wird sich an uns erinnern, sage ich, sogar in einer anderen Zeit"@de ;
+    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_87wqbh51> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_87wqbh51> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_87wqbh51> ;
+    ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
+    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_87wqbh51> ;
+    lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_cqw3b15b> ;
+    intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_87wqbh51_sappho-work> ;
+    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_87wqbh51_sappho-work> .
+
 <https://sappho-digital.com/expression/bibl_88214683> a lrmoo:F2_Expression ;
     rdfs:label "Sommergefühl"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_88214683> ;
@@ -122639,6 +122694,17 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_19a76400> ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_c0db9ef8_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_c0db9ef8_sappho-work> .
+
+<https://sappho-digital.com/expression/bibl_c0wpbg52> a lrmoo:F2_Expression ;
+    rdfs:label "Noch in einer anderen Zeit"@de ;
+    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_c0wpbg52> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_c0wpbg52> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_c0wpbg52> ;
+    ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
+    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_c0wpbg52> ;
+    lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_cqw3b15b> ;
+    intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_c0wpbg52_sappho-work> ;
+    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_c0wpbg52_sappho-work> .
 
 <https://sappho-digital.com/expression/bibl_c14808c9> a lrmoo:F2_Expression ;
     rdfs:label "An den antiken Vers"@de ;
@@ -125356,6 +125422,28 @@ Philosophen zu Sanssouci"""@de ;
     lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_84576172> ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_ffc59e54_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_ffc59e54_sappho-work> .
+
+<https://sappho-digital.com/expression/bibl_o1qlf92w> a lrmoo:F2_Expression ;
+    rdfs:label "Who Lives, Who Dies, Who Tells Your Story"@de ;
+    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_o1qlf92w> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_o1qlf92w> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_o1qlf92w> ;
+    ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
+    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_o1qlf92w> ;
+    lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_cqw3b15b> ;
+    intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_o1qlf92w_sappho-work> ;
+    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_o1qlf92w_sappho-work> .
+
+<https://sappho-digital.com/expression/bibl_o4qqfh2c> a lrmoo:F2_Expression ;
+    rdfs:label "Der verzauberte Hügel"@de ;
+    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_o4qqfh2c> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_o4qqfh2c> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_o4qqfh2c> ;
+    ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
+    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_o4qqfh2c> ;
+    lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_cqw3b15b> ;
+    intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_o4qqfh2c_sappho-work> ;
+    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_o4qqfh2c_sappho-work> .
 
 <https://sappho-digital.com/expression/bibl_o708fh9l> a lrmoo:F2_Expression ;
     rdfs:label "[??]"@de ;
@@ -130720,6 +130808,15 @@ Philosophen zu Sanssouci"""@de ;
     intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_87edf63e>,
         <https://sappho-digital.com/work/sappho-work> .
 
+<https://sappho-digital.com/relation/bibl_87wqbh51_sappho-work> a intro:INT31_IntertextualRelation ;
+    rdfs:label "Intertextuelle Relation zwischen Jemand wird sich an uns erinnern, sage ich, sogar in einer anderen Zeit und Sapphos Werk"@de,
+        "Intertextual Relation between Jemand wird sich an uns erinnern, sage ich, sogar in einer anderen Zeit and Sapphos Werk"@en ;
+    intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
+    intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_87wqbh51> ;
+    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_87wqbh51_sappho-work> ;
+    intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_87wqbh51>,
+        <https://sappho-digital.com/work/sappho-work> .
+
 <https://sappho-digital.com/relation/bibl_8819a3b3_sappho-work> a intro:INT31_IntertextualRelation ;
     rdfs:label "Intertextuelle Relation zwischen Sapho und Sapphos Werk"@de,
         "Intertextual Relation between Sapho and Sapphos Werk"@en ;
@@ -133140,6 +133237,15 @@ Philosophen zu Sanssouci"""@de ;
     intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_c0db9ef8> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_c0db9ef8_sappho-work> ;
     intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_c0db9ef8>,
+        <https://sappho-digital.com/work/sappho-work> .
+
+<https://sappho-digital.com/relation/bibl_c0wpbg52_sappho-work> a intro:INT31_IntertextualRelation ;
+    rdfs:label "Intertextuelle Relation zwischen Noch in einer anderen Zeit und Sapphos Werk"@de,
+        "Intertextual Relation between Noch in einer anderen Zeit and Sapphos Werk"@en ;
+    intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
+    intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_c0wpbg52> ;
+    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_c0wpbg52_sappho-work> ;
+    intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_c0wpbg52>,
         <https://sappho-digital.com/work/sappho-work> .
 
 <https://sappho-digital.com/relation/bibl_c14808c9_sappho-work> a intro:INT31_IntertextualRelation ;
@@ -135735,6 +135841,24 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_ffc59e54> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_ffc59e54_sappho-work> ;
     intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_ffc59e54>,
+        <https://sappho-digital.com/work/sappho-work> .
+
+<https://sappho-digital.com/relation/bibl_o1qlf92w_sappho-work> a intro:INT31_IntertextualRelation ;
+    rdfs:label "Intertextuelle Relation zwischen Who Lives, Who Dies, Who Tells Your Story und Sapphos Werk"@de,
+        "Intertextual Relation between Who Lives, Who Dies, Who Tells Your Story and Sapphos Werk"@en ;
+    intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
+    intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_o1qlf92w> ;
+    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_o1qlf92w_sappho-work> ;
+    intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_o1qlf92w>,
+        <https://sappho-digital.com/work/sappho-work> .
+
+<https://sappho-digital.com/relation/bibl_o4qqfh2c_sappho-work> a intro:INT31_IntertextualRelation ;
+    rdfs:label "Intertextuelle Relation zwischen Der verzauberte Hügel und Sapphos Werk"@de,
+        "Intertextual Relation between Der verzauberte Hügel and Sapphos Werk"@en ;
+    intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
+    intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_o4qqfh2c> ;
+    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_o4qqfh2c_sappho-work> ;
+    intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_o4qqfh2c>,
         <https://sappho-digital.com/work/sappho-work> .
 
 <https://sappho-digital.com/relation/bibl_o708fh9l_sappho-work> a intro:INT31_IntertextualRelation ;
@@ -320226,6 +320350,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/relation/bibl_8723cf23_sappho-work>,
         <https://sappho-digital.com/relation/bibl_87ea0944_sappho-work>,
         <https://sappho-digital.com/relation/bibl_87edf63e_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_87wqbh51_sappho-work>,
         <https://sappho-digital.com/relation/bibl_8819a3b3_sappho-work>,
         <https://sappho-digital.com/relation/bibl_88214683_sappho-work>,
         <https://sappho-digital.com/relation/bibl_882622f9_sappho-work>,
@@ -320481,6 +320606,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/relation/bibl_c041647c_sappho-work>,
         <https://sappho-digital.com/relation/bibl_c09c130e_sappho-work>,
         <https://sappho-digital.com/relation/bibl_c0db9ef8_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_c0wpbg52_sappho-work>,
         <https://sappho-digital.com/relation/bibl_c14808c9_sappho-work>,
         <https://sappho-digital.com/relation/bibl_c151d4a4_sappho-work>,
         <https://sappho-digital.com/relation/bibl_c1ceb83a_sappho-work>,
@@ -320761,6 +320887,8 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/relation/bibl_ffa09bcd_sappho-work>,
         <https://sappho-digital.com/relation/bibl_ffadfa01_sappho-work>,
         <https://sappho-digital.com/relation/bibl_ffc59e54_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_o1qlf92w_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_o4qqfh2c_sappho-work>,
         <https://sappho-digital.com/relation/bibl_o708fh9l_sappho-work>,
         <https://sappho-digital.com/relation/bibl_ui5a596f_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_009ef370_sappho-work>,
@@ -321283,6 +321411,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/relation/bibl_8723cf23_sappho-work>,
         <https://sappho-digital.com/relation/bibl_87ea0944_sappho-work>,
         <https://sappho-digital.com/relation/bibl_87edf63e_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_87wqbh51_sappho-work>,
         <https://sappho-digital.com/relation/bibl_8819a3b3_sappho-work>,
         <https://sappho-digital.com/relation/bibl_88214683_sappho-work>,
         <https://sappho-digital.com/relation/bibl_882622f9_sappho-work>,
@@ -321538,6 +321667,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/relation/bibl_c041647c_sappho-work>,
         <https://sappho-digital.com/relation/bibl_c09c130e_sappho-work>,
         <https://sappho-digital.com/relation/bibl_c0db9ef8_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_c0wpbg52_sappho-work>,
         <https://sappho-digital.com/relation/bibl_c14808c9_sappho-work>,
         <https://sappho-digital.com/relation/bibl_c151d4a4_sappho-work>,
         <https://sappho-digital.com/relation/bibl_c1ceb83a_sappho-work>,
@@ -321818,6 +321948,8 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/relation/bibl_ffa09bcd_sappho-work>,
         <https://sappho-digital.com/relation/bibl_ffadfa01_sappho-work>,
         <https://sappho-digital.com/relation/bibl_ffc59e54_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_o1qlf92w_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_o4qqfh2c_sappho-work>,
         <https://sappho-digital.com/relation/bibl_o708fh9l_sappho-work>,
         <https://sappho-digital.com/relation/bibl_ui5a596f_sappho-work> .
 
