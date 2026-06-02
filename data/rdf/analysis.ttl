@@ -59427,10 +59427,12 @@
     rdfs:label "Minona oder Die Angelsachsen. Ein tragisches Melodrama in vier Akten. Die Musik vom Herrn Kapellmeister J. A. P. Schulz [d. i. Johann Abraham Peter Schulz]"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_98b2a68e> ;
     ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_98b2a68e> ;
-    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_98b2a68e> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/Q120176353>,
+        <https://sappho-digital.com/identifier/bibl_98b2a68e> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Drama> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_98b2a68e> ;
     lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_98b2a68e> ;
+    owl:sameAs <https://www.wikidata.org/entity/Q120176353> ;
     intro:R18_showsActualization <https://sappho-digital.com/actualization/character/bibl_98b2a68e_character_person_40792a88ba634e66>,
         <https://sappho-digital.com/actualization/character/bibl_98b2a68e_character_person_e585b2a779019b7e>,
         <https://sappho-digital.com/actualization/motif/bibl_98b2a68e_motif_8f41e1cc1d433f40>,
@@ -63681,10 +63683,12 @@
 <https://sappho-digital.com/expression/bibl_e58bccae> a lrmoo:F2_Expression ;
     rdfs:label "Sappho"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_e58bccae> ;
-    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_e58bccae> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/Q120255640>,
+        <https://sappho-digital.com/identifier/bibl_e58bccae> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_e58bccae> ;
     lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_e58bccae> ;
+    owl:sameAs <https://www.wikidata.org/entity/Q120255640> ;
     intro:R18_showsActualization <https://sappho-digital.com/actualization/character/bibl_e58bccae_character_person_4a8abedda068cc77>,
         <https://sappho-digital.com/actualization/character/bibl_e58bccae_character_person_8403b22eecf9a7e8>,
         <https://sappho-digital.com/actualization/character/bibl_e58bccae_character_person_97a24d8c828b75ec>,
