@@ -7161,6 +7161,11 @@
         "Interpretation of Intertextual Relation between [??] and Sapphos Werk"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_2f25238d_sappho-work> .
 
+<https://sappho-digital.com/feature/interpretation/bibl_2q9ve90m_sappho-work> a intro:INT_Interpretation ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen bergen und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between bergen and Sapphos Werk"@en ;
+    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_2q9ve90m_sappho-work> .
+
 <https://sappho-digital.com/feature/interpretation/bibl_30774635_sappho-work> a intro:INT_Interpretation ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Poetin X und Sapphos Werk"@de,
         "Interpretation of Intertextual Relation between Poetin X and Sapphos Werk"@en ;
@@ -17314,8 +17319,8 @@
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_69625321_sappho-work> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_6969e2d1_sappho-work> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation der intertextuellen Relation zwischen Alexander – Der Roman der Einigung Griechenlands „Hellas“ und Sapphos Werk"@de,
-        "Interpretation of Intertextual Relation between Alexander – Der Roman der Einigung Griechenlands „Hellas“ and Sapphos Werk"@en ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen Alexander – Der Roman der Einigung Griechenlands »Hellas« und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between Alexander – Der Roman der Einigung Griechenlands »Hellas« and Sapphos Werk"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_6969e2d1_sappho-work> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_69a9167e_bibl_00e9aff1> a intro:INT_Interpretation ;
@@ -61158,6 +61163,12 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_2f25238d_sappho-work> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_2f25238d_sappho-work> .
 
+<https://sappho-digital.com/actualization/interpretation/bibl_2q9ve90m_sappho-work> a intro:INT2_ActualizationOfFeature ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen bergen und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between bergen and Sapphos Werk"@en ;
+    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_2q9ve90m_sappho-work> ;
+    intro:R21_identifies <https://sappho-digital.com/relation/bibl_2q9ve90m_sappho-work> .
+
 <https://sappho-digital.com/actualization/interpretation/bibl_30774635_sappho-work> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Poetin X und Sapphos Werk"@de,
         "Interpretation of Intertextual Relation between Poetin X and Sapphos Werk"@en ;
@@ -73333,8 +73344,8 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_69625321_sappho-work> .
 
 <https://sappho-digital.com/actualization/interpretation/bibl_6969e2d1_sappho-work> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation der intertextuellen Relation zwischen Alexander – Der Roman der Einigung Griechenlands „Hellas“ und Sapphos Werk"@de,
-        "Interpretation of Intertextual Relation between Alexander – Der Roman der Einigung Griechenlands „Hellas“ and Sapphos Werk"@en ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen Alexander – Der Roman der Einigung Griechenlands »Hellas« und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between Alexander – Der Roman der Einigung Griechenlands »Hellas« and Sapphos Werk"@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_6969e2d1_sappho-work> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_6969e2d1_sappho-work> .
 
@@ -117198,6 +117209,16 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_2f25238d_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_2f25238d_sappho-work> .
 
+<https://sappho-digital.com/expression/bibl_2q9ve90m> a lrmoo:F2_Expression ;
+    rdfs:label "bergen"@de ;
+    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_2q9ve90m> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_2q9ve90m> ;
+    ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
+    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_2q9ve90m> ;
+    lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_3j59amf1> ;
+    intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_2q9ve90m_sappho-work> ;
+    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_2q9ve90m_sappho-work> .
+
 <https://sappho-digital.com/expression/bibl_30774635> a lrmoo:F2_Expression ;
     rdfs:label "Poetin X"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_30774635> ;
@@ -119302,7 +119323,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_69625321_sappho-work> .
 
 <https://sappho-digital.com/expression/bibl_6969e2d1> a lrmoo:F2_Expression ;
-    rdfs:label "Alexander – Der Roman der Einigung Griechenlands „Hellas“"@de ;
+    rdfs:label "Alexander – Der Roman der Einigung Griechenlands »Hellas«"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_6969e2d1> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_6969e2d1> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
@@ -127733,6 +127754,15 @@ Philosophen zu Sanssouci"""@de ;
     intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_2f25238d>,
         <https://sappho-digital.com/work/sappho-work> .
 
+<https://sappho-digital.com/relation/bibl_2q9ve90m_sappho-work> a intro:INT31_IntertextualRelation ;
+    rdfs:label "Intertextuelle Relation zwischen bergen und Sapphos Werk"@de,
+        "Intertextual Relation between bergen and Sapphos Werk"@en ;
+    intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
+    intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_2q9ve90m> ;
+    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_2q9ve90m_sappho-work> ;
+    intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_2q9ve90m>,
+        <https://sappho-digital.com/work/sappho-work> .
+
 <https://sappho-digital.com/relation/bibl_30774635_sappho-work> a intro:INT31_IntertextualRelation ;
     rdfs:label "Intertextuelle Relation zwischen Poetin X und Sapphos Werk"@de,
         "Intertextual Relation between Poetin X and Sapphos Werk"@en ;
@@ -129812,8 +129842,8 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/work/sappho-work> .
 
 <https://sappho-digital.com/relation/bibl_6969e2d1_sappho-work> a intro:INT31_IntertextualRelation ;
-    rdfs:label "Intertextuelle Relation zwischen Alexander – Der Roman der Einigung Griechenlands „Hellas“ und Sapphos Werk"@de,
-        "Intertextual Relation between Alexander – Der Roman der Einigung Griechenlands „Hellas“ and Sapphos Werk"@en ;
+    rdfs:label "Intertextuelle Relation zwischen Alexander – Der Roman der Einigung Griechenlands »Hellas« und Sapphos Werk"@de,
+        "Intertextual Relation between Alexander – Der Roman der Einigung Griechenlands »Hellas« and Sapphos Werk"@en ;
     intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
     intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_6969e2d1> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_6969e2d1_sappho-work> ;
@@ -320052,6 +320082,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/relation/bibl_2ed74e05_sappho-work>,
         <https://sappho-digital.com/relation/bibl_2f05f5a4_sappho-work>,
         <https://sappho-digital.com/relation/bibl_2f25238d_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_2q9ve90m_sappho-work>,
         <https://sappho-digital.com/relation/bibl_30774635_sappho-work>,
         <https://sappho-digital.com/relation/bibl_3095a510_sappho-work>,
         <https://sappho-digital.com/relation/bibl_30bcbdea_sappho-work>,
@@ -321113,6 +321144,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/relation/bibl_2ed74e05_sappho-work>,
         <https://sappho-digital.com/relation/bibl_2f05f5a4_sappho-work>,
         <https://sappho-digital.com/relation/bibl_2f25238d_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_2q9ve90m_sappho-work>,
         <https://sappho-digital.com/relation/bibl_30774635_sappho-work>,
         <https://sappho-digital.com/relation/bibl_3095a510_sappho-work>,
         <https://sappho-digital.com/relation/bibl_30bcbdea_sappho-work>,
