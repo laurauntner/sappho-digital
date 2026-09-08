@@ -31278,6 +31278,11 @@
         "Interpretation of Intertextual Relation between Sappho ist tot. Auf den Tod von Ricarda Huch and Sapphos Werk"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_a88a263f_sappho-work> .
 
+<https://sappho-digital.com/feature/interpretation/bibl_a90v42bm_sappho-work> a intro:INT_Interpretation ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen Sapphos Schwanengesang und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between Sapphos Schwanengesang and Sapphos Werk"@en ;
+    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_a90v42bm_sappho-work> .
+
 <https://sappho-digital.com/feature/interpretation/bibl_a96f9c8c_sappho-work> a intro:INT_Interpretation ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Das Eisen und Sapphos Werk"@de,
         "Interpretation of Intertextual Relation between Das Eisen and Sapphos Werk"@en ;
@@ -36292,6 +36297,11 @@
     rdfs:label "Interpretation der intertextuellen Relation zwischen Sapho an Tyrsis, den 7ten februar und Sapphos Werk"@de,
         "Interpretation of Intertextual Relation between Sapho an Tyrsis, den 7ten februar and Sapphos Werk"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_c5f3cabb_sappho-work> .
+
+<https://sappho-digital.com/feature/interpretation/bibl_c610g6c0_sappho-work> a intro:INT_Interpretation ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen Sappho. Historisch-romantisches Gedicht und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between Sappho. Historisch-romantisches Gedicht and Sapphos Werk"@en ;
+    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_c610g6c0_sappho-work> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_c625355c_sappho-work> a intro:INT_Interpretation ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Emma, das geheimnisvolle Hausmädchen und Sapphos Werk"@de,
@@ -90078,6 +90088,12 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_a88a263f_sappho-work> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_a88a263f_sappho-work> .
 
+<https://sappho-digital.com/actualization/interpretation/bibl_a90v42bm_sappho-work> a intro:INT2_ActualizationOfFeature ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen Sapphos Schwanengesang und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between Sapphos Schwanengesang and Sapphos Werk"@en ;
+    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_a90v42bm_sappho-work> ;
+    intro:R21_identifies <https://sappho-digital.com/relation/bibl_a90v42bm_sappho-work> .
+
 <https://sappho-digital.com/actualization/interpretation/bibl_a96f9c8c_sappho-work> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Das Eisen und Sapphos Werk"@de,
         "Interpretation of Intertextual Relation between Das Eisen and Sapphos Werk"@en ;
@@ -96081,6 +96097,12 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         "Interpretation of Intertextual Relation between Sapho an Tyrsis, den 7ten februar and Sapphos Werk"@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_c5f3cabb_sappho-work> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_c5f3cabb_sappho-work> .
+
+<https://sappho-digital.com/actualization/interpretation/bibl_c610g6c0_sappho-work> a intro:INT2_ActualizationOfFeature ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen Sappho. Historisch-romantisches Gedicht und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between Sappho. Historisch-romantisches Gedicht and Sapphos Werk"@en ;
+    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_c610g6c0_sappho-work> ;
+    intro:R21_identifies <https://sappho-digital.com/relation/bibl_c610g6c0_sappho-work> .
 
 <https://sappho-digital.com/actualization/interpretation/bibl_c625355c_sappho-work> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Emma, das geheimnisvolle Hausmädchen und Sapphos Werk"@de,
@@ -121807,6 +121829,16 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_a854d283_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_a854d283_sappho-work> .
 
+<https://sappho-digital.com/expression/bibl_a90v42bm> a lrmoo:F2_Expression ;
+    rdfs:label "Sapphos Schwanengesang"@de ;
+    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_a90v42bm> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_a90v42bm> ;
+    ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
+    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_a90v42bm> ;
+    lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_a90v42bm> ;
+    intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_a90v42bm_sappho-work> ;
+    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_a90v42bm_sappho-work> .
+
 <https://sappho-digital.com/expression/bibl_a96f9c8c> a lrmoo:F2_Expression ;
     rdfs:label "Das Eisen"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_a96f9c8c> ;
@@ -122767,10 +122799,12 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_c1ceb83a> a lrmoo:F2_Expression ;
     rdfs:label "Giuliano. Ein Roman"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_c1ceb83a> ;
-    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_c1ceb83a> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/Q141262158>,
+        <https://sappho-digital.com/identifier/bibl_c1ceb83a> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_c1ceb83a> ;
     lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_c1ceb83a> ;
+    owl:sameAs <https://www.wikidata.org/entity/Q141262158> ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_c1ceb83a_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_c1ceb83a_sappho-work> .
 
@@ -122946,6 +122980,16 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_5aad1021> ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_c5f3cabb_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_c5f3cabb_sappho-work> .
+
+<https://sappho-digital.com/expression/bibl_c610g6c0> a lrmoo:F2_Expression ;
+    rdfs:label "Sappho. Historisch-romantisches Gedicht"@de ;
+    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_c610g6c0> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_c610g6c0> ;
+    ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
+    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_c610g6c0> ;
+    lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_c610g6c0> ;
+    intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_c610g6c0_sappho-work> ;
+    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_c610g6c0_sappho-work> .
 
 <https://sappho-digital.com/expression/bibl_c625355c> a lrmoo:F2_Expression ;
     rdfs:label "Emma, das geheimnisvolle Hausmädchen"@de ;
@@ -132324,6 +132368,15 @@ Philosophen zu Sanssouci"""@de ;
     intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_a88a263f>,
         <https://sappho-digital.com/work/sappho-work> .
 
+<https://sappho-digital.com/relation/bibl_a90v42bm_sappho-work> a intro:INT31_IntertextualRelation ;
+    rdfs:label "Intertextuelle Relation zwischen Sapphos Schwanengesang und Sapphos Werk"@de,
+        "Intertextual Relation between Sapphos Schwanengesang and Sapphos Werk"@en ;
+    intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
+    intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_a90v42bm> ;
+    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_a90v42bm_sappho-work> ;
+    intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_a90v42bm>,
+        <https://sappho-digital.com/work/sappho-work> .
+
 <https://sappho-digital.com/relation/bibl_a96f9c8c_sappho-work> a intro:INT31_IntertextualRelation ;
     rdfs:label "Intertextuelle Relation zwischen Das Eisen und Sapphos Werk"@de,
         "Intertextual Relation between Das Eisen and Sapphos Werk"@en ;
@@ -133470,6 +133523,15 @@ Philosophen zu Sanssouci"""@de ;
     intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_c5f3cabb> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_c5f3cabb_sappho-work> ;
     intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_c5f3cabb>,
+        <https://sappho-digital.com/work/sappho-work> .
+
+<https://sappho-digital.com/relation/bibl_c610g6c0_sappho-work> a intro:INT31_IntertextualRelation ;
+    rdfs:label "Intertextuelle Relation zwischen Sappho. Historisch-romantisches Gedicht und Sapphos Werk"@de,
+        "Intertextual Relation between Sappho. Historisch-romantisches Gedicht and Sapphos Werk"@en ;
+    intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
+    intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_c610g6c0> ;
+    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_c610g6c0_sappho-work> ;
+    intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_c610g6c0>,
         <https://sappho-digital.com/work/sappho-work> .
 
 <https://sappho-digital.com/relation/bibl_c625355c_sappho-work> a intro:INT31_IntertextualRelation ;
@@ -320555,6 +320617,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/relation/bibl_a8172b78_sappho-work>,
         <https://sappho-digital.com/relation/bibl_a854d283_sappho-work>,
         <https://sappho-digital.com/relation/bibl_a88a263f_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_a90v42bm_sappho-work>,
         <https://sappho-digital.com/relation/bibl_a96f9c8c_sappho-work>,
         <https://sappho-digital.com/relation/bibl_a9873d93_sappho-work>,
         <https://sappho-digital.com/relation/bibl_aa26251a_sappho-work>,
@@ -320675,6 +320738,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/relation/bibl_c579184e_sappho-work>,
         <https://sappho-digital.com/relation/bibl_c5d5fb52_sappho-work>,
         <https://sappho-digital.com/relation/bibl_c5f3cabb_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_c610g6c0_sappho-work>,
         <https://sappho-digital.com/relation/bibl_c625355c_sappho-work>,
         <https://sappho-digital.com/relation/bibl_c659b156_sappho-work>,
         <https://sappho-digital.com/relation/bibl_c66632aa_sappho-work>,
@@ -321616,6 +321680,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/relation/bibl_a8172b78_sappho-work>,
         <https://sappho-digital.com/relation/bibl_a854d283_sappho-work>,
         <https://sappho-digital.com/relation/bibl_a88a263f_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_a90v42bm_sappho-work>,
         <https://sappho-digital.com/relation/bibl_a96f9c8c_sappho-work>,
         <https://sappho-digital.com/relation/bibl_a9873d93_sappho-work>,
         <https://sappho-digital.com/relation/bibl_aa26251a_sappho-work>,
@@ -321736,6 +321801,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/relation/bibl_c579184e_sappho-work>,
         <https://sappho-digital.com/relation/bibl_c5d5fb52_sappho-work>,
         <https://sappho-digital.com/relation/bibl_c5f3cabb_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_c610g6c0_sappho-work>,
         <https://sappho-digital.com/relation/bibl_c625355c_sappho-work>,
         <https://sappho-digital.com/relation/bibl_c659b156_sappho-work>,
         <https://sappho-digital.com/relation/bibl_c66632aa_sappho-work>,
