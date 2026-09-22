@@ -7036,6 +7036,11 @@
         "Interpretation of Intertextual Relation between Sappho. Scherben – Skizzen. Übersetzungen und Nachdichtungen and Sapphos Werk"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_2d304546_sappho-work> .
 
+<https://sappho-digital.com/feature/interpretation/bibl_2d39q5vx_sappho-work> a intro:INT_Interpretation ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen Sappho schläft und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between Sappho schläft and Sapphos Werk"@en ;
+    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_2d39q5vx_sappho-work> .
+
 <https://sappho-digital.com/feature/interpretation/bibl_2d98e80f_sappho-work> a intro:INT_Interpretation ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen bergen und Sapphos Werk"@de,
         "Interpretation of Intertextual Relation between bergen and Sapphos Werk"@en ;
@@ -45817,9 +45822,14 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_o4qqfh2c_sappho-work> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_o708fh9l_sappho-work> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation der intertextuellen Relation zwischen [??] und Sapphos Werk"@de,
-        "Interpretation of Intertextual Relation between [??] and Sapphos Werk"@en ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen [Gedicht] und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between [Gedicht] and Sapphos Werk"@en ;
     intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_o708fh9l_sappho-work> .
+
+<https://sappho-digital.com/feature/interpretation/bibl_o82aaasb_sappho-work> a intro:INT_Interpretation ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen Der Liebe Lust und Leid der Frau zur Frau und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between Der Liebe Lust und Leid der Frau zur Frau and Sapphos Werk"@en ;
+    intro:R17i_featureIsActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_o82aaasb_sappho-work> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_sappho_101_bibl_sappho_1> a intro:INT_Interpretation ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Fragment 101 Voigt und Fragment 1 Voigt"@de,
@@ -61039,6 +61049,12 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         "Interpretation of Intertextual Relation between Sappho. Scherben – Skizzen. Übersetzungen und Nachdichtungen and Sapphos Werk"@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_2d304546_sappho-work> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_2d304546_sappho-work> .
+
+<https://sappho-digital.com/actualization/interpretation/bibl_2d39q5vx_sappho-work> a intro:INT2_ActualizationOfFeature ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen Sappho schläft und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between Sappho schläft and Sapphos Werk"@en ;
+    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_2d39q5vx_sappho-work> ;
+    intro:R21_identifies <https://sappho-digital.com/relation/bibl_2d39q5vx_sappho-work> .
 
 <https://sappho-digital.com/actualization/interpretation/bibl_2d98e80f_sappho-work> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen bergen und Sapphos Werk"@de,
@@ -107535,10 +107551,16 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_o4qqfh2c_sappho-work> .
 
 <https://sappho-digital.com/actualization/interpretation/bibl_o708fh9l_sappho-work> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation der intertextuellen Relation zwischen [??] und Sapphos Werk"@de,
-        "Interpretation of Intertextual Relation between [??] and Sapphos Werk"@en ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen [Gedicht] und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between [Gedicht] and Sapphos Werk"@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_o708fh9l_sappho-work> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_o708fh9l_sappho-work> .
+
+<https://sappho-digital.com/actualization/interpretation/bibl_o82aaasb_sappho-work> a intro:INT2_ActualizationOfFeature ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen Der Liebe Lust und Leid der Frau zur Frau und Sapphos Werk"@de,
+        "Interpretation of Intertextual Relation between Der Liebe Lust und Leid der Frau zur Frau and Sapphos Werk"@en ;
+    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_o82aaasb_sappho-work> ;
+    intro:R21_identifies <https://sappho-digital.com/relation/bibl_o82aaasb_sappho-work> .
 
 <https://sappho-digital.com/actualization/interpretation/bibl_sappho_101_bibl_sappho_1> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Fragment 101 Voigt und Fragment 1 Voigt"@de,
@@ -115591,6 +115613,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_018f3f55> a lrmoo:F2_Expression ;
     rdfs:label "Die Kunstreise nach Hümpeldorf: Humoreske"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_018f3f55> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_018f3f55> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_018f3f55> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_018f3f55> ;
@@ -115642,6 +115665,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_037faa57> a lrmoo:F2_Expression ;
     rdfs:label "Die Heilige und ihr Narr. Bd. 1"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_037faa57> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_037faa57> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_037faa57> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_037faa57> ;
@@ -115734,6 +115758,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_062540cb> a lrmoo:F2_Expression ;
     rdfs:label "Gebet"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_062540cb> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_062540cb> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_062540cb> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_062540cb> ;
@@ -116054,6 +116079,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_10aa135f> a lrmoo:F2_Expression ;
     rdfs:label "Am Sapphofels"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_10aa135f> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_10aa135f> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_10aa135f> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_10aa135f> ;
@@ -116075,6 +116101,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_114c9da6> a lrmoo:F2_Expression ;
     rdfs:label "Zaubergeträufel"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_114c9da6> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_114c9da6> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_114c9da6> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_114c9da6> ;
@@ -116182,6 +116209,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_1583b2d6> a lrmoo:F2_Expression ;
     rdfs:label "Nero"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_1583b2d6> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_1583b2d6> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_1583b2d6> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_1583b2d6> ;
@@ -116202,6 +116230,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_1601528e> a lrmoo:F2_Expression ;
     rdfs:label "An die Sinarose"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_1601528e> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_1601528e> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_1601528e> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_1601528e> ;
@@ -116409,6 +116438,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_1ac52bab> a lrmoo:F2_Expression ;
     rdfs:label "Meine Reise im Orient, Bd. 2"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_1ac52bab> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_1ac52bab> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_1ac52bab> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_1ac52bab> ;
@@ -116441,6 +116471,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_1b432de5> a lrmoo:F2_Expression ;
     rdfs:label "Michel. Geschichte eines Deutschen unserer Zeit"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_1b432de5> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_1b432de5> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_1b432de5> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_1b432de5> ;
@@ -116451,6 +116482,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_1b76b1c6> a lrmoo:F2_Expression ;
     rdfs:label "Kassandra. Erzählung"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_1b76b1c6> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_1b76b1c6> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/218290083>,
         <https://sappho-digital.com/identifier/4120099-8>,
         <https://sappho-digital.com/identifier/Cassandra_(novel)>,
@@ -116470,6 +116502,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_1b85b469> a lrmoo:F2_Expression ;
     rdfs:label "Die Briefe des Fräulein Brandt"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_1b85b469> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_1b85b469> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_1b85b469> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_1b85b469> ;
@@ -116564,6 +116597,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_1ec70c71> a lrmoo:F2_Expression ;
     rdfs:label "Über die Wasser?"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_1ec70c71> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_1ec70c71> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_1ec70c71> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_1ec70c71> ;
@@ -116583,6 +116617,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_1f5c9a50> a lrmoo:F2_Expression ;
     rdfs:label "Reichsgräfin Gisela"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_1f5c9a50> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_1f5c9a50> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_1f5c9a50> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_1f5c9a50> ;
@@ -116613,6 +116648,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_1ff977cf> a lrmoo:F2_Expression ;
     rdfs:label "Welche Regen-Wolke hat dich verstecket"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_1ff977cf> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_1ff977cf> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_1ff977cf> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_1ff977cf> ;
@@ -116643,6 +116679,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_207071dc> a lrmoo:F2_Expression ;
     rdfs:label "Schattenspiel"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_207071dc> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_207071dc> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_207071dc> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_207071dc> ;
@@ -116738,6 +116775,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_230b90cb> a lrmoo:F2_Expression ;
     rdfs:label "Modeste"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_230b90cb> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_230b90cb> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/Q140038426>,
         <https://sappho-digital.com/identifier/bibl_230b90cb> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
@@ -116750,12 +116788,15 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_2318415b> a lrmoo:F2_Expression ;
     rdfs:label "Jean Pauls Briefe und bevorstehender Lebenslauf"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_2318415b> ;
-    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/Q141452824>,
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_2318415b> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/19145971378632330057>,
+        <https://sappho-digital.com/identifier/Q141452824>,
         <https://sappho-digital.com/identifier/bibl_2318415b> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_2318415b> ;
     lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_2318415b> ;
-    owl:sameAs <https://www.wikidata.org/entity/Q141452824> ;
+    owl:sameAs <https://viaf.org/viaf/19145971378632330057>,
+        <https://www.wikidata.org/entity/Q141452824> ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_2318415b_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_2318415b_sappho-work> .
 
@@ -116815,6 +116856,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_23e68160> a lrmoo:F2_Expression ;
     rdfs:label "Fliehende Nebel"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_23e68160> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_23e68160> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_23e68160> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_23e68160> ;
@@ -116855,6 +116897,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_24e41412> a lrmoo:F2_Expression ;
     rdfs:label "Der Thee"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_24e41412> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_24e41412> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_24e41412> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_24e41412> ;
@@ -116907,6 +116950,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_264bf5aa> a lrmoo:F2_Expression ;
     rdfs:label "Isegrimm: vaterländischer Roman"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_264bf5aa> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_264bf5aa> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/4252550-0>,
         <https://sappho-digital.com/identifier/Q42191597>,
         <https://sappho-digital.com/identifier/bibl_264bf5aa> ;
@@ -116990,6 +117034,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_27f060ff> a lrmoo:F2_Expression ;
     rdfs:label "Geheilter Wahn"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_27f060ff> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_27f060ff> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_27f060ff> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_27f060ff> ;
@@ -117020,6 +117065,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_287c0e50> a lrmoo:F2_Expression ;
     rdfs:label "Vierte Elegie"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_287c0e50> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_287c0e50> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_287c0e50> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_287c0e50> ;
@@ -117030,6 +117076,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_28fe3b6a> a lrmoo:F2_Expression ;
     rdfs:label "Liebstes Kind"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_28fe3b6a> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_28fe3b6a> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_28fe3b6a> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_28fe3b6a> ;
@@ -117157,6 +117204,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_2cb6f632> a lrmoo:F2_Expression ;
     rdfs:label "Serapis. Historischer Roman"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_2cb6f632> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_2cb6f632> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/2923165326342416290000>,
         <https://sappho-digital.com/identifier/Q141489891>,
         <https://sappho-digital.com/identifier/bibl_2cb6f632> ;
@@ -117171,6 +117219,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_2cc74cd9> a lrmoo:F2_Expression ;
     rdfs:label "Gräfin Erikas Lehr- und Wanderjahre: Roman"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_2cc74cd9> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_2cc74cd9> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/308617083>,
         <https://sappho-digital.com/identifier/Q141463215>,
         <https://sappho-digital.com/identifier/bibl_2cc74cd9> ;
@@ -117202,6 +117251,16 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_2d304546> ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_2d304546_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_2d304546_sappho-work> .
+
+<https://sappho-digital.com/expression/bibl_2d39q5vx> a lrmoo:F2_Expression ;
+    rdfs:label "Sappho schläft"@de ;
+    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_2d39q5vx> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_2d39q5vx> ;
+    ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
+    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_2d39q5vx> ;
+    lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_1bxezf8a> ;
+    intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_2d39q5vx_sappho-work> ;
+    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_2d39q5vx_sappho-work> .
 
 <https://sappho-digital.com/expression/bibl_2d98e80f> a lrmoo:F2_Expression ;
     rdfs:label "bergen"@de ;
@@ -117268,6 +117327,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_2ed74e05> a lrmoo:F2_Expression ;
     rdfs:label "Der getäuschte Amor"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_2ed74e05> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_2ed74e05> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_2ed74e05> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_2ed74e05> ;
@@ -117479,12 +117539,14 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_3363e3bf> a lrmoo:F2_Expression ;
     rdfs:label "Tief sind wir gestapelt. Gedichte"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_3363e3bf> ;
-    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/Q141453155>,
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/5885161274887447650003>,
+        <https://sappho-digital.com/identifier/Q141453155>,
         <https://sappho-digital.com/identifier/bibl_3363e3bf> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_3363e3bf> ;
     lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_3363e3bf> ;
-    owl:sameAs <https://www.wikidata.org/entity/Q141453155> ;
+    owl:sameAs <https://viaf.org/viaf/5885161274887447650003>,
+        <https://www.wikidata.org/entity/Q141453155> ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_3363e3bf_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_3363e3bf_sappho-work> .
 
@@ -117543,6 +117605,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_34a682cd> a lrmoo:F2_Expression ;
     rdfs:label "MUSE : POLYTROP"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_34a682cd> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_34a682cd> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_34a682cd> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_34a682cd> ;
@@ -117783,6 +117846,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_3b9adafa> a lrmoo:F2_Expression ;
     rdfs:label "Selbstverleugnung"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_3b9adafa> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_3b9adafa> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_3b9adafa> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_3b9adafa> ;
@@ -117803,6 +117867,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_3c2992d6> a lrmoo:F2_Expression ;
     rdfs:label "Das Zauberschloß"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_3c2992d6> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_3c2992d6> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/Q141452964>,
         <https://sappho-digital.com/identifier/bibl_3c2992d6> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
@@ -118130,6 +118195,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_4347ab1c> a lrmoo:F2_Expression ;
     rdfs:label "Eine hohe schimmernde Frau"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_4347ab1c> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_4347ab1c> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_4347ab1c> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_4347ab1c> ;
@@ -118245,6 +118311,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_46a138e7> a lrmoo:F2_Expression ;
     rdfs:label "Münchner Kindeln!"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_46a138e7> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_46a138e7> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_46a138e7> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_46a138e7> ;
@@ -118285,6 +118352,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_487766d2> a lrmoo:F2_Expression ;
     rdfs:label "Vorrede"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_487766d2> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_487766d2> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_487766d2> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_487766d2> ;
@@ -118405,6 +118473,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_4bdd1098> a lrmoo:F2_Expression ;
     rdfs:label "Das Kind von Goslar"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_4bdd1098> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_4bdd1098> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_4bdd1098> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_4bdd1098> ;
@@ -118579,6 +118648,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_540bb7e8> a lrmoo:F2_Expression ;
     rdfs:label "Rahel. Ein Buch des Andekens für ihre Freunde. Band 2"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_540bb7e8> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_540bb7e8> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_540bb7e8> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_540bb7e8> ;
@@ -118599,6 +118669,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_5445d372> a lrmoo:F2_Expression ;
     rdfs:label "Furcht der Geliebten"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_5445d372> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_5445d372> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_5445d372> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_5445d372> ;
@@ -118689,6 +118760,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_56afe395> a lrmoo:F2_Expression ;
     rdfs:label "Eine Rundreise in Ansichtspostkarten"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_56afe395> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_56afe395> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_56afe395> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_56afe395> ;
@@ -118815,6 +118887,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_59424f81> a lrmoo:F2_Expression ;
     rdfs:label "Briefe zweier Römerinnen aus den Zeiten des Nero"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_59424f81> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_59424f81> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_59424f81> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_59424f81> ;
@@ -118826,12 +118899,14 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     rdfs:label "Die Abenteuer des Don Sylvio von Rosalva"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_59b9f746> ;
     ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_59b9f746> ;
-    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/Q140036856>,
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/316312134>,
+        <https://sappho-digital.com/identifier/Q140036856>,
         <https://sappho-digital.com/identifier/bibl_59b9f746> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_59b9f746> ;
     lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_59b9f746> ;
-    owl:sameAs <https://www.wikidata.org/entity/Q140036856> ;
+    owl:sameAs <https://viaf.org/viaf/316312134>,
+        <https://www.wikidata.org/entity/Q140036856> ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_59b9f746_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_59b9f746_sappho-work> .
 
@@ -118859,6 +118934,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_5ab1f6c0> a lrmoo:F2_Expression ;
     rdfs:label "Beug dich, Fremder, liebend hinab"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_5ab1f6c0> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_5ab1f6c0> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_5ab1f6c0> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_5ab1f6c0> ;
@@ -118880,6 +118956,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_5b2e4b04> a lrmoo:F2_Expression ;
     rdfs:label "Nie wird das Bild mir blasser"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_5b2e4b04> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_5b2e4b04> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_5b2e4b04> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_5b2e4b04> ;
@@ -118912,6 +118989,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_5c0e3b53> a lrmoo:F2_Expression ;
     rdfs:label "Erneste. Roman"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_5c0e3b53> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_5c0e3b53> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_5c0e3b53> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_5c0e3b53> ;
@@ -119027,6 +119105,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_5dc89088> a lrmoo:F2_Expression ;
     rdfs:label "Grotesken"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_5dc89088> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_5dc89088> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/Q141453018>,
         <https://sappho-digital.com/identifier/bibl_5dc89088> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
@@ -119039,6 +119118,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_5dd94111> a lrmoo:F2_Expression ;
     rdfs:label "An Jakob Burckhardt"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_5dd94111> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_5dd94111> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_5dd94111> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_5dd94111> ;
@@ -119060,6 +119140,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_5f13359e> a lrmoo:F2_Expression ;
     rdfs:label "An die heilige Caecilie"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_5f13359e> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_5f13359e> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_5f13359e> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_5f13359e> ;
@@ -119225,6 +119306,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_6313cc60> a lrmoo:F2_Expression ;
     rdfs:label "Die Schauspielerin"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_6313cc60> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_6313cc60> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_6313cc60> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_6313cc60> ;
@@ -119245,6 +119327,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_633e1efb> a lrmoo:F2_Expression ;
     rdfs:label "Der alte Poet"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_633e1efb> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_633e1efb> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_633e1efb> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_633e1efb> ;
@@ -119327,6 +119410,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_65e7174a> a lrmoo:F2_Expression ;
     rdfs:label "Die Hexe von Endor. Roman"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_65e7174a> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_65e7174a> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/Q141494994>,
         <https://sappho-digital.com/identifier/bibl_65e7174a> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
@@ -119413,6 +119497,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_69625321> a lrmoo:F2_Expression ;
     rdfs:label "Frühlingstaumel"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_69625321> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_69625321> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_69625321> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_69625321> ;
@@ -119626,6 +119711,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_70ea4274> a lrmoo:F2_Expression ;
     rdfs:label "Auf der Harzreise"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_70ea4274> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_70ea4274> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_70ea4274> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_70ea4274> ;
@@ -119656,6 +119742,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_7161b279> a lrmoo:F2_Expression ;
     rdfs:label "In der elften Stunde"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_7161b279> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_7161b279> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_7161b279> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_7161b279> ;
@@ -119843,6 +119930,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_77346e72> a lrmoo:F2_Expression ;
     rdfs:label "Der Vesuv im December 1830"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_77346e72> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_77346e72> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_77346e72> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_77346e72> ;
@@ -119889,6 +119977,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_77fb2bf2> a lrmoo:F2_Expression ;
     rdfs:label "Lobet den Herren alle, die ihn fürchten"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_77fb2bf2> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_77fb2bf2> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_77fb2bf2> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_77fb2bf2> ;
@@ -119950,6 +120039,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_796128cc> a lrmoo:F2_Expression ;
     rdfs:label "Im Schatten des Todes: Roman"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_796128cc> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_796128cc> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_796128cc> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_796128cc> ;
@@ -120072,6 +120162,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_7cac16f7> a lrmoo:F2_Expression ;
     rdfs:label "Ziellose Liebe"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_7cac16f7> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_7cac16f7> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_7cac16f7> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_7cac16f7> ;
@@ -120197,12 +120288,14 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_80681a89> a lrmoo:F2_Expression ;
     rdfs:label "Empor!"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_80681a89> ;
-    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/Q140038387>,
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/6777151474998200490001>,
+        <https://sappho-digital.com/identifier/Q140038387>,
         <https://sappho-digital.com/identifier/bibl_80681a89> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_80681a89> ;
     lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_80681a89> ;
-    owl:sameAs <https://www.wikidata.org/entity/Q140038387> ;
+    owl:sameAs <https://viaf.org/viaf/6777151474998200490001>,
+        <https://www.wikidata.org/entity/Q140038387> ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_80681a89_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_80681a89_sappho-work> .
 
@@ -120319,6 +120412,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_82b03de6> a lrmoo:F2_Expression ;
     rdfs:label "Kärrekiek. Roman in zwei Büchern"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_82b03de6> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_82b03de6> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_82b03de6> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_82b03de6> ;
@@ -120393,6 +120487,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_85b3aa8d> a lrmoo:F2_Expression ;
     rdfs:label "Odysseus’ Heimkehr. Humoristischer Gesellschaftsroman aus Oesterreich"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_85b3aa8d> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_85b3aa8d> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_85b3aa8d> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_85b3aa8d> ;
@@ -120430,6 +120525,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_8673c66b> a lrmoo:F2_Expression ;
     rdfs:label "Nachtstück"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_8673c66b> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_8673c66b> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_8673c66b> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_8673c66b> ;
@@ -120627,6 +120723,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_88e7dc50> a lrmoo:F2_Expression ;
     rdfs:label "Der Seelenkrieg"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_88e7dc50> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_88e7dc50> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_88e7dc50> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_88e7dc50> ;
@@ -120675,6 +120772,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_8af570f1> a lrmoo:F2_Expression ;
     rdfs:label "Wohlgestalt des Menschen"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_8af570f1> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_8af570f1> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_8af570f1> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_8af570f1> ;
@@ -120685,6 +120783,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_8b35dcd5> a lrmoo:F2_Expression ;
     rdfs:label "Winlof, der Schöngeist"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_8b35dcd5> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_8b35dcd5> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_8b35dcd5> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_8b35dcd5> ;
@@ -120725,6 +120824,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_8bfd685a> a lrmoo:F2_Expression ;
     rdfs:label "Frühling und Unschuld"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_8bfd685a> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_8bfd685a> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_8bfd685a> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_8bfd685a> ;
@@ -120804,6 +120904,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_8d8ee5c3> a lrmoo:F2_Expression ;
     rdfs:label "Quittenpastete"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_8d8ee5c3> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_8d8ee5c3> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_8d8ee5c3> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_8d8ee5c3> ;
@@ -120924,6 +121025,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_8fe4fc06> a lrmoo:F2_Expression ;
     rdfs:label "Erinnerung"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_8fe4fc06> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_8fe4fc06> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_8fe4fc06> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_8fe4fc06> ;
@@ -121046,12 +121148,14 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_9335ab10> a lrmoo:F2_Expression ;
     rdfs:label "Engelsbrücke. Römische Betrachtungen"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_9335ab10> ;
-    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/Q140037109>,
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/205798051>,
+        <https://sappho-digital.com/identifier/Q140037109>,
         <https://sappho-digital.com/identifier/bibl_9335ab10> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_9335ab10> ;
     lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_9335ab10> ;
-    owl:sameAs <https://www.wikidata.org/entity/Q140037109> ;
+    owl:sameAs <https://viaf.org/viaf/205798051>,
+        <https://www.wikidata.org/entity/Q140037109> ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_9335ab10_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_9335ab10_sappho-work> .
 
@@ -121243,6 +121347,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_9807b0c9> a lrmoo:F2_Expression ;
     rdfs:label "Die Maltheser"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_9807b0c9> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_9807b0c9> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_9807b0c9> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_9807b0c9> ;
@@ -121439,6 +121544,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_9b8bb035> a lrmoo:F2_Expression ;
     rdfs:label "Der Kaiser, Bd. 1"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_9b8bb035> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_9b8bb035> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_9b8bb035> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_9b8bb035> ;
@@ -121545,6 +121651,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_a004d085> a lrmoo:F2_Expression ;
     rdfs:label "Eine Frau und vier Verehrer. Novelle"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_a004d085> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_a004d085> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_a004d085> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_a004d085> ;
@@ -121676,6 +121783,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_a4677b3b> a lrmoo:F2_Expression ;
     rdfs:label "Sybilla Holm"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_a4677b3b> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_a4677b3b> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_a4677b3b> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_a4677b3b> ;
@@ -121984,6 +122092,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_ab99e30c> a lrmoo:F2_Expression ;
     rdfs:label "Per aspera: Historischer Roman"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_ab99e30c> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_ab99e30c> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/1373943033>,
         <https://sappho-digital.com/identifier/Q107962914>,
         <https://sappho-digital.com/identifier/bibl_ab99e30c> ;
@@ -122009,6 +122118,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_ac0c47b5> a lrmoo:F2_Expression ;
     rdfs:label "Der bessere Teil"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_ac0c47b5> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_ac0c47b5> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_ac0c47b5> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_ac0c47b5> ;
@@ -122018,6 +122128,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_ac12690c> a lrmoo:F2_Expression ;
     rdfs:label "An Se. Hochwürden Gnaden den Herrn Domdechant Freyherrn von Spiegel"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_ac12690c> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_ac12690c> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_ac12690c> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_ac12690c> ;
@@ -122029,10 +122140,16 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     rdfs:label "Schwester Monika"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_ac17a500> ;
     ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_ac17a500> ;
-    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_ac17a500> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/196646219>,
+        <https://sappho-digital.com/identifier/Q85854812>,
+        <https://sappho-digital.com/identifier/Sœur_Monika>,
+        <https://sappho-digital.com/identifier/bibl_ac17a500> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_ac17a500> ;
     lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_ac17a500> ;
+    owl:sameAs <https://dbpedia.org/resource/Sœur_Monika>,
+        <https://www.goodreads.com/work/show/196646219>,
+        <https://www.wikidata.org/entity/Q85854812> ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_ac17a500_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_ac17a500_sappho-work> .
 
@@ -122049,6 +122166,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_acd99842> a lrmoo:F2_Expression ;
     rdfs:label "Die Prüfung. Eine Novelle aus dem Lande der Romantik"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_acd99842> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_acd99842> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_acd99842> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_acd99842> ;
@@ -122133,6 +122251,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_ae2e4b95> a lrmoo:F2_Expression ;
     rdfs:label "Die Wallhecke"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_ae2e4b95> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_ae2e4b95> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_ae2e4b95> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_ae2e4b95> ;
@@ -122154,6 +122273,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_ae9ee9b6> a lrmoo:F2_Expression ;
     rdfs:label "Erste, zweite und dritte Liebe. Eine Erzählung"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_ae9ee9b6> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_ae9ee9b6> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_ae9ee9b6> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_ae9ee9b6> ;
@@ -122213,6 +122333,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_afc48987> a lrmoo:F2_Expression ;
     rdfs:label "Silberakkorde"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_afc48987> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_afc48987> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_afc48987> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_afc48987> ;
@@ -122274,6 +122395,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_b07feca9> a lrmoo:F2_Expression ;
     rdfs:label "Ach Doktor, meine Nerven!"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_b07feca9> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_b07feca9> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_b07feca9> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_b07feca9> ;
@@ -122315,6 +122437,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_b1251b2d> a lrmoo:F2_Expression ;
     rdfs:label "Am Sapphofels"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_b1251b2d> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_b1251b2d> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_b1251b2d> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_b1251b2d> ;
@@ -122447,6 +122570,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_b3da0858> a lrmoo:F2_Expression ;
     rdfs:label "Fünfundzwanzig Bräute. Schelmenroman"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_b3da0858> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_b3da0858> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_b3da0858> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_b3da0858> ;
@@ -122542,6 +122666,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_b7b7d745> a lrmoo:F2_Expression ;
     rdfs:label "Was des Himmels Schlüße verhängen"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_b7b7d745> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_b7b7d745> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_b7b7d745> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_b7b7d745> ;
@@ -122603,6 +122728,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_b97aa883> a lrmoo:F2_Expression ;
     rdfs:label "Eva Siebeck"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_b97aa883> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_b97aa883> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_b97aa883> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_b97aa883> ;
@@ -122890,6 +123016,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_c1ceb83a> a lrmoo:F2_Expression ;
     rdfs:label "Giuliano. Ein Roman"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_c1ceb83a> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_c1ceb83a> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/Q141262158>,
         <https://sappho-digital.com/identifier/bibl_c1ceb83a> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
@@ -122938,6 +123065,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_c2705125> a lrmoo:F2_Expression ;
     rdfs:label "Thirsis und Damons freundschaftliche Lieder"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_c2705125> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_c2705125> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_c2705125> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_c2705125> ;
@@ -123125,6 +123253,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_c66a6e47> a lrmoo:F2_Expression ;
     rdfs:label "Warnung"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_c66a6e47> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_c66a6e47> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_c66a6e47> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_c66a6e47> ;
@@ -123153,6 +123282,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_c732c63d> a lrmoo:F2_Expression ;
     rdfs:label "Gräberschmuck"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_c732c63d> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_c732c63d> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_c732c63d> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_c732c63d> ;
@@ -123260,6 +123390,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_ca1d9269> a lrmoo:F2_Expression ;
     rdfs:label "Der Vorsatz"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_ca1d9269> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_ca1d9269> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_ca1d9269> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_ca1d9269> ;
@@ -123270,6 +123401,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_ca724efb> a lrmoo:F2_Expression ;
     rdfs:label "Eine Geschichte"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_ca724efb> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_ca724efb> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_ca724efb> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_ca724efb> ;
@@ -123363,6 +123495,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_cdcb6ccb> a lrmoo:F2_Expression ;
     rdfs:label "Betonstufen, die Meere"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_cdcb6ccb> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_cdcb6ccb> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_cdcb6ccb> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_cdcb6ccb> ;
@@ -123640,6 +123773,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_d319f449> a lrmoo:F2_Expression ;
     rdfs:label "Von Genies und Kamelen"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_d319f449> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_d319f449> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/Q140038371>,
         <https://sappho-digital.com/identifier/bibl_d319f449> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
@@ -123754,6 +123888,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_d6aa3aa6> a lrmoo:F2_Expression ;
     rdfs:label "Das Treibhaus"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_d6aa3aa6> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_d6aa3aa6> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/214097412>,
         <https://sappho-digital.com/identifier/4099279-2>,
         <https://sappho-digital.com/identifier/886190>,
@@ -123806,6 +123941,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_d7823ccd> a lrmoo:F2_Expression ;
     rdfs:label "Des Herrn Begräbnüs"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_d7823ccd> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_d7823ccd> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_d7823ccd> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_d7823ccd> ;
@@ -123836,6 +123972,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_d83aea77> a lrmoo:F2_Expression ;
     rdfs:label "Reidlingen"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_d83aea77> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_d83aea77> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_d83aea77> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_d83aea77> ;
@@ -124287,6 +124424,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_e1172392> a lrmoo:F2_Expression ;
     rdfs:label "Die Tugend. Ode an Herrn Hofrath Drollinger. 1729"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_e1172392> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_e1172392> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_e1172392> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_e1172392> ;
@@ -124338,6 +124476,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_e30ff9e6> a lrmoo:F2_Expression ;
     rdfs:label "Der Weinkrug"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_e30ff9e6> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_e30ff9e6> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_e30ff9e6> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_e30ff9e6> ;
@@ -124390,6 +124529,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_e3bb5e0d> a lrmoo:F2_Expression ;
     rdfs:label "Owen Tudor, eine Reisegeschichte"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_e3bb5e0d> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_e3bb5e0d> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_e3bb5e0d> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_e3bb5e0d> ;
@@ -124846,6 +124986,7 @@ Philosophen zu Sanssouci"""@de ;
 <https://sappho-digital.com/expression/bibl_ecc1b304> a lrmoo:F2_Expression ;
     rdfs:label "Nicht das Ding rechtfertigt den Menschen"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_ecc1b304> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_ecc1b304> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_ecc1b304> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_ecc1b304> ;
@@ -124929,6 +125070,7 @@ Philosophen zu Sanssouci"""@de ;
 <https://sappho-digital.com/expression/bibl_eea2a9b0> a lrmoo:F2_Expression ;
     rdfs:label "An den Dohmherrn von Rochow, als er gesagt hatte, die Liebe müsse sie gelehrt haben, so schöne Verse zu machen"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_eea2a9b0> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_eea2a9b0> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_eea2a9b0> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_eea2a9b0> ;
@@ -125014,6 +125156,7 @@ Philosophen zu Sanssouci"""@de ;
 <https://sappho-digital.com/expression/bibl_eff6330f> a lrmoo:F2_Expression ;
     rdfs:label "Die Heilige vom Niederrhein"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_eff6330f> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_eff6330f> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/Q140038360>,
         <https://sappho-digital.com/identifier/bibl_eff6330f> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
@@ -125101,6 +125244,7 @@ Philosophen zu Sanssouci"""@de ;
 <https://sappho-digital.com/expression/bibl_f12847ba> a lrmoo:F2_Expression ;
     rdfs:label "Aus guter Familie"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_f12847ba> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_f12847ba> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/4404888-9>,
         <https://sappho-digital.com/identifier/Aus_guter_Familie>,
         <https://sappho-digital.com/identifier/Q125925878>,
@@ -125188,6 +125332,7 @@ Philosophen zu Sanssouci"""@de ;
 <https://sappho-digital.com/expression/bibl_f28a176c> a lrmoo:F2_Expression ;
     rdfs:label "Albert und Albertine"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_f28a176c> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_f28a176c> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/Q141474798>,
         <https://sappho-digital.com/identifier/bibl_f28a176c> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
@@ -125349,6 +125494,7 @@ Philosophen zu Sanssouci"""@de ;
 <https://sappho-digital.com/expression/bibl_f894f0c1> a lrmoo:F2_Expression ;
     rdfs:label "Aspasia. Ein Künstler- und Liebesroman aus Alt-Hellas"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_f894f0c1> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_f894f0c1> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_f894f0c1> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_f894f0c1> ;
@@ -125430,6 +125576,7 @@ Philosophen zu Sanssouci"""@de ;
 <https://sappho-digital.com/expression/bibl_fb4735cb> a lrmoo:F2_Expression ;
     rdfs:label "Auf die Hochfreyherrlich-Bachovische und von Difurtische Verbindung zu Gotha den 24 May 1746"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_fb4735cb> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_fb4735cb> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_fb4735cb> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_fb4735cb> ;
@@ -125440,6 +125587,7 @@ Philosophen zu Sanssouci"""@de ;
 <https://sappho-digital.com/expression/bibl_fb579ef2> a lrmoo:F2_Expression ;
     rdfs:label "Lustige Sappho"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_fb579ef2> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_fb579ef2> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_fb579ef2> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_fb579ef2> ;
@@ -125498,6 +125646,7 @@ Philosophen zu Sanssouci"""@de ;
 <https://sappho-digital.com/expression/bibl_fc4d31ad> a lrmoo:F2_Expression ;
     rdfs:label "Bürgerin Louise: Roman"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_fc4d31ad> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_fc4d31ad> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_fc4d31ad> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_fc4d31ad> ;
@@ -125539,6 +125688,7 @@ Philosophen zu Sanssouci"""@de ;
 <https://sappho-digital.com/expression/bibl_fd9efcbc> a lrmoo:F2_Expression ;
     rdfs:label "Eine kranke Braut an ihren Geliebten"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_fd9efcbc> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_fd9efcbc> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_fd9efcbc> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_fd9efcbc> ;
@@ -125601,6 +125751,7 @@ Philosophen zu Sanssouci"""@de ;
 <https://sappho-digital.com/expression/bibl_ff22fb94> a lrmoo:F2_Expression ;
     rdfs:label "Die Schwestern: Roman"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_ff22fb94> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_ff22fb94> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_ff22fb94> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_ff22fb94> ;
@@ -125651,13 +125802,25 @@ Philosophen zu Sanssouci"""@de ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_o4qqfh2c_sappho-work> .
 
 <https://sappho-digital.com/expression/bibl_o708fh9l> a lrmoo:F2_Expression ;
-    rdfs:label "[??]"@de ;
+    rdfs:label "[Gedicht]"@de ;
+    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_o708fh9l> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_o708fh9l> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_o708fh9l> ;
     lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_149u91j4> ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_o708fh9l_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_o708fh9l_sappho-work> .
+
+<https://sappho-digital.com/expression/bibl_o82aaasb> a lrmoo:F2_Expression ;
+    rdfs:label "Der Liebe Lust und Leid der Frau zur Frau"@de ;
+    ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_o82aaasb> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_o82aaasb> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_o82aaasb> ;
+    ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
+    lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_o82aaasb> ;
+    lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_o82aaasb> ;
+    intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_o82aaasb_sappho-work> ;
+    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_o82aaasb_sappho-work> .
 
 <https://sappho-digital.com/expression/bibl_sappho_166> a lrmoo:F2_Expression ;
     rdfs:label "Expression von Fragment 166 Voigt"@de,
@@ -127800,6 +127963,15 @@ Philosophen zu Sanssouci"""@de ;
     intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_2d304546> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_2d304546_sappho-work> ;
     intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_2d304546>,
+        <https://sappho-digital.com/work/sappho-work> .
+
+<https://sappho-digital.com/relation/bibl_2d39q5vx_sappho-work> a intro:INT31_IntertextualRelation ;
+    rdfs:label "Intertextuelle Relation zwischen Sappho schläft und Sapphos Werk"@de,
+        "Intertextual Relation between Sappho schläft and Sapphos Werk"@en ;
+    intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
+    intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_2d39q5vx> ;
+    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_2d39q5vx_sappho-work> ;
+    intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_2d39q5vx>,
         <https://sappho-digital.com/work/sappho-work> .
 
 <https://sappho-digital.com/relation/bibl_2d98e80f_sappho-work> a intro:INT31_IntertextualRelation ;
@@ -136077,12 +136249,21 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/work/sappho-work> .
 
 <https://sappho-digital.com/relation/bibl_o708fh9l_sappho-work> a intro:INT31_IntertextualRelation ;
-    rdfs:label "Intertextuelle Relation zwischen [??] und Sapphos Werk"@de,
-        "Intertextual Relation between [??] and Sapphos Werk"@en ;
+    rdfs:label "Intertextuelle Relation zwischen [Gedicht] und Sapphos Werk"@de,
+        "Intertextual Relation between [Gedicht] and Sapphos Werk"@en ;
     intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
     intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_o708fh9l> ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_o708fh9l_sappho-work> ;
     intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_o708fh9l>,
+        <https://sappho-digital.com/work/sappho-work> .
+
+<https://sappho-digital.com/relation/bibl_o82aaasb_sappho-work> a intro:INT31_IntertextualRelation ;
+    rdfs:label "Intertextuelle Relation zwischen Der Liebe Lust und Leid der Frau zur Frau und Sapphos Werk"@de,
+        "Intertextual Relation between Der Liebe Lust und Leid der Frau zur Frau and Sapphos Werk"@en ;
+    intro:R12_hasReferredToEntity <https://sappho-digital.com/work/sappho-work> ;
+    intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_o82aaasb> ;
+    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_o82aaasb_sappho-work> ;
+    intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_o82aaasb>,
         <https://sappho-digital.com/work/sappho-work> .
 
 <https://sappho-digital.com/relation/bibl_ui5a596f_sappho-work> a intro:INT31_IntertextualRelation ;
@@ -278167,6 +278348,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_0a0e461e> a lrmoo:F2_Expression ;
     rdfs:label "computergedicht nr. 2"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_0a0e461e> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_0a0e461e> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_0a0e461e> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_0a0e461e> ;
@@ -281362,6 +281544,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_f8609041> a lrmoo:F2_Expression ;
     rdfs:label "Sappho"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_f8609041> ;
+    ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_f8609041> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_f8609041> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_f8609041> ;
@@ -285992,12 +286175,14 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     rdfs:label "Minona oder Die Angelsachsen. Ein tragisches Melodrama in vier Akten. Die Musik vom Herrn Kapellmeister J. A. P. Schulz [d. i. Johann Abraham Peter Schulz]"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_98b2a68e> ;
     ecrm:P138i_has_representation <https://sappho-digital.com/digital/bibl_98b2a68e> ;
-    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/Q120176353>,
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/6168165326582416290006>,
+        <https://sappho-digital.com/identifier/Q120176353>,
         <https://sappho-digital.com/identifier/bibl_98b2a68e> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Drama> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_98b2a68e> ;
     lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_98b2a68e> ;
-    owl:sameAs <https://www.wikidata.org/entity/Q120176353> ;
+    owl:sameAs <https://viaf.org/viaf/6168165326582416290006>,
+        <https://www.wikidata.org/entity/Q120176353> ;
     intro:R12i_isReferredToEntity <https://sappho-digital.com/relation/bibl_00e9aff1_bibl_98b2a68e>,
         <https://sappho-digital.com/relation/bibl_0434022c_bibl_98b2a68e>,
         <https://sappho-digital.com/relation/bibl_0491bde2_bibl_98b2a68e>,
@@ -295373,12 +295558,14 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/expression/bibl_f4da59f4> a lrmoo:F2_Expression ;
     rdfs:label "Sappho. Roman"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_f4da59f4> ;
-    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/Q120198614>,
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/2742160062442535790007>,
+        <https://sappho-digital.com/identifier/Q120198614>,
         <https://sappho-digital.com/identifier/bibl_f4da59f4> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Prosa> ;
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_f4da59f4> ;
     lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_f4da59f4> ;
-    owl:sameAs <https://www.wikidata.org/entity/Q120198614> ;
+    owl:sameAs <https://viaf.org/viaf/2742160062442535790007>,
+        <https://www.wikidata.org/entity/Q120198614> ;
     intro:R12i_isReferredToEntity <https://sappho-digital.com/relation/bibl_0bd2c59f_bibl_f4da59f4>,
         <https://sappho-digital.com/relation/bibl_1bf78f84_bibl_f4da59f4>,
         <https://sappho-digital.com/relation/bibl_2660d82e_bibl_f4da59f4>,
@@ -320375,6 +320562,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/relation/bibl_2cc74cd9_sappho-work>,
         <https://sappho-digital.com/relation/bibl_2cdd6f9c_sappho-work>,
         <https://sappho-digital.com/relation/bibl_2d304546_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_2d39q5vx_sappho-work>,
         <https://sappho-digital.com/relation/bibl_2d98e80f_sappho-work>,
         <https://sappho-digital.com/relation/bibl_2dc11300_sappho-work>,
         <https://sappho-digital.com/relation/bibl_2dce403c_sappho-work>,
@@ -321265,6 +321453,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/relation/bibl_o1qlf92w_sappho-work>,
         <https://sappho-digital.com/relation/bibl_o4qqfh2c_sappho-work>,
         <https://sappho-digital.com/relation/bibl_o708fh9l_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_o82aaasb_sappho-work>,
         <https://sappho-digital.com/relation/bibl_ui5a596f_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_009ef370_sappho-work>,
         <https://sappho-digital.com/relation/bibl_00e10174_sappho-work>,
@@ -321438,6 +321627,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/relation/bibl_2cc74cd9_sappho-work>,
         <https://sappho-digital.com/relation/bibl_2cdd6f9c_sappho-work>,
         <https://sappho-digital.com/relation/bibl_2d304546_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_2d39q5vx_sappho-work>,
         <https://sappho-digital.com/relation/bibl_2d98e80f_sappho-work>,
         <https://sappho-digital.com/relation/bibl_2dc11300_sappho-work>,
         <https://sappho-digital.com/relation/bibl_2dce403c_sappho-work>,
@@ -322328,6 +322518,7 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/relation/bibl_o1qlf92w_sappho-work>,
         <https://sappho-digital.com/relation/bibl_o4qqfh2c_sappho-work>,
         <https://sappho-digital.com/relation/bibl_o708fh9l_sappho-work>,
+        <https://sappho-digital.com/relation/bibl_o82aaasb_sappho-work>,
         <https://sappho-digital.com/relation/bibl_ui5a596f_sappho-work> .
 
 <https://sappho-digital.com/feature/person_ref/person_e585b2a779019b7e> intro:R22_providesSimilarityForRelation <https://sappho-digital.com/relation/bibl_00e9aff1_bibl_0434022c>,
