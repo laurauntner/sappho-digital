@@ -152,7 +152,7 @@ public class Reasoner {
 
         TurtleDocumentFormat ttlFormat = new TurtleDocumentFormat();
         ttlFormat.setPrefix("ecrm:",  "http://erlangen-crm.org/current/");
-        ttlFormat.setPrefix("intro:", "https://w3id.org/lso/intro/v1.0#");
+        ttlFormat.setPrefix("intro:", "https://w3id.org/lso/intro/");
         ttlFormat.setPrefix("lrmoo:", "http://iflastandards.info/ns/lrm/lrmoo/");
         ttlFormat.setPrefix("owl:",   "http://www.w3.org/2002/07/owl#");
         ttlFormat.setPrefix("prov:",  "http://www.w3.org/ns/prov#");
@@ -163,7 +163,7 @@ public class Reasoner {
 
         RDFXMLDocumentFormat rdfxmlFormat = new RDFXMLDocumentFormat();
         rdfxmlFormat.setPrefix("ecrm:",  "http://erlangen-crm.org/current/");
-        rdfxmlFormat.setPrefix("intro:", "https://w3id.org/lso/intro/v1.0#");
+        rdfxmlFormat.setPrefix("intro:", "https://w3id.org/lso/intro/");
         rdfxmlFormat.setPrefix("lrmoo:", "http://iflastandards.info/ns/lrm/lrmoo/");
         rdfxmlFormat.setPrefix("owl:",   "http://www.w3.org/2002/07/owl#");
         rdfxmlFormat.setPrefix("prov:",  "http://www.w3.org/ns/prov#");
@@ -247,10 +247,10 @@ public class Reasoner {
      */
     private static void addImportMappings(OWLOntologyManager manager) {
 
-        // INTRO v1.0
+        // INTRO v1.0 (ontology IRI https://w3id.org/lso/intro/, version IRI .../v1.0)
         mapLocal(manager, "imports/INTRO.owl",
                 "https://w3id.org/lso/intro/v1.0",
-                "https://w3id.org/lso/intro/v1.0#");
+                "https://w3id.org/lso/intro/");
 
         // LRMoo 1.1.1 (imports CIDOC CRM 7.1.3, which is still resolved online)
         mapLocal(manager, "imports/LRMoo.owl",
