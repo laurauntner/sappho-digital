@@ -1,6 +1,6 @@
 # Competency question 3: Which phenomena do Christine Brückner's »Vergeßt den Namen des Eisvogels nicht« and Maria Modena's »Sappho« share, and of which type are they?
 PREFIX ecrm: <http://erlangen-crm.org/current/>
-PREFIX intro: <https://w3id.org/lso/intro/v1.0#>
+PREFIX intro: <https://w3id.org/lso/intro/>
 PREFIX lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/>
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -17,7 +17,7 @@ WHERE {
             intro:R22i_relationIsBasedOnSimilarity ?feature .
   ?feature a ?klasse .
   FILTER(?klasse != owl:NamedIndividual)
-  BIND(STRAFTER(STR(?klasse), "#") AS ?typ)
+  BIND(REPLACE(STR(?klasse), "^.*[/#]", "") AS ?typ)
 }
 GROUP BY ?typ
 ORDER BY DESC(?anzahl)
