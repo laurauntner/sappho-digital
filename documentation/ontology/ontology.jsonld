@@ -164,7 +164,7 @@
       },
       "dc:modified": {
         "@type": "xsd:date",
-        "@value": "2026-11-30"
+        "@value": "2026-12-01"
       },
       "dc:relation": {
         "@id": "https://sappho-digital.com"
@@ -1358,7 +1358,7 @@
       "@type": "owl:Class",
       "rdfs:comment": {
         "@language": "en",
-        "@value": "This class represents characters as an INT9 Semantic Feature: fictional or fictionalized persons or other agents in a text or image. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)"
+        "@value": "This class represents characters as an INT9 Semantic Feature: fictional or fictionalized persons or other agents in a text or image. It does not comprise real-world persons or other agents themselves, which in CIDOC CRM are instances of E21 Person or other E39 Actors; a reference to such can be modeled as an INT18 Reference. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)"
       },
       "rdfs:label": {
         "@language": "en",

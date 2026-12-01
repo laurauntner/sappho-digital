@@ -21,7 +21,7 @@
     dc:creator <https://orcid.org/0000-0002-9649-0870> ;
     dc:creator "Laura Untner"^^xsd:string ;
     dc:issued "2026-02-01"^^xsd:date ;
-    dc:modified "2026-11-30"^^xsd:date ;
+    dc:modified "2026-12-01"^^xsd:date ;
     cc:licence <https://creativecommons.org/licenses/by/4.0/> ;
     dc:rights "This ontology is distributed under the Creative Commons Attribution 4.0 International Licence (CC-BY 4.0)." ;
     dc:description "This is an ontology developed in the project Sappho Digital by Laura Untner. It reuses the Erlangen OWL version of the CIDOC Conceptual Reference Model (CRM; ECRM 240307, based on CIDOC CRM 7.1.3), the object-oriented version of IFLA’s Library Reference Model (LRMoo; v1.1.1) and INTRO (the Intertextual, Interpictorial and Intermedial Relations Ontology; v1.0) to model basic biographical and bibliographical as well as intertextual information. The ontology has three modules that are connected with each other, see figure 1: https://raw.githubusercontent.com/laurauntner/sappho-digital/refs/heads/main/documentation/ontology/meta.png. The authors module models basic biographical information, see figure 2: https://raw.githubusercontent.com/laurauntner/sappho-digital/refs/heads/main/documentation/ontology/authors_simple.png. The works module models basic bibliographical information, see figure 3: https://raw.githubusercontent.com/laurauntner/sappho-digital/refs/heads/main/documentation/ontology/works_simple.png. The relations module models intertextual information, see figure 4: https://raw.githubusercontent.com/laurauntner/sappho-digital/refs/heads/main/documentation/ontology/relations_simple.png. For alignments with the Bibliographic Ontology (BIBO), the FRBR-aligned Bibliographic Ontology (FaBiO), the Citation Typing Ontology (CiTO), Dublin Core (DC), the Document Components Ontology (DoCo), the DraCor Ontology, the Friends of a Friend (FOAF) Ontology, the Functional Requirements for Bibliographic Records object-oriented (FRBRoo) extension to the CIDOC Conceptual Reference Model, the GOLEM Ontology for Narrative and Fiction, the Intertextuality Ontology, the Mining and Modeling Text (MiMoText) Ontology, the OntoPoetry/POSTDATA ontology (core and analysis modules), Schema.org, and the Ontologies of Under-Represented Writers and Books see https://github.com/laurauntner/sappho-digital/tree/main/documentation/alignments." ;
@@ -777,7 +777,7 @@ intro:INT_Character
     a               owl:Class ;
     rdfs:label      "INT Character"@en ;
     rdfs:subClassOf intro:INT9_SemanticFeature ;
-    rdfs:comment    """This class represents characters as an INT9 Semantic Feature: fictional or fictionalized persons or other agents in a text or image. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)"""@en .
+    rdfs:comment    """This class represents characters as an INT9 Semantic Feature: fictional or fictionalized persons or other agents in a text or image. It does not comprise real-world persons or other agents themselves, which in CIDOC CRM are instances of E21 Person or other E39 Actors; a reference to such can be modeled as an INT18 Reference. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)"""@en .
 
 
 intro:INT_Interpretation

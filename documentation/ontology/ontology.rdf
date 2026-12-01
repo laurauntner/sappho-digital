@@ -8,7 +8,7 @@
   xmlns:cc="http://creativecommons.org/ns#"
 >
   <owl:Ontology rdf:about="https://w3id.org/sappho-digital/ontology/">
-    <dc:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-30</dc:modified>
+    <dc:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dc:modified>
     <dc:title xml:lang="en">Sappho Digital Ontology</dc:title>
     <dc:creator rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Laura Untner</dc:creator>
     <dc:creator rdf:resource="https://orcid.org/0000-0002-9649-0870"/>
@@ -1167,7 +1167,7 @@
   <owl:Class rdf:about="https://w3id.org/lso/intro/INT_Character">
     <rdfs:subClassOf rdf:resource="https://w3id.org/lso/intro/INT9_SemanticFeature"/>
     <rdfs:label xml:lang="en">INT Character</rdfs:label>
-    <rdfs:comment xml:lang="en">This class represents characters as an INT9 Semantic Feature: fictional or fictionalized persons or other agents in a text or image. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
+    <rdfs:comment xml:lang="en">This class represents characters as an INT9 Semantic Feature: fictional or fictionalized persons or other agents in a text or image. It does not comprise real-world persons or other agents themselves, which in CIDOC CRM are instances of E21 Person or other E39 Actors; a reference to such can be modeled as an INT18 Reference. (Its occurrences in specific texts or images are INT2 Actualizations of Feature.)</rdfs:comment>
   </owl:Class>
   <owl:ObjectProperty rdf:about="https://w3id.org/lso/intro/R13_hasReferringEntity">
     <owl:inverseOf>
