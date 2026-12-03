@@ -6,6 +6,7 @@ import argparse
 import logging
 import re
 import sys
+import unicodedata
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable, Iterable, Iterator
@@ -65,6 +66,9 @@ LEGEND = (
     "(E) = Entstehungsdatum, (P) = Publikationsdatum. "
     "Die Texte sind nach dem frühesten bekannten Jahr gelistet. "
     "Die Angaben sind nicht bei jedem Eintrag vollständig. "
+    "Innerhalb eines Jahres sind die Einträge alphabetisch nach Autor_in (in der angegebenen Form, "
+    "also meist nach Vornamen) und Titel geordnet; nur ungefähr datierte Texte (z. B. 17. Jahrhundert) "
+    "stehen in der Mitte des jeweiligen Zeitraums. "
     "n. n. = nicht nach, o. T. = ohne Titel, o. A. = ohne Autor_innenangabe. "
     "Das vollständige, laufend aktualisierte Verzeichnis ist auf Sappho Digital abrufbar "
     "(https://sappho-digital.com)."
@@ -72,13 +76,14 @@ LEGEND = (
 
 
 def _pick_date(bibl: etree._Element) -> tuple[str, int | None]:
-    """Beschriftet alle Datierungen mit ihrer Art, früheste zuerst; das früheste Jahr dient zum Sortieren."""
+    """Beschriftet alle Datierungen mit ihrer Art, früheste zuerst (bei gleichem Jahr E vor P);
+    das früheste Jahr dient zum Sortieren."""
     dated = []
     for date in bibl.findall("t:date", NS):
         kind = date.get("type")
         year = _year(date)
         if kind in DATE_ABBREVIATIONS and year is not None:
-            dated.append((year, kind != "published", _text(date), DATE_ABBREVIATIONS[kind]))
+            dated.append((year, kind == "published", _text(date), DATE_ABBREVIATIONS[kind]))
     if not dated:
         return "", None
     labels: dict[str, list[str]] = {}
@@ -115,6 +120,13 @@ def _norm(value: str) -> str:
     return value.casefold().strip()
 
 
+def _sort_key(value: str) -> tuple:
+    """Deutsche Sortierung: Umlaute wie Grundbuchstaben (Ü = U, ß = ss), Zahlen numerisch (2 vor 10)."""
+    base = unicodedata.normalize("NFD", _norm(value))
+    base = "".join(ch for ch in base if not unicodedata.combining(ch)).replace("ß", "ss")
+    return tuple((0, int(part)) if part.isdigit() else (1, part) for part in re.split(r"(\d+)", base) if part)
+
+
 def select(
     entries: Iterable[Entry],
     genres: list[str],
@@ -142,7 +154,7 @@ def select(
 
     chosen = sorted(
         (e for e in entries if keep(e)),
-        key=lambda e: (e.sort_year is None, e.sort_year or 0, _norm(e.author_label), _norm(e.title)),
+        key=lambda e: (e.sort_year is None, e.sort_year or 0, _sort_key(e.author_label), _sort_key(e.title)),
     )
     if sample and sample < len(chosen):
         chosen = _evenly_spaced(chosen, sample)
@@ -156,7 +168,10 @@ def _evenly_spaced(items: list[Entry], n: int) -> list[Entry]:
 
 
 def _sentence(text: str) -> str:
-    return text if text.endswith((".", "!", "?")) else f"{text}."
+    """Schließt mit Punkt ab, ohne doppelte Satzzeichen (»…«., »Fragment,.«, »said:.«)."""
+    if text.endswith((".", "!", "?", "…")):
+        return text
+    return f"{text.rstrip(',;:').rstrip()}."
 
 
 def entry_text(e: Entry, fields: tuple[str, ...]) -> tuple[str, str]:

@@ -77,7 +77,7 @@
                     <title type="text">Der Autor. Drittes Stück</title>
                     <date type="published" when="1743">1743</date>
                     <bibl xml:id="bibl_6d27343b" ref="https://www.wikidata.org/entity/Q137690824">
-                        <title type="work">Belustigungen des Verstandes und Witzes</title>
+                        <title type="work">Belustigungen des Verstandes und des Witzes</title>
                     </bibl>
                     <author ref="https://www.wikidata.org/entity/Q111106" xml:id="author_3a578161">Karl Christian Gärtner</author>
                     <note type="genre">Prosa</note>
@@ -93,8 +93,17 @@
                     </bibl>
                     <author ref="https://www.wikidata.org/entity/Q75169" xml:id="author_d4eead4e">Justus Friedrich Wilhelm Zachariae</author>
                     <note type="genre">Prosa</note>
-                    <pubPlace ref="https://www.wikidata.org/entity/Q1794" xml:id="place_ae5c315b">Frankfurt</pubPlace>
+                    <pubPlace ref="https://www.wikidata.org/entity/Q1794" xml:id="place_ae5c315b">Frankfurt a. M.</pubPlace>
                     <ref target="https://books.google.com/books?id=a89LAAAAcAAJ">https://books.google.com/books?id=a89LAAAAcAAJ</ref>
+                </bibl>
+                <bibl ref="https://www.wikidata.org/entity/Q43598602" xml:id="bibl_2709b6e8">
+                    <title type="text">Wilhelmine oder der vermählte Pendant. Ein prosaisch comisches Gedicht</title>
+                    <date type="published" when="1764">1764</date>
+                    <author ref="https://www.wikidata.org/entity/Q70443" xml:id="author_d5ce330f">Moritz August von Thümmel</author>
+                    <note type="genre">Prosa</note>
+                    <pubPlace ref="https://www.wikidata.org/entity/Q2079" xml:id="place_efeaa516">Leipzig</pubPlace>
+                    <publisher ref="https://www.wikidata.org/entity/Q280215" xml:id="publisher_0449d307">M. G. Weidmanns Erben und Reich</publisher>
+                    <ref target="https://diglib.hab.de/drucke/lo-7535/start.htm">https://diglib.hab.de/drucke/lo-7535/start.htm</ref>
                 </bibl>
                 <bibl ref="https://www.wikidata.org/entity/Q140036856" xml:id="bibl_59b9f746">
                     <title type="text">Die Abenteuer des Don Sylvio von Rosalva</title>
@@ -109,7 +118,7 @@
                     <title type="text">Geschichte der Abderiten</title>
                     <date type="published" when="1774">1774</date>
                     <bibl xml:id="bibl_49136633" ref="https://www.wikidata.org/entity/Q1197395">
-                        <title type="work">Teutscher Merkur</title>
+                        <title type="work">Der Teutsche Merkur</title>
                     </bibl>
                     <author ref="https://www.wikidata.org/entity/Q154010" xml:id="author_7ea2d8de">Christoph Martin Wieland</author>
                     <note type="genre">Prosa</note>
@@ -173,7 +182,7 @@
                     <title type="text">Hildegard von Hohenthal. Dritter Theil</title>
                     <date type="created" notBefore="1786" notAfter="1794">1786–1794</date>
                     <date type="published" when="1796">1796</date>
-                    <author ref="https://www.wikidata.org/entity/Q64489" xml:id="author_6deae303">Wilhelm Heinse</author>
+                    <author ref="https://www.wikidata.org/entity/Q64489" xml:id="author_6deae303">Johann Jakob Wilhelm Heinse</author>
                     <note type="genre">Prosa</note>
                     <pubPlace ref="https://www.wikidata.org/entity/Q64" xml:id="place_d35a02eb">Berlin</pubPlace>
                     <publisher ref="https://www.wikidata.org/entity/Q139553320" xml:id="publisher_dff83d77">Vossische Buchhandlung</publisher>
@@ -372,7 +381,7 @@
                     <title type="text">Owen Tudor, eine Reisegeschichte</title>
                     <date type="published" when="1821">1821</date>
                     <bibl xml:id="bibl_f337748e">
-                        <title type="work">W. G. Beckers Taschenbuch zum geselligen Vergnügen auf das Jahr 1921</title>
+                        <title type="work">W. G. Beckers Taschenbuch zum geselligen Vergnügen auf das Jahr 1821</title>
                     </bibl>
                     <author ref="https://www.wikidata.org/entity/Q70988" xml:id="author_6b97b3e5">Ludwig Achim von Arnim</author>
                     <note type="genre">Prosa</note>
@@ -381,6 +390,18 @@
                     <publisher ref="https://www.wikidata.org/entity/Q97527" xml:id="publisher_5c6827bb">Georg Joachim Göschen</publisher>
                     <publisher ref="https://www.wikidata.org/entity/Q21898136" xml:id="publisher_9c2127ee">Carl Gerold’s Sohn Verlag</publisher>
                     <ref target="https://books.google.com/books?id=EM9XAAAAcAAJ">https://books.google.com/books?id=EM9XAAAAcAAJ</ref>
+                </bibl>
+                <bibl xml:id="bibl_233e838a">
+                    <title type="text">[Aphorismus]</title>
+                    <date type="created" when="1822">1822</date>
+                    <date type="published" when="1892">1892</date>
+                    <bibl xml:id="bibl_4e4a7f78">
+                        <title type="work">Grillparzers sämtliche Werke. Fünfte Ausgabe in zwanzig Bänden. Bd. 16: Studien zur Litteratur</title>
+                    </bibl>
+                    <author ref="https://www.wikidata.org/entity/Q154438" xml:id="author_37fcac67">Franz Grillparzer</author>
+                    <note type="genre">Prosa</note>
+                    <pubPlace ref="https://www.wikidata.org/entity/Q1022" xml:id="place_700b43a2">Stuttgart</pubPlace>
+                    <publisher ref="https://www.wikidata.org/entity/Q1136691" xml:id="publisher_d7432893">Cotta</publisher>
                 </bibl>
                 <bibl xml:id="bibl_21a4a374">
                     <title type="text">Zweiter Brief</title>
@@ -437,7 +458,7 @@
                     <publisher ref="https://www.wikidata.org/entity/Q62480832" xml:id="publisher_57x23eb0">Hoff</publisher>
                 </bibl>
                 <bibl xml:id="bibl_540bb7e8">
-                    <title type="text">Rahel. Ein Buch des Andekens für ihre Freunde. Band 2</title>
+                    <title type="text">Rahel. Ein Buch des Andenkens für ihre Freunde. Bd. 2</title>
                     <date type="published" when="1834">1834</date>
                     <author ref="https://www.wikidata.org/entity/Q61793" xml:id="author_d386b7e7">Rahel Varnhagen von Ense</author>
                     <note type="genre">Prosa</note>
@@ -502,7 +523,7 @@
                     <bibl xml:id="bibl_b3d0f556" ref="https://www.wikidata.org/entity/Q141452901">
                         <title type="work">Der Österreichische Zuschauer. Zeitschrift für Kunst, Wissenschaft und geistiges Leben</title>
                     </bibl>
-                    <author ref="https://www.wikidata.org/entity/Q94578406" xml:id="author_31f5aba0">Carl Frühauf</author>
+                    <author ref="https://www.wikidata.org/entity/Q94578406" xml:id="author_31f5aba0">Karl Raimund Frühauf</author>
                     <note type="genre">Prosa</note>
                     <pubPlace ref="https://www.wikidata.org/entity/Q1741" xml:id="place_95b8315b">Wien</pubPlace>
                     <publisher ref="https://www.wikidata.org/entity/Q98834927" xml:id="publisher_09a6d808">Karl Ueberreuter</publisher>
@@ -546,7 +567,7 @@
                     <title type="text">Saturns Leichenrede auf das Jahr 1841</title>
                     <date type="published" when="1842">1842</date>
                     <bibl xml:id="bibl_a282c8c8">
-                        <title type="work">Oesterreichischees Morgenblatt</title>
+                        <title type="work">Oesterreichisches Morgenblatt</title>
                     </bibl>
                     <author ref="https://www.wikidata.org/entity/Q94578406" xml:id="author_31f5aba0">Karl Raimund Frühauf</author>
                     <note type="genre">Prosa</note>
@@ -591,7 +612,7 @@
                         <title type="work">Agramer Zeitung</title>
                     </bibl>
                     <note type="genre">Prosa</note>
-                    <pubPlace ref="https://www.wikidata.org/entity/Q1435" xml:id="place_90f29601">Zagreb</pubPlace>
+                    <pubPlace ref="https://www.wikidata.org/entity/Q1435" xml:id="place_90f29601">Agram</pubPlace>
                 </bibl>
                 <bibl xml:id="bibl_701d3499">
                     <title type="text">Ein Besuch in Griechenland</title>
@@ -612,7 +633,7 @@
                     </bibl>
                     <author ref="https://www.wikidata.org/entity/Q55674445" xml:id="author_b1037de0">Julius Krebs</author>
                     <note type="genre">Prosa</note>
-                    <pubPlace ref="https://www.wikidata.org/entity/Q156080" xml:id="place_96ef0de9">Opava</pubPlace>
+                    <pubPlace ref="https://www.wikidata.org/entity/Q156080" xml:id="place_96ef0de9">Troppau</pubPlace>
                 </bibl>
                 <bibl ref="https://www.wikidata.org/entity/Q42191597" xml:id="bibl_264bf5aa">
                     <title type="text">Isegrimm: vaterländischer Roman</title>
@@ -717,7 +738,7 @@
                     <ref target="https://www.deutschestextarchiv.de/book/view/ebers_koenigstochter01_1864">https://www.deutschestextarchiv.de/book/view/ebers_koenigstochter01_1864</ref>
                 </bibl>
                 <bibl xml:id="bibl_55579bca">
-                    <title type="text">Eine Aegyptische Königstochter. Zweiter Band</title>
+                    <title type="text">Eine Aegyptische Königstochter. Historischer Roman. Zweiter Band</title>
                     <date type="published" when="1864">1864</date>
                     <author ref="https://www.wikidata.org/entity/Q62765" xml:id="author_caa5df32">Georg Ebers</author>
                     <note type="genre">Prosa</note>
@@ -726,7 +747,7 @@
                     <ref target="https://www.deutschestextarchiv.de/book/view/ebers_koenigstochter02_1864">https://www.deutschestextarchiv.de/book/view/ebers_koenigstochter02_1864</ref>
                 </bibl>
                 <bibl xml:id="bibl_3869ade7">
-                    <title type="text">Eine Aegyptische Königstochter. Dritter Band</title>
+                    <title type="text">Eine Aegyptische Königstochter. Historischer Roman. Dritter Band</title>
                     <date type="published" when="1864">1864</date>
                     <author ref="https://www.wikidata.org/entity/Q62765" xml:id="author_caa5df32">Georg Ebers</author>
                     <note type="genre">Prosa</note>
@@ -769,7 +790,7 @@
                     <author ref="https://www.wikidata.org/entity/Q60647" xml:id="author_48010049">Wilhelm Raabe</author>
                     <note type="genre">Prosa</note>
                     <pubPlace ref="https://www.wikidata.org/entity/Q2773" xml:id="place_0e5a73dc">Braunschweig</pubPlace>
-                    <publisher ref="https://www.wikidata.org/entity/Q1508580" xml:id="publisher_f513ce34">George Westermann</publisher>
+                    <publisher ref="https://www.wikidata.org/entity/Q2564847" xml:id="publisher_f513ce34">George Westermann</publisher>
                     <ref target="http://www.zeno.org/Literatur/M/Raabe,+Wilhelm/Romane/Der+Sch%C3%BCdderump/Sechsunddrei%C3%9Figstes+Kapitel">http://www.zeno.org/Literatur/M/Raabe,+Wilhelm/Romane/Der+Sch%C3%BCdderump/Sechsunddrei%C3%9Figstes+Kapitel</ref>
                 </bibl>
                 <bibl xml:id="bibl_58816f3d">
@@ -782,7 +803,7 @@
                     <pubPlace ref="https://www.wikidata.org/entity/Q1040" xml:id="place_2126faa6">Karlsruhe</pubPlace>
                 </bibl>
                 <bibl xml:id="bibl_d566b179">
-                    <title type="text">De meckelnbörgschen Montecchi un Capuletti oder De Reis' nah Konstantinopel</title>
+                    <title type="text">De meckelnbörgschen Montecchi un Capuletti oder De Reis’ nah Konstantinopel</title>
                     <date type="published" when="1868">1868</date>
                     <bibl xml:id="bibl_5e905991">
                         <title type="work">Sämmtliche Werke, Bd. 13</title>
@@ -884,7 +905,7 @@
                     <author ref="https://www.wikidata.org/entity/Q1381036" xml:id="author_fcbc13ca">Josef Calasanz Poestion</author>
                     <note type="genre">Prosa</note>
                     <pubPlace ref="https://www.wikidata.org/entity/Q2079" xml:id="place_efeaa516">Leipzig</pubPlace>
-                    <publisher xml:id="publisher_12deea84">Johann Friedrich Hartknoch</publisher>
+                    <publisher xml:id="publisher_3d05196c">Johann Friedrich Hartknoch</publisher>
                 </bibl>
                 <bibl xml:id="bibl_2019c742">
                     <title type="text">Schützende Hände</title>
@@ -900,7 +921,7 @@
                     <title type="text">Verlorene Blätter</title>
                     <date type="published" when="1879">1879</date>
                     <bibl xml:id="bibl_2ccc6a75" ref="https://www.wikidata.org/entity/Q567313">
-                        <title type="work">Norddeutsche allgemeine Zeitung</title>
+                        <title type="work">Norddeutsche Allgemeine Zeitung</title>
                     </bibl>
                     <author ref="https://www.wikidata.org/entity/Q138895284" xml:id="author_507bad6b">D. Beta</author>
                     <note type="genre">Prosa</note>
@@ -1043,7 +1064,7 @@
                     <title type="text">Zwei Seelen und ein Gedanke</title>
                     <date type="published" when="1886">1886</date>
                     <bibl xml:id="bibl_01298507" ref="https://www.wikidata.org/entity/Q482584">
-                        <title type="work">An der Schönen Blauen Donau</title>
+                        <title type="work">An der schönen blauen Donau</title>
                     </bibl>
                     <author ref="https://www.wikidata.org/entity/Q1383245" xml:id="author_94014daa">Franziska von Kapff-Essenther</author>
                     <note type="genre">Prosa</note>
@@ -1254,7 +1275,7 @@
                     <author ref="https://www.wikidata.org/entity/Q446713" xml:id="author_8d1e5941">Ossip Schubin [= Aloisia Kirschner]</author>
                     <note type="genre">Prosa</note>
                     <pubPlace ref="https://www.wikidata.org/entity/Q2773" xml:id="place_0e5a73dc">Braunschweig</pubPlace>
-                    <publisher ref="https://www.wikidata.org/entity/Q2564847" xml:id="publisher_f513ce34">George Westemann</publisher>
+                    <publisher ref="https://www.wikidata.org/entity/Q2564847" xml:id="publisher_f513ce34">George Westermann</publisher>
                     <ref target="https://projekt-gutenberg.org/authors/ossip-schubin/books/graefin-erikas-lehr-und-wanderjahre/">https://projekt-gutenberg.org/authors/ossip-schubin/books/graefin-erikas-lehr-und-wanderjahre/</ref>
                 </bibl>
                 <bibl xml:id="bibl_5cb4754f">
@@ -1270,7 +1291,7 @@
                     <ref target="http://www.zeno.org/Literatur/M/Panizza,+Oskar/Erz%C3%A4hlungen/Visionen/Ein+scandal%C3%B6ser+Fall">http://www.zeno.org/Literatur/M/Panizza,+Oskar/Erz%C3%A4hlungen/Visionen/Ein+scandal%C3%B6ser+Fall</ref>
                 </bibl>
                 <bibl xml:id="bibl_92474bdf">
-                    <title type="text">Werde, die Du bist!</title>
+                    <title type="text">Werde, die du bist!</title>
                     <date type="published" when="1894">1894</date>
                     <bibl xml:id="bibl_85b1397b" ref="https://www.wikidata.org/entity/Q141474833">
                         <title type="work">Wie Frauen werden. Werde, wie du bist. Novellen</title>
@@ -1689,7 +1710,7 @@
                     <date type="published" when="1909">1909</date>
                     <author ref="https://www.wikidata.org/entity/Q91858" xml:id="author_3ca88707">Wilhelm Walloth</author>
                     <note type="genre">Prosa</note>
-                    <pubPlace ref="https://www.wikidata.org/entity/Q1305986" xml:id="place_fb957246">Jugenheim an der Bergstraße</pubPlace>
+                    <pubPlace ref="https://www.wikidata.org/entity/Q1305986" xml:id="place_fb957246">Jugenheim a. d. Bergstraße</pubPlace>
                     <publisher ref="https://www.wikidata.org/entity/Q139328451" xml:id="publisher_45bfa6ec">Suevia</publisher>
                     <ref target="https://www.projekt-gutenberg.org/walloth/schatten/schatten.html">https://www.projekt-gutenberg.org/walloth/schatten/schatten.html</ref>
                 </bibl>
@@ -1902,7 +1923,7 @@
                     <author ref="https://www.wikidata.org/entity/Q1293771" xml:id="author_d9d5515b">Edward Stilgebauer</author>
                     <note type="genre">Prosa</note>
                     <pubPlace ref="https://www.wikidata.org/entity/Q64" xml:id="place_d35a02eb">Berlin</pubPlace>
-                    <publisher xml:id="publisher_0049cb52">Berger</publisher>
+                    <publisher xml:id="publisher_5e15f642">Berger</publisher>
                     <ref target="https://archive.org/details/3434205">https://archive.org/details/3434205</ref>
                 </bibl>
                 <bibl xml:id="bibl_e6cac312">
@@ -2194,7 +2215,7 @@
                     </bibl>
                     <author ref="https://www.wikidata.org/entity/Q138879374" xml:id="author_20474163">Rudolf Becht</author>
                     <note type="genre">Prosa</note>
-                    <pubPlace ref="https://www.wikidata.org/entity/Q168648" xml:id="place_a6617830">Sopron</pubPlace>
+                    <pubPlace ref="https://www.wikidata.org/entity/Q168648" xml:id="place_a6617830">Ödenburg</pubPlace>
                     <publisher ref="https://www.wikidata.org/entity/Q139300200" xml:id="publisher_91cc6e1b">Röttig-Romwalter</publisher>
                 </bibl>
                 <bibl ref="https://www.wikidata.org/entity/Q140038390" xml:id="bibl_21d85a5a">
@@ -2312,14 +2333,26 @@
                     <pubPlace ref="https://www.wikidata.org/entity/Q1486" xml:id="place_0c455ad1">Buenos Aires</pubPlace>
                     <publisher ref="https://www.wikidata.org/entity/Q139328699" xml:id="publisher_374c900c">Alemann</publisher>
                 </bibl>
+                <bibl xml:id="bibl_90f76f67">
+                    <title type="text">EXPRESSIONIST!</title>
+                    <date type="published" when="1950">1950</date>
+                    <bibl xml:id="bibl_fb8b583f" ref="https://www.wikidata.org/entity/Q141462533">
+                        <title type="work">Doppelleben. Zwei Selbstdarstellungen</title>
+                    </bibl>
+                    <author ref="https://www.wikidata.org/entity/Q57277" xml:id="author_14d8a453">Gottfried Benn</author>
+                    <note type="genre">Prosa</note>
+                    <pubPlace ref="https://www.wikidata.org/entity/Q1721" xml:id="place_2eae9f29">Wiesbaden</pubPlace>
+                    <publisher ref="https://www.wikidata.org/entity/Q21745455" xml:id="publisher_a78393d4">Limes</publisher>
+                    <ref target="https://books.google.com/books?id=j0GOPLUfJ2sC">https://books.google.com/books?id=j0GOPLUfJ2sC</ref>
+                </bibl>
                 <bibl ref="https://www.wikidata.org/entity/Q1170592" xml:id="bibl_d6aa3aa6">
                     <title type="text">Das Treibhaus</title>
                     <date type="created" when="1953">1953</date>
-                    <date type="published" when="1972">1972</date>
+                    <date type="published" when="1953">1953</date>
                     <author ref="https://www.wikidata.org/entity/Q64248" xml:id="author_19a04e75">Wolfgang Koeppen</author>
                     <note type="genre">Prosa</note>
-                    <pubPlace ref="https://www.wikidata.org/entity/Q1794" xml:id="place_ae5c315b">Frankfurt a. M.</pubPlace>
-                    <publisher ref="https://www.wikidata.org/entity/Q301609" xml:id="publisher_af0aeb0c">Suhrkamp</publisher>
+                    <pubPlace ref="https://www.wikidata.org/entity/Q1022" xml:id="place_700b43a2">Stuttgart</pubPlace>
+                    <publisher ref="https://www.wikidata.org/entity/Q1622409" xml:id="publisher_ea6b4828">Scherz &amp; Goverts</publisher>
                     <ref target="https://archive.org/details/dastreibhausroma0000koep">https://archive.org/details/dastreibhausroma0000koep</ref>
                 </bibl>
                 <bibl ref="https://www.wikidata.org/entity/Q140037109" xml:id="bibl_9335ab10">
@@ -2333,8 +2366,7 @@
                 <bibl xml:id="bibl_7611bd84">
                     <title type="text">Das Gastmahl der Xanthippe. Eine überzeitliche Begegnung</title>
                     <date type="published" when="1958">1958</date>
-                    <author xml:id="author_a1a7f2c9">Delphica [Sammelpseudonym für Vera Prill, Margarethe Rudorff</author>
-                    <author>Erika Slawinski]</author>
+                    <author xml:id="author_a1a7f2c9">Delphica [Sammelpseudonym für Vera Prill, Margarethe Rudorff, Erika Slawinski]</author>
                     <note type="genre">Prosa</note>
                     <pubPlace ref="https://www.wikidata.org/entity/Q6874" xml:id="place_d8e07b89">Rastatt</pubPlace>
                     <publisher ref="https://www.wikidata.org/entity/Q55613026" xml:id="publisher_cf81bae5">Grote</publisher>
@@ -2543,6 +2575,18 @@
                     <pubPlace ref="https://www.wikidata.org/entity/Q64" xml:id="place_d35a02eb">Berlin</pubPlace>
                     <publisher ref="https://www.wikidata.org/entity/Q2122937" xml:id="publisher_8f72e265">Querverlag</publisher>
                 </bibl>
+                <bibl xml:id="bibl_234ffa85">
+                    <title type="text">Von denen Husaren und anderen Seiltänzern</title>
+                    <date type="published" when="1997">1997</date>
+                    <bibl xml:id="bibl_6cb41f7a">
+                        <title type="work">H.C.A.: Gesammelte Prosa</title>
+                    </bibl>
+                    <author ref="https://www.wikidata.org/entity/Q45250" xml:id="author_f338c317">Hans Carl Artmann</author>
+                    <note type="genre">Prosa</note>
+                    <pubPlace ref="https://www.wikidata.org/entity/Q34713" xml:id="place_95b8315b">Salzburg</pubPlace>
+                    <pubPlace ref="https://www.wikidata.org/entity/Q1741" xml:id="place_f2646aa0">Wien</pubPlace>
+                    <publisher ref="https://www.wikidata.org/entity/Q2145655" xml:id="publisher_f13bea0a">Residenz</publisher>
+                </bibl>
                 <bibl xml:id="bibl_f11bc50a">
                     <title type="text">Sappho küßt die Welt. Geschichten von Lesben aus vier Kontinenten</title>
                     <date type="published" when="1999">1999</date>
@@ -2614,7 +2658,7 @@
                     <author ref="https://www.wikidata.org/entity/Q112526492" xml:id="author_01477749">Niklaus Gaschen</author>
                     <note type="genre">Prosa</note>
                     <pubPlace ref="https://www.wikidata.org/entity/Q1794" xml:id="place_ae5c315b">Frankfurt a. M.</pubPlace>
-                    <publisher ref="https://www.wikidata.org/entity/Q123516186" xml:id="publisher_e4a722df">Haag + Heerchen</publisher>
+                    <publisher ref="https://www.wikidata.org/entity/Q123516186" xml:id="publisher_e4a722df">Haag + Herchen</publisher>
                 </bibl>
                 <bibl xml:id="bibl_31ed561d">
                     <title type="text">Das Mädchen aus Eresos. Die Jugend der altgriechischen Dichterin Sappho</title>
