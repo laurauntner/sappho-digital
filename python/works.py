@@ -180,6 +180,47 @@ ensure_id_type("sappho-digital")
 
 genre_type_uri = ensure_genre_type()
 
+# Zeitspannen
+def add_timespan(date_el, event_uri: URIRef) -> None:
+    """Hängt eine E52_Time-Span an ein Ereignis (F28/F30).
+
+    - @when            → timespan/{jahr}, Label "1795"^^xsd:gYear (wie bisher)
+    - @notBefore/@notAfter → timespan/{von}-{bis}, Label "1554–1557"
+    - nur @notAfter (»n. n.«) → timespan/nn{jahr}, Label "1791 (n. n.)"
+    Ungefähre Daten erhalten zusätzlich P82a/P82b (xsd:dateTime, da HermiT
+    xsd:gYear in Datenproperties nicht unterstützt). Das Label beginnt immer
+    mit dem frühesten bekannten Jahr, damit die Kompetenzfragen es per
+    SUBSTR auslesen können.
+    """
+    if date_el is None:
+        return
+    when       = date_el.get("when")
+    not_before = date_el.get("notBefore")
+    not_after  = date_el.get("notAfter")
+
+    if when:
+        ts_uri = SD[f"timespan/{when}"]
+        label  = Literal(when, datatype=XSD.gYear)
+    elif not_before and not_after:
+        ts_uri = SD[f"timespan/{not_before}-{not_after}"]
+        label  = Literal(f"{not_before}–{not_after}")
+    elif not_after:
+        ts_uri = SD[f"timespan/nn{not_after}"]
+        label  = Literal(f"{not_after} (n. n.)")
+    else:
+        return
+
+    g.add((ts_uri, RDF.type, ECRM["E52_Time-Span"]))
+    g.add((ts_uri, RDFS.label, label))
+    if not when:
+        if not_before:
+            g.add((ts_uri, ECRM.P82a_begin_of_the_begin,
+                   Literal(f"{not_before[:4]}-01-01T00:00:00", datatype=XSD.dateTime)))
+        g.add((ts_uri, ECRM.P82b_end_of_the_end,
+               Literal(f"{not_after[:4]}-12-31T23:59:59", datatype=XSD.dateTime)))
+    g.add((ts_uri, ECRM["P4i_is_time-span_of"], event_uri))
+    g.add((event_uri, ECRM["P4_has_time-span"], ts_uri))
+
 # -----------------------------------------------------------------------
 # XML parsen
 # -----------------------------------------------------------------------
@@ -361,13 +402,7 @@ for bibl in top_bibls:
     date_created   = bibl.find("tei:date[@type='created']",   namespaces=NSMAP)
     date_published = bibl.find("tei:date[@type='published']", namespaces=NSMAP)
 
-    if date_created is not None and "when" in date_created.attrib:
-        year   = date_created.get("when")
-        ts_uri = SD[f"timespan/{year}"]
-        g.add((ts_uri, RDF.type, ECRM["E52_Time-Span"]))
-        g.add((ts_uri, RDFS.label, Literal(year, datatype=XSD.gYear)))
-        g.add((ts_uri, ECRM["P4i_is_time-span_of"], creation_expr_uri))
-        g.add((creation_expr_uri, ECRM["P4_has_time-span"], ts_uri))
+    add_timespan(date_created, creation_expr_uri)
 
     # Manifestation
     if date_published is not None:
@@ -483,13 +518,7 @@ for bibl in top_bibls:
         g.add((manifestation_uri, LRMOO.R24i_was_created_through, creation_manif_uri))
 
         # Zeitspanne
-        if "when" in date_published.attrib:
-            year_pub   = date_published.get("when")
-            ts_pub_uri = SD[f"timespan/{year_pub}"]
-            g.add((ts_pub_uri, RDF.type, ECRM["E52_Time-Span"]))
-            g.add((ts_pub_uri, RDFS.label, Literal(year_pub, datatype=XSD.gYear)))
-            g.add((creation_manif_uri, ECRM["P4_has_time-span"], ts_pub_uri))
-            g.add((ts_pub_uri, ECRM["P4i_is_time-span_of"], creation_manif_uri))
+        add_timespan(date_published, creation_manif_uri)
 
         # Erscheinungsort
         for pubplace_el in bibl.findall("tei:pubPlace", namespaces=NSMAP):

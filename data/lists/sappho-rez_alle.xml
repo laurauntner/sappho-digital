@@ -3148,6 +3148,7 @@ Philosophen zu Sanssouci</title>
                 </bibl>
                 <bibl xml:id="bibl_88439060">
                     <title type="text">Hymne an den Genius der Jugend</title>
+                    <date type="created" when="1792">1792</date>
                     <date type="published" when="1793">1793</date>
                     <bibl xml:id="bibl_76e640d6" ref="https://www.wikidata.org/entity/Q120177386">
                         <title type="work">Poetische Blumenlese fürs Jahr 1793</title>
@@ -3720,7 +3721,7 @@ Philosophen zu Sanssouci</title>
                     <ref target="https://anno.onb.ac.at/cgi-content/anno?aid=mgs&amp;datum=18080102">https://anno.onb.ac.at/cgi-content/anno?aid=mgs&amp;datum=18080102</ref>
                 </bibl>
                 <bibl xml:id="bibl_69eddc38">
-                    <title type="text">Sapphos Schwärmerey</title>
+                    <title type="text">Sappho’s Schwärmerey</title>
                     <date type="published" when="1809">1809</date>
                     <bibl xml:id="bibl_51afa611">
                         <title type="work">Gedichte, Bd. 2</title>
@@ -6372,6 +6373,20 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern</
                     <publisher ref="https://www.wikidata.org/entity/Q1136691" xml:id="publisher_d7432893">J. G. Cotta’sche Buchhandlung</publisher>
                     <ref target="https://textgridrep.org/browse/q4js.0">https://textgridrep.org/browse/q4js.0</ref>
                 </bibl>
+                <bibl xml:id="bibl_5ca5f0b6">
+                    <title type="text">Sappho die Dichterin von Lesbos. Roman der Schönheit</title>
+                    <date type="created" notBefore="1901" notAfter="1902">1901–1902</date>
+                    <date type="published" when="1904">1904</date>
+                    <bibl xml:id="bibl_065e596d" ref="https://www.wikidata.org/entity/Q120177248">
+                        <title type="work">Gesammelte Werke, Bd. 2</title>
+                    </bibl>
+                    <author ref="https://www.wikidata.org/entity/Q95693" xml:id="author_c47c8ee0">Peter Hille</author>
+                    <note type="genre">Prosa</note>
+                    <pubPlace ref="https://www.wikidata.org/entity/Q64" xml:id="place_d35a02eb">Berlin</pubPlace>
+                    <pubPlace ref="https://www.wikidata.org/entity/Q2079" xml:id="place_efeaa516">Leipzig</pubPlace>
+                    <publisher ref="https://www.wikidata.org/entity/Q109497803" xml:id="publisher_f732f517">Schuster &amp; Loeffler</publisher>
+                    <ref target="https://digital.ub.uni-paderborn.de/ihd/content/zoom/1368152">https://digital.ub.uni-paderborn.de/ihd/content/zoom/1368152</ref>
+                </bibl>
                 <bibl xml:id="bibl_34487e71">
                     <title type="text">Mit der Fluth</title>
                     <date type="published" when="1902">1902</date>
@@ -6559,20 +6574,6 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern</
                     <pubPlace ref="https://www.wikidata.org/entity/Q365" xml:id="place_4a15ea49">Köln</pubPlace>
                     <publisher ref="https://www.wikidata.org/entity/Q877099" xml:id="publisher_d7fe38b6">DuMont</publisher>
                     <ref target="https://zeitpunkt.nrw/ulbbn/periodical/titleinfo/9715712">https://zeitpunkt.nrw/ulbbn/periodical/titleinfo/9715712</ref>
-                </bibl>
-                <bibl xml:id="bibl_5ca5f0b6">
-                    <title type="text">Sappho die Dichterin von Lesbos. Roman der Schönheit</title>
-                    <date type="created" notAfter="1904">n. n. 1904</date>
-                    <date type="published" when="1904">1904</date>
-                    <bibl xml:id="bibl_065e596d" ref="https://www.wikidata.org/entity/Q120177248">
-                        <title type="work">Gesammelte Werke, Bd. 2</title>
-                    </bibl>
-                    <author ref="https://www.wikidata.org/entity/Q95693" xml:id="author_c47c8ee0">Peter Hille</author>
-                    <note type="genre">Prosa</note>
-                    <pubPlace ref="https://www.wikidata.org/entity/Q64" xml:id="place_d35a02eb">Berlin</pubPlace>
-                    <pubPlace ref="https://www.wikidata.org/entity/Q2079" xml:id="place_efeaa516">Leipzig</pubPlace>
-                    <publisher ref="https://www.wikidata.org/entity/Q109497803" xml:id="publisher_f732f517">Schuster &amp; Loeffler</publisher>
-                    <ref target="https://digital.ub.uni-paderborn.de/ihd/content/zoom/1368152">https://digital.ub.uni-paderborn.de/ihd/content/zoom/1368152</ref>
                 </bibl>
                 <bibl xml:id="bibl_a80b5e54">
                     <title type="text">Schönheit. Sappho an Chloe</title>
