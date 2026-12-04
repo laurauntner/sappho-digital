@@ -69,7 +69,12 @@ LEGEND = (
     "Innerhalb eines Jahres sind die Einträge alphabetisch nach Autor_in (in der angegebenen Form, "
     "also meist nach Vornamen) und Titel geordnet; nur ungefähr datierte Texte (z. B. 17. Jahrhundert) "
     "stehen in der Mitte des jeweiligen Zeitraums. "
-    "n. n. = nicht nach, o. T. = ohne Titel, o. A. = ohne Autor_innenangabe. "
+    "Verzeichnet ist jedes Rezeptionszeugnis, das die in Kapitel 6.3.1 beschriebenen Kriterien erfüllt; "
+    "Texte aus Sammlungen, Zyklen oder größeren Werken stehen als eigene Einträge, das übergeordnete "
+    "Werk folgt nach »In:«. "
+    "Es handelt sich um Kurzangaben: Datierung, Autor_in, Titel, gegebenenfalls übergeordnetes Werk, "
+    "Publikations- bzw. Erstaufführungsort(e) und Gattung. "
+    "Verlage bzw. Druckereien und Links zu Digitalisaten sind nicht aufgenommen. "
     "Das vollständige, laufend aktualisierte Verzeichnis ist auf Sappho Digital abrufbar "
     "(https://sappho-digital.com)."
 )
@@ -109,7 +114,7 @@ def parse_entries(path: Path) -> list[Entry]:
                 year_label=year_label,
                 sort_year=sort_year,
                 container=_text(bibl.find("t:bibl/t:title", NS)),
-                place=_text(bibl.find("t:pubPlace", NS)),
+                place=" / ".join(p for p in (_text(e) for e in bibl.findall("t:pubPlace", NS)) if p),
             )
         )
     log.info("%d Einträge gelesen aus %s", len(entries), path.name)
