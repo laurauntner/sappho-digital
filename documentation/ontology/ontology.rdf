@@ -8,7 +8,7 @@
   xmlns:cc="http://creativecommons.org/ns#"
 >
   <owl:Ontology rdf:about="https://w3id.org/sappho-digital/ontology/">
-    <dc:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dc:modified>
+    <dc:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-04</dc:modified>
     <dc:title xml:lang="en">Sappho Digital Ontology</dc:title>
     <dc:creator rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Laura Untner</dc:creator>
     <dc:creator rdf:resource="https://orcid.org/0000-0002-9649-0870"/>
@@ -1319,4 +1319,30 @@
     <rdfs:comment xml:lang="en">Quantification of the inverse property: many to many, necessary (1,n:0,n) Scope note of the inverse property: This property identifies the instance of E74 Group of which an instance of E39 Actor becomes a member through an instance of E85 Joining. Although a joining activity normally concerns only one instance of E74 Group, it is possible to imagine circumstances under which becoming member of one Group implies becoming member of another Group as well. Joining events allow for describing people becoming members of a group with a more detailed path from E74 Group through, P144i gained member by, E85 Joining, P143 joined, E39 Actor, compared to the shortcut offered by P107 has current or former member (is current or former member of). The property P144.1 kind of member can be used to specify the type of membership or the role the member has in the group. Examples of the inverse property: - The election of Sir Isaac Newton as Member of Parliament to the Convention Parliament of 1689 (E85) joined with the Convention Parliament (E74). (Iliffe, 2013) - The inauguration of Mikhail Sergeyevich Gorbachev as Leader of the Union of Soviet Socialist Republics (USSR) in 1985 (E85) joined with the office of Leader of the Union of Soviet Socialist Republics (USSR) (E74) kind of member President (E55). (Galeotti, 1997) - The implementation of the membership treaty 1(st) January 1973 between EU and Denmark (E85) joined with EU (E74). In First Order Logic of the inverse property: - P144(x,y) ⇒ E85(x) - P144(x,y)⇒ E74(y) - P144(x,y,z) ⇒ [P144(x,y) ∧ E55(z)] - P144(x,y) ⇒ P11(x,y)</rdfs:comment>
     <owl:sameAs rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P144i_gained_member_by"/>
   </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="http://erlangen-crm.org/current/P82a_begin_of_the_begin">
+    <owl:sameAs rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P82a_begin_of_the_begin"/>
+    <rdfs:label xml:lang="en">P82a begin of the begin</rdfs:label>
+    <rdfs:label xml:lang="de">P82a Anfang des Anfangs</rdfs:label>
+    <rdfs:label xml:lang="el">P82a αρχή της αρχής</rdfs:label>
+    <rdfs:label xml:lang="fr">P82a début du début</rdfs:label>
+    <rdfs:label xml:lang="pt">P82a começar do início</rdfs:label>
+    <rdfs:label xml:lang="ru">P82a начать с начала</rdfs:label>
+    <rdfs:domain rdf:resource="http://erlangen-crm.org/current/E52_Time-Span"/>
+    <rdfs:subPropertyOf rdf:resource="http://erlangen-crm.org/current/P82_at_some_time_within"/>
+    <rdfs:comment xml:lang="en">Usage in Sappho Digital: lower outer boundary of an approximately dated time-span. Set for creation or publication dates given as a range in the TEI lists (@notBefore/@notAfter, e.g. "1554–1557"); the value is the first day of the earliest possible year as xsd:dateTime (e.g. "1554-01-01T00:00:00"). Exactly dated time-spans (@when) carry only an xsd:gYear label.</rdfs:comment>
+    <skos:notation>P82a</skos:notation>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://erlangen-crm.org/current/P82b_end_of_the_end">
+    <owl:sameAs rdf:resource="http://www.cidoc-crm.org/cidoc-crm/P82b_end_of_the_end"/>
+    <rdfs:label xml:lang="en">P82b end of the end</rdfs:label>
+    <rdfs:label xml:lang="de">P82b Ende vom Ende</rdfs:label>
+    <rdfs:label xml:lang="el">P82b τέλος του τέλους</rdfs:label>
+    <rdfs:label xml:lang="fr">P82b fin de la fin</rdfs:label>
+    <rdfs:label xml:lang="pt">P82b fim do fim</rdfs:label>
+    <rdfs:label xml:lang="ru">P82b конец конец</rdfs:label>
+    <rdfs:domain rdf:resource="http://erlangen-crm.org/current/E52_Time-Span"/>
+    <rdfs:subPropertyOf rdf:resource="http://erlangen-crm.org/current/P82_at_some_time_within"/>
+    <rdfs:comment xml:lang="en">Usage in Sappho Digital: upper outer boundary of an approximately dated time-span. Set for creation or publication dates given as a range (@notBefore/@notAfter) or as a terminus ante quem ("n. n." = nicht nach, @notAfter only) in the TEI lists; the value is the last second of the latest possible year as xsd:dateTime (e.g. "1791-12-31T23:59:59"). Exactly dated time-spans (@when) carry only an xsd:gYear label.</rdfs:comment>
+    <skos:notation>P82b</skos:notation>
+  </owl:DatatypeProperty>
 </rdf:RDF>

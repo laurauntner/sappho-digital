@@ -164,7 +164,7 @@
       },
       "dc:modified": {
         "@type": "xsd:date",
-        "@value": "2026-12-01"
+        "@value": "2026-12-04"
       },
       "dc:relation": {
         "@id": "https://sappho-digital.com"
@@ -614,6 +614,94 @@
         "@id": "ecrm:E4_Period"
       },
       "skos:notation": "P7i"
+    },
+    {
+      "@id": "ecrm:P82a_begin_of_the_begin",
+      "@type": "owl:DatatypeProperty",
+      "owl:sameAs": {
+        "@id": "crm:P82a_begin_of_the_begin"
+      },
+      "rdfs:comment": {
+        "@language": "en",
+        "@value": "Usage in Sappho Digital: lower outer boundary of an approximately dated time-span. Set for creation or publication dates given as a range in the TEI lists (@notBefore/@notAfter, e.g. \"1554–1557\"); the value is the first day of the earliest possible year as xsd:dateTime (e.g. \"1554-01-01T00:00:00\"). Exactly dated time-spans (@when) carry only an xsd:gYear label."
+      },
+      "rdfs:domain": {
+        "@id": "ecrm:E52_Time-Span"
+      },
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "P82a begin of the begin"
+        },
+        {
+          "@language": "de",
+          "@value": "P82a Anfang des Anfangs"
+        },
+        {
+          "@language": "el",
+          "@value": "P82a αρχή της αρχής"
+        },
+        {
+          "@language": "fr",
+          "@value": "P82a début du début"
+        },
+        {
+          "@language": "pt",
+          "@value": "P82a começar do início"
+        },
+        {
+          "@language": "ru",
+          "@value": "P82a начать с начала"
+        }
+      ],
+      "rdfs:subPropertyOf": {
+        "@id": "ecrm:P82_at_some_time_within"
+      },
+      "skos:notation": "P82a"
+    },
+    {
+      "@id": "ecrm:P82b_end_of_the_end",
+      "@type": "owl:DatatypeProperty",
+      "owl:sameAs": {
+        "@id": "crm:P82b_end_of_the_end"
+      },
+      "rdfs:comment": {
+        "@language": "en",
+        "@value": "Usage in Sappho Digital: upper outer boundary of an approximately dated time-span. Set for creation or publication dates given as a range (@notBefore/@notAfter) or as a terminus ante quem (\"n. n.\" = nicht nach, @notAfter only) in the TEI lists; the value is the last second of the latest possible year as xsd:dateTime (e.g. \"1791-12-31T23:59:59\"). Exactly dated time-spans (@when) carry only an xsd:gYear label."
+      },
+      "rdfs:domain": {
+        "@id": "ecrm:E52_Time-Span"
+      },
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "P82b end of the end"
+        },
+        {
+          "@language": "de",
+          "@value": "P82b Ende vom Ende"
+        },
+        {
+          "@language": "el",
+          "@value": "P82b τέλος του τέλους"
+        },
+        {
+          "@language": "fr",
+          "@value": "P82b fin de la fin"
+        },
+        {
+          "@language": "pt",
+          "@value": "P82b fim do fim"
+        },
+        {
+          "@language": "ru",
+          "@value": "P82b конец конец"
+        }
+      ],
+      "rdfs:subPropertyOf": {
+        "@id": "ecrm:P82_at_some_time_within"
+      },
+      "skos:notation": "P82b"
     },
     {
       "@id": "intro:R12_hasReferredToEntity",

@@ -112,7 +112,9 @@ this:timespan a sh:NodeShape ;
     rdfs:label "E52 Time-Span"@en ;
     sh:property this:timespan_label,
         this:timespan_1,
-        this:timespan_2 .
+        this:timespan_2,
+        this:timespan_3,
+        this:timespan_4 .
 
 this:birth a sh:NodeShape ;
     sh:order "9"^^xsd:integer ;
@@ -1124,6 +1126,26 @@ this:timespan_2 sh:path ecrm:P4i_is_time-span_of ;
     sh:nodeKind sh:IRI ;
     sh:class lrmoo:F28_Expression_Creation ;
     dash:searchWidget core:NonSelectableProperty ;
+    core:enableOptional "true"^^xsd:boolean ;
+    core:enableNegation "true"^^xsd:boolean .
+
+this:timespan_3 sh:path ecrm:P82a_begin_of_the_begin ;
+    sh:order "3"^^xsd:integer ;
+    sh:name "P82a begin of the begin"@en ;
+    sh:nodeKind sh:Literal ;
+    sh:datatype xsd:dateTime ;
+    sh:maxCount "1"^^xsd:integer ;
+    dash:searchWidget core:TimeProperty-Year ;
+    core:enableOptional "true"^^xsd:boolean ;
+    core:enableNegation "true"^^xsd:boolean .
+
+this:timespan_4 sh:path ecrm:P82b_end_of_the_end ;
+    sh:order "4"^^xsd:integer ;
+    sh:name "P82b end of the end"@en ;
+    sh:nodeKind sh:Literal ;
+    sh:datatype xsd:dateTime ;
+    sh:maxCount "1"^^xsd:integer ;
+    dash:searchWidget core:TimeProperty-Year ;
     core:enableOptional "true"^^xsd:boolean ;
     core:enableNegation "true"^^xsd:boolean .
 

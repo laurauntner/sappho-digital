@@ -770,10 +770,26 @@
                 <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
               </th>
               <td>
-                <span>
-                  <a href="http://erlangen-crm.org/current/P4i_is_time-span_of">P4 is time-span of</a>
-                  <sup class="sup-op" title="OWL Object Property">op</sup>
-                </span>
+                <ul>
+                  <li>
+                    <span>
+                      <a href="http://erlangen-crm.org/current/P4i_is_time-span_of">P4 is time-span of</a>
+                      <sup class="sup-op" title="OWL Object Property">op</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="http://erlangen-crm.org/current/P82a_begin_of_the_begin">P82a begin of the begin</a>
+                      <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="http://erlangen-crm.org/current/P82b_end_of_the_end">P82b end of the end</a>
+                      <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+                    </span>
+                  </li>
+                </ul>
               </td>
             </tr>
             <tr>
@@ -5678,6 +5694,85 @@
           </table>
         </div>
       </div>
+      <div class="section" id="datatypeproperties">
+        <h2>Datatype Properties</h2>
+        <div class="property entity" id="P82abeginofthebegin">
+          <h3>P82a begin of the begin
+            <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>http://erlangen-crm.org/current/P82a_begin_of_the_begin</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
+              </th>
+              <td><p>Usage in Sappho Digital: lower outer boundary of an approximately dated time-span. Set for creation or publication dates given as a range in the TEI lists (@notBefore/@notAfter, e.g. "1554–1557"); the value is the first day of the earliest possible year as xsd:dateTime (e.g. "1554-01-01T00:00:00"). Exactly dated time-spans (@when) carry only an xsd:gYear label.</p></td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subPropertyOf" title="The subject is a subproperty of a property. Defined in The RDF Schema vocabulary (RDFS)">Sub Property Of</a>
+              </th>
+              <td>
+                <a href="http://erlangen-crm.org/current/P82_at_some_time_within">ecrm:P82_at_some_time_within</a>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
+              </th>
+              <td>
+                <span>
+                  <a href="http://erlangen-crm.org/current/E52_Time-Span">E52 Time-Span</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="P82bendoftheend">
+          <h3>P82b end of the end
+            <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>http://erlangen-crm.org/current/P82b_end_of_the_end</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
+              </th>
+              <td><p>Usage in Sappho Digital: upper outer boundary of an approximately dated time-span. Set for creation or publication dates given as a range (@notBefore/@notAfter) or as a terminus ante quem ("n. n." = nicht nach, @notAfter only) in the TEI lists; the value is the last second of the latest possible year as xsd:dateTime (e.g. "1791-12-31T23:59:59"). Exactly dated time-spans (@when) carry only an xsd:gYear label.</p></td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subPropertyOf" title="The subject is a subproperty of a property. Defined in The RDF Schema vocabulary (RDFS)">Sub Property Of</a>
+              </th>
+              <td>
+                <a href="http://erlangen-crm.org/current/P82_at_some_time_within">ecrm:P82_at_some_time_within</a>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
+              </th>
+              <td>
+                <span>
+                  <a href="http://erlangen-crm.org/current/E52_Time-Span">E52 Time-Span</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+          </table>
+        </div>
+      </div>
       <div id="namespaces">
         <h2>Namespaces</h2>
         <dl>
@@ -5745,6 +5840,12 @@
               <sup class="sup-op" title="OWL Object Property">op</sup>
             </td>
             <td>Object Properties</td>
+          </tr>
+          <tr>
+            <td>
+              <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+            </td>
+            <td>Datatype Properties</td>
           </tr>
         </table>
       </div>
@@ -6075,6 +6176,19 @@
             </li>
             <li>
               <a href="#expr_possibly_cited_by">expr_possibly_cited_by</a>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h4>
+            <a href="#datatypeproperties">Datatype Properties</a>
+          </h4>
+          <ul class="second">
+            <li>
+              <a href="#P82abeginofthebegin">P82a begin of the begin</a>
+            </li>
+            <li>
+              <a href="#P82bendoftheend">P82b end of the end</a>
             </li>
           </ul>
         </li>
