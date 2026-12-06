@@ -7,3 +7,5 @@ html/pagefind/
 # uncompressed reasoner output (>100 MB, committed as .gz)
 data/rdf/sappho-reception_asserted-and-inferred.ttl
 data/rdf/sappho-reception_asserted-and-inferred.rdf
+__pycache__/
+*.pyc

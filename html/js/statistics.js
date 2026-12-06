@@ -235,8 +235,6 @@ function genreLabel(key) {
     return (GENRE_LABELS[STATS_LANG] || {})[key] || key;
 }
 
-// Translates a download-filename stem (without extension) so exported PNGs/CSVs
-// carry an English name on the English pages.
 const FN_MAP = {
     'phaenomene_nach_fragment': 'phenomena_by_fragment',
     'phaenomene_im_laufe_der_zeit_': 'phenomena_over_time_',
@@ -265,7 +263,6 @@ const FN_MAP = {
     'popularitaetsanalysen_top_qrank': 'popularity_analyses_top_qrank',
     'popularitaetsanalysen_sitelinks_verteilung': 'popularity_analyses_sitelinks_distribution',
 };
-// Dateinamen-Suffix aus der Container-ID der Heatmaps (pdist-/gdist-…): übersetzte Übersicht, Phänomentyp oder Gattung
 function distSuffix(id) {
     const slug = t => t.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '_');
     const m = /^[pg]dist-(overview|type|genre)(?:-(.+?))?(?:-wrap)?$/.exec(id || '');
@@ -276,7 +273,6 @@ function distSuffix(id) {
 }
 function fname(stem) {
     if (STATS_LANG !== 'en') return stem;
-    // exact match first, then prefix match (for stems built with a suffix appended)
     if (FN_MAP[stem]) return FN_MAP[stem];
     for (const de in FN_MAP) {
         if (stem.startsWith(de)) return FN_MAP[de] + stem.slice(de.length);
@@ -284,7 +280,6 @@ function fname(stem) {
     return stem;
 }
 
-// Dunkelt eine Hex-Farbe für Text ab (helle Typfarben sind als Schrift schlecht lesbar).
 function textColor(c, f = 0.6) {
     const m = /^#([0-9a-f]{6})$/i.exec(c || '');
     if (!m) return c || '#374151';
@@ -322,8 +317,6 @@ function _mkSvgBtn(clickFn) {
     return btn;
 }
 
-// Erzeugt einen Download-Button nach `container` (nie darin -> ResizeObserver sicher).
-// Duplikate werden anhand des Dateinamens verhindert.
 function _mkDlWrap(filename, clickFn, container, svgFn) {
     const eid = 'dl-' + filename.replace(/[^a-z0-9]/gi, '-');
     const existing = document.getElementById(eid);
@@ -357,9 +350,6 @@ function _mkDlWrap(filename, clickFn, container, svgFn) {
     return btn;
 }
 
-// Legenden (HTML) für den PNG-Export auffinden und mitzeichnen.
-// Eine Legende ist ein Element, dessen Kinder je einen farbigen Punkt (inline background)
-// und einen Text enthalten.
 function _legendItems(x) {
     if (!x || x.children.length < 2) return null;
     const items = [];
@@ -378,7 +368,6 @@ function _legendItems(x) {
 // Nächstgelegene Legende(n) vor und nach dem Diagramm.
 function findLegendItems(el) {
     if (!el) return null;
-    // Chart.js zeichnet seine Legende selbst ins Canvas -> keine zusätzliche
     const own = (el.tagName === 'CANVAS' && typeof Chart !== 'undefined') ? Chart.getChart(el) : null;
     if (own && own.options.plugins && own.options.plugins.legend && own.options.plugins.legend.display) return null;
     const FOLLOW = Node.DOCUMENT_POSITION_FOLLOWING;
@@ -387,12 +376,10 @@ function findLegendItems(el) {
         let before = null, after = null;
         a.querySelectorAll('div,span').forEach(x => {
             if (x.contains(el) || el.contains(x) || x.offsetParent === null) return;
-            // nur echte Legenden (keine Listen mit farbigen Punkten, z. B. Werktitel)
             if (!x.matches('.legend,.type-legend,.sankey-legend,[id$="legend"]')) return;
             const it = _legendItems(x);
             if (!it) return;
             const follows = !!(el.compareDocumentPosition(x) & FOLLOW);
-            // Andere Diagramme zwischen Legende und Diagramm -> Legende gehört nicht dazu
             const blocked = gfx.some(g => {
                 if (x.contains(g)) return false;
                 const gf = !!(el.compareDocumentPosition(g) & FOLLOW);
@@ -407,12 +394,10 @@ function findLegendItems(el) {
     }
     return null;
 }
-// Legende „Autoren / Autorinnen“ (EN: „Male / Female“) der Gender-Phänomen-Abschnitte (statisches .legend-Element)
 function genderLegend() {
     const el = [...document.querySelectorAll('.legend')].find(l => l.textContent.includes(T.male) && l.textContent.includes(T.female));
     return el ? _legendItems(el) : null;
 }
-// Typenlegende unter dem Diagramm „Alle Phänomene im Vergleich“ (ohne eigene Klasse erzeugt)
 function catTypeLegend() {
     const w = document.getElementById('cat-overview-wrap');
     if (!w) return null;
@@ -422,7 +407,6 @@ function catTypeLegend() {
     }
     return null;
 }
-// Legende aus den Datensätzen eines Chart.js-Diagramms (z. B. Sappho-Fragmente / Rezeptionszeugnisse).
 function datasetLegend(canvas) {
     const ch = (typeof Chart !== 'undefined') ? Chart.getChart(canvas) : null;
     if (!ch) return null;
@@ -432,12 +416,10 @@ function datasetLegend(canvas) {
     }).filter(Boolean);
     return items.length ? items : null;
 }
-// Legendenangabe auflösen: undefined = automatisch suchen, 'datasets' = aus Datensätzen, sonst direkt.
 function resolveLegend(el, legend) {
     if (legend === 'datasets') return datasetLegend(el);
     return legend !== undefined ? legend : findLegendItems(el);
 }
-// Zeichnet die Legende zentriert und gibt die benötigte Höhe zurück (draw=false: nur messen).
 function drawLegend(ctx, items, width, y0, S, draw) {
     const FS = 12 * S, DOT = 11 * S, GAP = 6 * S, SEP = 16 * S, LH = 20 * S;
     ctx.font = `${FS}px Geist, system-ui, sans-serif`;
@@ -465,7 +447,6 @@ function drawLegend(ctx, items, width, y0, S, draw) {
     }
     return rows.length * LH + 8 * S;
 }
-// Legende als SVG-Markup (gleiches Layout wie drawLegend); gibt { markup, height } zurück.
 function legendSvgMarkup(items, width, y0, k) {
     k = k || 1;
     const FS = 12 * k, DOT = 11 * k, GAP = 6 * k, SEP = 16 * k, LH = 20 * k;
@@ -506,7 +487,6 @@ function withLegend(srcCanvas, items, S) {
     return out;
 }
 
-// Canvas (Chart.js): weißer Hintergrund; alle Beschriftungen sind im Canvas.
 function downloadChart(canvas, filename, legend) {
     const items = resolveLegend(canvas, legend);
     const S  = EXPORT_PNG_SCALE;
@@ -537,7 +517,6 @@ function downloadChart(canvas, filename, legend) {
     a.click();
 }
 
-// Geist als base64-@font-face für den PNG-Export von SVG-Grafiken (einmal beim Laden holen)
 let _geistFontCss = '';
 fetch('fonts/geist-sans-latin-200-normal.woff2').then(r => r.blob()).then(b => new Promise(res => {
     const fr = new FileReader();
@@ -545,11 +524,8 @@ fetch('fonts/geist-sans-latin-200-normal.woff2').then(r => r.blob()).then(b => n
     fr.readAsDataURL(b);
 })).then(uri => { _geistFontCss = `@font-face{font-family:'Geist';src:url(${uri}) format('woff2');}`; }).catch(() => {});
 
-// SVG-Grafiken (Bubble, Heatmap, Sankey, Pairs, PC): SVG -> Canvas -> PNG
 function downloadSvg(svgEl, filename, asSvg, legend) {
     if (!svgEl) return;
-    // Gesamten gezeichneten Inhalt erfassen (Labels können außerhalb der viewBox liegen,
-    // da die SVGs overflow:visible nutzen) und mit Rand versehen.
     const PAD = 16;
     let x = 0, y = 0, w, h;
     try {
@@ -577,7 +553,6 @@ function downloadSvg(svgEl, filename, asSvg, legend) {
     clone.style.maxWidth = 'none';
     clone.style.overflow = 'visible';
     if (asSvg) {
-        // Vektor-Export: weißer Hintergrund, Schrift explizit, Legende als SVG-Elemente anhängen.
         const NS = 'http://www.w3.org/2000/svg';
         clone.style.fontFamily = 'Geist, system-ui, sans-serif';
         const bg = document.createElementNS(NS, 'rect');
@@ -605,7 +580,6 @@ function downloadSvg(svgEl, filename, asSvg, legend) {
         setTimeout(() => URL.revokeObjectURL(sUrl), 1000);
         return;
     }
-    // Als <img> geladene SVGs sehen keine Webfonts der Seite -> Geist als data-URI einbetten
     if (_geistFontCss) {
         const st = document.createElementNS('http://www.w3.org/2000/svg', 'style');
         st.textContent = _geistFontCss;
@@ -633,15 +607,10 @@ function downloadSvg(svgEl, filename, asSvg, legend) {
     img.src = url;
 }
 
-// Export-Einstellungen: PNG mit 4-facher Auflösung; das Diagramm wird mit der Layout-Breite W/1,25
-// gezeichnet und dann 1,25-fach vergrößert (Schrift und Linien größer, Höhe wächst mit),
-// Text dunkler als im Interface.
 const EXPORT_PNG_SCALE = 4;
 const EXPORT_ZOOM      = 1.25;
 const EXPORT_TEXT      = '#111827';
 
-// Gemeinsame Grundlage für PNG- und SVG-Export von Chart.js-Diagrammen:
-// gleiche Daten/Optionen, aber auf einer um EXPORT_ZOOM schmaleren Zeichenfläche.
 function _isHiddenColor(c) {
     return typeof c === 'string' && (/^transparent$/i.test(c.trim()) || /,\s*0(\.0+)?\s*\)$/.test(c.trim()));
 }
@@ -653,7 +622,6 @@ function _exportChartSetup(canvas) {
     const W = Math.round(r.width), H = Math.round(r.height);
     if (!W || !H) return null;
     const cfg  = src.config;
-    // Daten kopieren, damit die Listener des Original-Charts nicht berührt werden
     const data = { ...cfg.data,
         labels: cfg.data.labels && [...cfg.data.labels],
         datasets: cfg.data.datasets.map(d => ({ ...d, data: [...d.data] })) };
@@ -661,7 +629,6 @@ function _exportChartSetup(canvas) {
     if (opts.scales) {
         opts.scales = Object.fromEntries(Object.entries(opts.scales).map(([k, sc]) => [k, {
             ...sc,
-            // unsichtbar gemachte Ticks (Beschriftung wird per Plugin gezeichnet) nicht einblenden
             ticks: { ...sc.ticks, ...(_isHiddenColor(sc.ticks && sc.ticks.color) ? {} : { color: EXPORT_TEXT }) },
             ...(sc.title ? { title: { ...sc.title, color: EXPORT_TEXT } } : {})
         }]));
@@ -674,7 +641,6 @@ function _exportChartSetup(canvas) {
              type: cfg.type, data, opts, plugins: cfg.plugins };
 }
 
-// Rendert das Diagramm in ein neues Canvas mit S Pixeln pro CSS-Pixel der Originalgröße.
 function chartCanvasToPng(canvas, S) {
     const c = _exportChartSetup(canvas);
     if (!c) return null;
@@ -699,8 +665,6 @@ function chartCanvasToPng(canvas, S) {
     }
 }
 
-// Chart.js-Canvas -> SVG: Das Diagramm wird mit denselben Daten/Optionen auf einen
-// SVG-Zeichenkontext (svgcanvas) neu gerendert. Ergebnis: { inner, w, h } oder null.
 function chartCanvasToSvg(canvas) {
     if (typeof svgcanvas === 'undefined') return null;
     const c = _exportChartSetup(canvas);
@@ -731,8 +695,7 @@ function chartCanvasToSvg(canvas) {
     return { inner, w: c.W, h: Math.round(c.H * EXPORT_ZOOM) };
 }
 
-// SVG-Download für Chart.js-Diagramme (optional mit Legende und Beschriftungsspalte links).
-// opts.legend: Legendeneinträge (Standard: findLegendItems); opts.left: { w, markup }
+// SVG-Download für Chart.js-Diagramme
 function downloadChartSvg(canvas, filename, opts) {
     opts = opts || {};
     const c = chartCanvasToSvg(canvas);
@@ -756,8 +719,6 @@ function downloadChartSvg(canvas, filename, opts) {
     setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-// Button für Chart.js-Canvas
-// legend: undefined = automatisch suchen, null = keine Legende
 function addDownloadBtn(canvas, filename, container, legend) {
     return _mkDlWrap(filename, () => downloadChart(canvas, filename, legend), container,
         () => downloadChartSvg(canvas, filename, legend === undefined ? {} : { legend }));
@@ -803,7 +764,7 @@ function uniqueLabels(labelArr) {
     });
 }
 
-// X-Achsen-Maximum: nächste runde Zahl über dem tatsächlichen Maximum
+// X-Achsen-Maximum
 function xMax(items) {
     const max = Math.max(
         ...items.map(i => parseFloat(i.pctSappho)),
@@ -935,8 +896,6 @@ function renderChart(cat) {
     });
 }
 
-// Umbruch für radiale Labels: so viele Zeilen wie der Bogen zulässt; nur wenn auch das
-// nicht reicht, wird die letzte Zeile gekürzt.
 function radialLines(label, maxC, maxLines) {
     const words = label.split(' ');
     const lines = [];
@@ -957,7 +916,6 @@ function radialLines(label, maxC, maxLines) {
     return out;
 }
 
-// Zeilenumbruch-Logik für Y-Achsen-Labels (global, wird von mehreren Charts genutzt)
 const FONT_SIZE = 12;
 const FONT_W    = 7.0;
 function splitLabel(label, maxW) {
@@ -973,7 +931,6 @@ function splitLabel(label, maxW) {
             best = { line1: current, line2: rest };
     }
     if (best) return [best.line1, best.line2];
-    // Fallback: gieriger Umbruch auf beliebig viele Zeilen (keine Kürzung)
     const lines = [];
     let cur = '';
     words.forEach(w => {
@@ -984,7 +941,6 @@ function splitLabel(label, maxW) {
     return lines;
 }
 
-// Überblick-Chart für Stat1 (alle Kategorien, Top-N, nach pctReception sortiert)
 function renderCatOverview() {
     const topN = parseInt(document.getElementById('sel-cat-topn')?.value || '30');
     const wrap = document.getElementById('cat-overview-wrap');
@@ -1129,8 +1085,6 @@ function renderCatOverview() {
     
     wrap.appendChild(legendHost);
 
-    // Download-Button in statischen XSL-Container einfügen (id="cat-overview-dl")
-    // Dieser Container existiert im HTML und ist unabhängig von cat-overview-wrap
     const dlContainer = document.getElementById('cat-overview-dl');
     if (dlContainer) {
         dlContainer.innerHTML = '';
@@ -1180,7 +1134,6 @@ document.addEventListener('DOMContentLoaded', () => {
 (function () {
     'use strict';
 
-    // CSV-Parser (RFC-4180: quoted fields, Kommas + Zeilenumbrüche in Feldern)
     function parseCsv(text) {
         const str = text.replace(/\r\n/g, '\n').replace(/\r/g, '\n');
         const rows = [];
@@ -1241,7 +1194,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     function showRiTip(e, text) {
         const t = getRiTip();
-        // Unterstützt sowohl \n-separierte Zeilen als auch rohes HTML (Rückwärtskompatibilität)
         t.textContent = '';
         text.split('\n').forEach((line, i) => {
             if (i > 0) t.appendChild(document.createElement('br'));
@@ -1291,8 +1243,6 @@ document.addEventListener('DOMContentLoaded', () => {
         wrap.appendChild(kpiCard(T.highestIndex,     maxVal.toLocaleString(NUM_LOCALE, {minimumFractionDigits:4, maximumFractionDigits:4}), '#5e17eb'));
     }
 
-    // Haupt-Balkendiagramm
-    // HTML-Layout: DOM-Labels links (kein Canvas-Clipping), Balken rechts
     function buildRiChart(wrap, items, topN) {
         const all    = [...items].sort((a, b) => b.reception_index - a.reception_index);
         const sorted = topN > 0 ? all.slice(0, topN) : all;
@@ -1372,8 +1322,6 @@ document.addEventListener('DOMContentLoaded', () => {
             },
         };
 
-        // DOM-Labels exakt auf die Balkenmitten setzen (statt gleichmäßig über die
-        // gesamte Canvas-Höhe inkl. x-Achse verteilen, was nach unten hin versetzt)
         function alignRiLabels(chart) {
             if (!labelCol.dataset.fixed || !chart.scales || !chart.scales.y) return;
             labelCol.style.height = canvas.getBoundingClientRect().height + 'px';
@@ -1463,14 +1411,12 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
 
-        // Labelbreite nach dem ersten Render fixieren, damit Labels und Balken exakt ausgerichtet sind
         requestAnimationFrame(() => {
             let maxW = 0;
             labelCol.querySelectorAll('div').forEach(cell => {
                 maxW = Math.max(maxW, cell.scrollWidth);
             });
             labelCol.style.width = Math.min(320, maxW + 12) + 'px';
-            // Ab jetzt absolut positionieren; die Lage übernimmt alignRiLabels()
             labelCol.dataset.fixed = '1';
             labelCol.style.position = 'relative';
             labelCol.style.display  = 'block';
@@ -1483,8 +1429,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 cell.style.minHeight = '0';
                 maxCellH = Math.max(maxCellH, cell.offsetHeight);
             });
-            // Umbrechende (mehrzeilige) Titel dürfen sich nicht überlappen:
-            // Zeilenhöhe ggf. an die höchste Beschriftung anpassen
             if (maxCellH + 4 > ROW_H) {
                 const newH = Math.max(120, n * (maxCellH + 4) + 40) + 'px';
                 canvasWrap.style.height = newH;  // Chart.js liest die Höhe vom Container
@@ -1495,10 +1439,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 alignRiLabels(charts['ri-main']);
             }
 
-            // Download-Button: Labels (DOM) + Balken (Canvas) zusammenführen
-            // `canvas` enthält nur die Balken mit leeren Y-Labels; die Beschriftungen
-            // stehen als HTML in `labelCol`. Für den Export werden beide manuell auf
-            // ein Offscreen-Canvas gezeichnet.
             const eid = 'dl-rezeptionsindizes';
             const existingDl = document.getElementById(eid);
             if (existingDl) existingDl.remove();
@@ -1521,7 +1461,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 const DPR       = EXPORT_PNG_SCALE;
                 const domLabelW = labelCol.getBoundingClientRect().width;
                 const chartW    = canvas.getBoundingClientRect().width;
-                // Labelspalte so breit wie der längste Text (rechtsbündig gezeichnet, sonst links abgeschnitten)
                 const mc = document.createElement('canvas').getContext('2d');
                 let needW = 0;
                 sorted.forEach(d => {
@@ -1545,11 +1484,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 oc.fillStyle = '#ffffff';
                 oc.fillRect(0, 0, off.width, off.height);
 
-                // Labels manuell zeichnen – vertikal exakt auf die Balkenmitten
-                // der y-Achse (die x-Achse unten wird so nicht mitverteilt).
                 const yScale = charts['ri-main'].scales.y;
 
-                // Text rechts bündig bis zum rechten Rand von labelCol (mit 10px Abstand)
                 const labelRight = Math.round((labelW - 10) * DPR);
 
                 sorted.forEach((d, i) => {
@@ -1600,8 +1536,6 @@ document.addEventListener('DOMContentLoaded', () => {
                     needW = Math.max(needW, mc.measureText(d.label).width);
                     if (d.authors) needW = Math.max(needW, mc.measureText('(' + d.authors + ')').width);
                 });
-                // Word & Co. haben Geist meist nicht installiert und weichen auf breitere Schriften aus;
-                // rechtsbündiger Text würde dann links abgeschnitten -> Puffer von 25 %.
                 const labelW     = Math.max(domLabelW, Math.ceil(needW * 1.25) + 10 + 16);
                 const yScale     = charts['ri-main'].scales.y;
                 const labelRight = labelW - 10;
@@ -1780,7 +1714,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         reception_index: parseFloat(r.reception_index) || 0,
                     }));
 
-                // authors aus DATA.receptionAuthors (vom XML via XSL) anreichern
+                // authors
                 const raMap = DATA.receptionAuthors || {};
                 items.forEach(d => {
                     if (!d.authors && raMap[d.uri]) d.authors = raMap[d.uri];
@@ -1828,7 +1762,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 riCtrlWrap.appendChild(riCtrlGroup);
                 wrap.appendChild(riCtrlWrap);
 
-                // Balkendiagramm-Container (wird bei Änderung neu befüllt)
+                // Balkendiagramm-Container
                 const riChartContainer = document.createElement('div');
                 riChartContainer.id = 'ri-chart-container';
                 wrap.appendChild(riChartContainer);
@@ -1994,7 +1928,6 @@ function renderSankey2(fragLabel) {
     const NODE_W  = 8;
     const PAD     = 6;
     const FLOW_W  = Math.round(containerW * 0.32);
-    // Labelspalte mindestens so breit wie der längste Text (keine Kürzung)
     const _mc = document.createElement('canvas').getContext('2d');
     _mc.font = FONT + 'px Geist, system-ui, sans-serif';
     let _maxLbl = 0;
@@ -2373,7 +2306,6 @@ function buildBubbleChart(features, decades, container, showType = false) {
     scroller.style.cssText = 'overflow-x:auto;overflow-y:auto;max-height:600px;padding-bottom:4px';
     scroller.appendChild(svg);
     container.appendChild(scroller);
-    // Typenlegende nur bei der Gesamtübersicht; die Einzelabschnitte zeigen nur einen Phänomentyp
     addDownloadSvgBtn(scroller, fname('phaenomene_im_laufe_der_zeit_' + distSuffix(container.id)), container,
         /overview/.test(container.id) ? undefined : null);
 }
@@ -2455,7 +2387,6 @@ document.addEventListener('DOMContentLoaded', initPdist);
 function buildHeatmap(features, genreObjs, container, showType = false, singleGenre = null) {
     container.innerHTML = '';
 
-    // genreObjs is [{key, n}, ...]; extract key strings for internal use
     const genres     = genreObjs.map(g => (typeof g === 'string' ? g : g.key));
     const genreN     = Object.fromEntries(genreObjs.map(g =>
         typeof g === 'string' ? [g, null] : [g.key, g.n]));
@@ -2485,7 +2416,6 @@ function buildHeatmap(features, genreObjs, container, showType = false, singleGe
         return;
     }
 
-    // Per-column totals for % calculation, and per-column max for opacity
     const colMax   = {};
     activeCols.forEach(g => {
         colMax[g] = Math.max(1, ...active.map(({ feat }) => cellN(feat, g)));
@@ -2676,8 +2606,6 @@ function buildHeatmap(features, genreObjs, container, showType = false, singleGe
     scroller.style.cssText = 'overflow-x:auto;overflow-y:auto;max-height:600px;padding-bottom:4px';
     scroller.appendChild(svg);
     container.appendChild(scroller);
-    // Typenlegende bei der Gesamtübersicht und den Gattungsabschnitten (mehrere Phänomentypen);
-    // die Typenabschnitte zeigen nur einen Phänomentyp
     addDownloadSvgBtn(scroller, fname('phaenomene_nach_gattung_' + distSuffix(container.id)), container,
         /-type-/.test(container.id) ? null : _legendItems(document.getElementById('gdist-type-legend')));
 }
@@ -3027,7 +2955,7 @@ function renderPlotComponents(plotUri, topN) {
                 + `${(FTYPE_META[cf.ftype]||{}).singular || cf.ftype}</span>`
                 + `<br>${fmtN(cf.n)} Rezeptionszeugnis${cf.n!==1?'se':''} (${pct}%)`;
 
-            // Strichbreite skaliert mit Segmentgröße für deutlichere Kontraste
+            // Strichbreite
             const segFrac  = (a1 - a0) / (2 * Math.PI);
             const strokeW  = segFrac > 0.04 ? 1.8 : segFrac > 0.015 ? 1.0 : 0.4;
 
@@ -3048,7 +2976,7 @@ function renderPlotComponents(plotUri, topN) {
             });
             svg.appendChild(path);
 
-            // Radiales Label im äußeren Segment: Text zeigt von innen nach außen
+            // Radiales Label
             const aMid   = (a0 + a1) / 2;
             const rDepth = R_OUTER_E - R_OUTER_S;
             const arcLen = (a1 - a0) * ((R_OUTER_S + R_OUTER_E) / 2);
@@ -3127,8 +3055,6 @@ function renderPlotComponents(plotUri, topN) {
         legend.appendChild(span);
     });
 
-    // PNG-Download-Button in den fixen Platzhalter-Div eintragen.
-    // pc-dl-wrap ist ein leerer <div id="pc-dl-wrap"/> im XSLT direkt nach pc-legend.
     {
         const _pcWrap  = document.getElementById('pc-svg-wrap');
         const _dlTarget = document.getElementById('pc-dl-wrap');
@@ -3813,7 +3739,7 @@ function renderInt31Sunburst() {
         });
     }
 
-    // Download-Button für Sunburst-SVG – nach der Legende einfügen
+    // Download-Button
     const _sbWrap  = document.getElementById('int31-sunburst-wrap');
     const _sbLeg   = document.getElementById('int31-sunburst-legend');
     const _sbAnchor = _sbLeg || _sbWrap;
@@ -3841,7 +3767,6 @@ function renderInt31Pairs() {
     const GAP_Y    = 4;
     const BAR_MAX  = 320;
     const COUNT_W  = 80;
-    // Labelbreite aus den tatsächlich benötigten Textbreiten (keine Kürzung)
     const _mc = document.createElement('canvas').getContext('2d');
     _mc.font = '10.5px Geist, system-ui, sans-serif';
     const _halfW = Math.max(...pairs.map(p => Math.max(_mc.measureText(p.labelA).width, _mc.measureText(p.labelB).width)));
@@ -5447,7 +5372,7 @@ document.addEventListener('DOMContentLoaded', () => {
         );
     }
 
-    // Gemeinsame Balken-Render-Funktion für Top-QRank und Top-Sitelinks
+    // Balken für Top-QRank und Top-Sitelinks
     function renderWmTopBar(state, chartKey, canvasId, wrapId, selId, dataFn, ds0Fn, ds1Fn, xTitle0, xTitle1) {
         const topN = parseInt(document.getElementById(selId)?.value || '0') || Infinity;
         const wrap = document.getElementById(wrapId);

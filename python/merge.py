@@ -75,8 +75,7 @@ def main():
 
     g = merge_with_precedence(base_dir, out_path)
 
-    # »last write wins« ersetzt bei gemeinsam genutzten Knoten (ID-Typen, Orte,
-    # Personen) alle Werte eines Prädikats; die so verlorenen Inversen ergänzen
+    # Inverse ergänzen
     print(f"Inverse ergänzt: {add_missing_inverses(g)}")
 
     # Turtle

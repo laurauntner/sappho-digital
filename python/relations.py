@@ -499,7 +499,7 @@ for rel in relations_to_create:
             for act in data["actualizations"]:
                 if (act, ECRM["P67_refers_to"], referred_uri) in g_analysis:
                     trigger_fids.add(fid)
-        # gemeinsame Textpassagen auch bei direkten Werkreferenzen
+        # gemeinsame Textpassagen
         trigger_passages = (info.get(ref_uri, {}).get("r30", set())
                             & info.get(referred_uri, {}).get("r30", set()))
 
@@ -512,8 +512,7 @@ for rel in relations_to_create:
         out.add((relation_uri, INTRO["R22i_relationIsBasedOnSimilarity"], feat_uri_ev))
         out.add((feat_uri_ev,  INTRO["R22_providesSimilarityForRelation"], relation_uri))
 
-    # beteiligte Aktualisierungen (INT2) beider Texte; Overlap-Trigger sind
-    # Kurzschlüssel (shorten_r18_key), direkte Referenzen volle Feature-URIs
+    # beteiligte Aktualisierungen (INT2)
     for fid in sorted(trigger_fids):
         acts = (features_a.get(fid, {}).get("actualizations", set())
                 | features_b.get(fid, {}).get("actualizations", set())
@@ -557,9 +556,6 @@ for rel in relations_to_create:
 # -----------------------------------------------------------------------
 # Mögliche Zitate (sappho_prop:expr_possibly_cites / tp_possibly_cites)
 # -----------------------------------------------------------------------
-# X zitiert möglicherweise Y, wenn beide dieselbe Textpassage enthalten und
-# eine gerichtete Relation X -> Y besteht (R13/R12). Keine Property Chain,
-# weil die auch Selbstbezüge ableiten würde.
 SAPPHO_PROP = Namespace("https://w3id.org/sappho-digital/ontology/")
 out.bind("sappho_prop", SAPPHO_PROP)
 

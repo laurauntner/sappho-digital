@@ -11,10 +11,10 @@
     <xsl:param name="project_logo">images/sappho-reception-digital_logo.png</xsl:param>
     <xsl:param name="base_url">https://sappho-digital.com</xsl:param>
 
-    <!-- Language of the current build: 'de' (default) or 'en'. Ant passes lang=en for the English build. -->
+    <!-- language -->
     <xsl:param name="lang" select="'de'"/>
 
-    <!-- Fallback <meta name="description"> for pages that don't set a more specific $html_description. -->
+    <!-- meta description -->
     <xsl:param name="project_description"
         select="
             if ($lang = 'en') then
@@ -22,21 +22,11 @@
             else
                 'Sappho Digital dokumentiert und analysiert die literarische Rezeption der antiken Dichterin Sappho anhand von über 1.000 deutschsprachigen Texten vom 15. bis 21. Jahrhundert – mittels Linked Data und formaler Ontologien.'"/>
 
-    <!-- Rewrites an internal page href to its English-language variant when $lang = 'en'.
-         External links, mailto:, anchors and hrefs without an .html target pass through unchanged.
-         Absolute links to our own $base_url are treated as internal. -->
-    <!-- pages that exist only once and are shared by both languages (e.g. auto-generated,
-         already-English documentation) - never gets an "-en" variant -->
+    <!-- href for language -->
+    <!-- language-independent pages -->
     <xsl:variable name="i18n:lang-independent-pages" select="('ontology.html')"/>
 
-    <!-- Explicit English-language slugs for pages whose German filename doesn't double as a
-         valid English word, so the English site doesn't need a bare "-en" marker in the URL
-         (e.g. "orte.html" -> "places.html", not "orte-en.html"). A handful of German filenames
-         are already English words themselves (query, imprint, alignments, 404) or identical in
-         both languages (topoi, toc-drama) - those get a distinct real English slug too, to avoid
-         colliding with the German filename. Anything NOT listed here (opaque per-entity IDs like
-         bibl_xxx.html, author_xxx.html, place_xxx.html, int31_xxx.html, ...) falls back to
-         appending "-en" before ".html". -->
+    <!-- English slugs -->
     <xsl:variable name="i18n:en-page-slugs">
         <slug de="index.html" en="home.html"/>
         <slug de="projekt.html" en="project.html"/>
@@ -104,10 +94,7 @@
         </xsl:choose>
     </xsl:function>
 
-    <!-- Returns the counterpart of the current page's own filename in the other language,
-         e.g. "orientierung.html" -> "guidance.html" and vice versa. Used by the DE/EN switcher.
-         Callers always pass the CURRENT page's own filename as actually built (i.e. already run
-         through i18n:href in the current language), so this only needs to invert that. -->
+    <!-- language switch -->
     <xsl:function name="i18n:switch-href" as="xs:string">
         <xsl:param name="filename" as="xs:string"/>
         <xsl:choose>
@@ -138,9 +125,7 @@
         </xsl:choose>
     </xsl:function>
 
-    <!-- UI string dictionary: German source string -> English translation.
-         i18n:t() returns the German source unchanged when $lang != 'en' or no entry exists,
-         so call sites can always pass the German text as the key. -->
+    <!-- UI strings -->
     <xsl:variable name="i18n:strings">
         <entry de="Projekt" en="Project"/>
         <entry de="Zur Orientierung " en="Guidance "/>

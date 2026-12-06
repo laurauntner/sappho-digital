@@ -101,13 +101,12 @@ def _place_uri_from_index_or_random(pubplace_idx: dict[str, str], wikidata_qid: 
     xml_id = pubplace_idx.get(wd_uri)
     if xml_id:
         return SD[f"place/{xml_id}"], wd_uri
-    # deterministisch statt zufällig: eine URI je Wikidata-Entität
     return SD[f"place/place_{wikidata_qid.lower()}"], wd_uri
 
 _pubplace_idx = _load_pubplace_index(INPUT_FILE)
 
 def add_place_identifier(place_uri: URIRef) -> None:
-    """Lokale Sappho-Digital-ID eines Ortes (gleiche URI wie in works.py)."""
+    """Lokale Sappho-Digital-ID eines Ortes."""
     id_key = str(place_uri).rsplit("/", 1)[-1]
     id_uri = SD[f"identifier/{id_key}"]
     g.add((place_uri, ECRM.P1_is_identified_by, id_uri))
@@ -131,7 +130,7 @@ def fetch_wikidata(qid: str) -> dict:
             if r.status_code == 200:
                 entities = r.json().get("entities", {})
                 data = entities.get(qid)
-                # zusammengeführte Items: Wikidata liefert das Ziel-Item
+                # Weiterleitungen
                 if not data and len(entities) == 1:
                     target, data = next(iter(entities.items()))
                     print(f"Wikidata-Weiterleitung: {qid} -> {target} (in der Tabelle anpassen)")
@@ -372,7 +371,6 @@ for el in authors:
             g.add((place_uri, OWL.sameAs, URIRef(same_as)))
             add_place_identifier(place_uri)
             g.add((place_uri, ECRM["P7i_witnessed"], SD[f"birth/{xml_id}"]))
-            # Ereignis auch ohne Datum anlegen, sonst verweist der Ort ins Leere
             ev_uri = SD[f"birth/{xml_id}"]
             g.add((ev_uri, ECRM.P7_took_place_at, place_uri))
             g.add((person_uri, ECRM.P98i_was_born, ev_uri))
@@ -396,7 +394,6 @@ for el in authors:
             g.add((place_uri, OWL.sameAs, URIRef(same_as)))
             add_place_identifier(place_uri)
             g.add((place_uri, ECRM["P7i_witnessed"], SD[f"death/{xml_id}"]))
-            # Ereignis auch ohne Datum anlegen, sonst verweist der Ort ins Leere
             ev_uri = SD[f"death/{xml_id}"]
             g.add((ev_uri, ECRM.P7_took_place_at, place_uri))
             g.add((person_uri, ECRM.P100i_died_in, ev_uri))

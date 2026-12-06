@@ -30,7 +30,7 @@ def fetch_wikidata(qid: str) -> dict:
             if r.status_code == 200:
                 entities = r.json().get("entities", {})
                 data = entities.get(qid)
-                # zusammengeführte Items: Wikidata liefert das Ziel-Item
+                # Weiterleitungen
                 if not data and len(entities) == 1:
                     target, data = next(iter(entities.items()))
                     print(f"Wikidata-Weiterleitung: {qid} -> {target} (in der Tabelle anpassen)")
@@ -184,16 +184,7 @@ genre_type_uri = ensure_genre_type()
 
 # Zeitspannen
 def add_timespan(date_el, event_uri: URIRef) -> None:
-    """Hängt eine E52_Time-Span an ein Ereignis (F28/F30).
-
-    - @when            → timespan/{jahr}, Label "1795"^^xsd:gYear (wie bisher)
-    - @notBefore/@notAfter → timespan/{von}-{bis}, Label "1554–1557"
-    - nur @notAfter (»n. n.«) → timespan/nn{jahr}, Label "1791 (n. n.)"
-    Ungefähre Daten erhalten zusätzlich P82a/P82b (xsd:dateTime, da HermiT
-    xsd:gYear in Datenproperties nicht unterstützt). Das Label beginnt immer
-    mit dem frühesten bekannten Jahr, damit die Kompetenzfragen es per
-    SUBSTR auslesen können.
-    """
+    """Hängt eine E52_Time-Span an ein Ereignis (F28/F30)."""
     if date_el is None:
         return
     when       = date_el.get("when")
@@ -231,8 +222,7 @@ root     = tree.getroot()
 all_bibls  = root.findall(".//tei:bibl", namespaces=NSMAP)
 top_bibls  = [b for b in all_bibls if b.getparent().tag != f"{{{NSMAP['tei']}}}bibl"]
 
-# Gleiche Hauptwerk-ID mit unterschiedlichen Publikationsjahren (gleichlautende
-# Sammelbände, Zeitschriften über mehrere Jahrgänge): je Jahr eine eigene Manifestation
+# Hauptwerke mit mehreren Publikationsjahren: je Jahr eine Manifestation
 _manif_years = defaultdict(set)
 for _b in top_bibls:
     _dp = _b.find("tei:date[@type='published']", namespaces=NSMAP)
@@ -243,8 +233,7 @@ for _b in top_bibls:
     _manif_years[_nid].add(_dp.get("when"))
 SPLIT_MANIF = {k for k, v in _manif_years.items() if len(v) > 1}
 
-# Erscheinungsorte: eine URI je Wikidata-Entität (der erste @key gewinnt;
-# dieselbe Regel nutzt authors.py für Geburts- und Sterbeorte)
+# Erscheinungsorte
 def _norm_wd(ref: str) -> str:
     ref = (ref or "").strip()
     return "https://" + ref[len("http://"):] if ref.startswith("http://www.wikidata.org/") else ref
@@ -416,7 +405,6 @@ for bibl in top_bibls:
         add_bilingual(g, digital_uri,
                       f"Digitale Kopie von {digital_label}",
                       f"Digital Copy of {digital_label}")
-        # P130 (shows features of) generalisiert in CIDOC CRM "copy of"; P138 verlangt ein E36_Visual_Item
         g.add((digital_uri, ECRM.P130_shows_features_of, bibl_uri))
         g.add((digital_uri, RDFS.seeAlso, URIRef(url)))
         g.add((bibl_uri, ECRM.P130i_features_are_also_found_on, digital_uri))
@@ -443,10 +431,7 @@ for bibl in top_bibls:
         manif_id = nested_id
         if nested_id in SPLIT_MANIF:
             manif_id = f"{nested_id}_{date_published.get('when') or bibl_id}"
-        # Normdaten des übergeordneten Titels (z. B. einer Zeitschrift) gelten
-        # nicht für die einzelne Ausgabe: dann rdfs:seeAlso statt owl:sameAs
         manif_link = RDFS.seeAlso if nested_id in SPLIT_MANIF else OWL.sameAs
-        # ... und auch keine Identifikatoren der einzelnen Ausgabe
         manif_own_ids = nested_id not in SPLIT_MANIF
 
         manifestation_uri  = SD[f"manifestation/{manif_id}"]
@@ -460,8 +445,7 @@ for bibl in top_bibls:
             g.add((manif_title_uri, RDF.type, ECRM.E35_Title))
             g.add((manif_title_uri, RDFS.label, Literal(final_label, lang="de")))
             g.add((manif_title_uri, ECRM.P102i_is_title_of, manifestation_uri))
-        # Lokale Sappho-Digital-ID der Manifestation (eigener Namensraum, weil
-        # manif_id ohne inneres bibl mit der ID der Expression übereinstimmt)
+        # Lokale Sappho-Digital-ID
         add_sd_identifier(manifestation_uri, f"manifestation_{manif_id}")
         g.add((manifestation_uri, LRMOO.R4_embodies, bibl_uri))
         g.add((bibl_uri, LRMOO.R4i_is_embodied_in, manifestation_uri))
@@ -545,9 +529,6 @@ for bibl in top_bibls:
                     g.add((manifestation_uri, RDFS.seeAlso, URIRef(img_url)))
 
         elif outer_is_wd and _nested_bibl is None:
-            # Nur äußeres bibl, kein inneres: Das Wikidata-Item ist schon per
-            # owl:sameAs an die F2 gebunden; owl:sameAs auch an der F3 würde
-            # F2 und F3 logisch gleichsetzen, daher nur rdfs:seeAlso
             g.add((manifestation_uri, RDFS.seeAlso, URIRef(outer_ref)))
 
         g.add((creation_manif_uri, RDF.type, LRMOO.F30_Manifestation_Creation))

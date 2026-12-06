@@ -703,7 +703,6 @@ for text_id, cats in elements_per_text.items():
             add_bilingual(g, char_feat_uri,
                           f"{v} (Figur)",
                           f"{label_en} (Character)")
-            # Features tragen keine eigene ID, sie sind über skos:exactMatch ans Vokabular gebunden
             if voc:
                 link_exact_match(char_feat_uri, voc)
 
@@ -720,7 +719,6 @@ for text_id, cats in elements_per_text.items():
         if not passes_filter("topos", phr):
             continue
 
-        # wie bei Motiven, Themen und Stoffen: URI und ID aus dem Vokabular
         topos_fallback = distinct_topos_to_id.get(phr) or f"topos_{stable_id(phr)}"
         feat_uri, topos_id = get_feature_uri_with_vocab("topos", phr, topos_fallback)
         voc      = find_vocab("topos", phr)

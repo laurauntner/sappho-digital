@@ -27,7 +27,7 @@ def fetch_wikidata(qid: str) -> dict:
             if r.status_code == 200:
                 entities = r.json().get("entities", {})
                 data = entities.get(qid)
-                # zusammengeführte Items: Wikidata liefert das Ziel-Item
+                # Weiterleitungen
                 if not data and len(entities) == 1:
                     target, data = next(iter(entities.items()))
                     print(f"Wikidata-Weiterleitung: {qid} -> {target} (in der Tabelle anpassen)")
@@ -143,7 +143,7 @@ add_bilingual(g, SD["id_type/dbpedia"], "DBpedia-ID", "DBpedia ID")
 g.add((SD["id_type/goodreads"], RDF.type, ECRM.E55_Type))
 add_bilingual(g, SD["id_type/goodreads"], "Goodreads-Werk-ID", "Goodreads Work ID")
 
-# Geschlechtstypen (dieselben IRIs wie in authors.py)
+# Geschlechtstypen
 g.add((SD["gender/Q6581072"], RDF.type, ECRM.E55_Type))
 add_bilingual(g, SD["gender/Q6581072"], "weiblich", "female")
 g.add((SD["gender/Q6581072"], OWL.sameAs, URIRef("http://www.wikidata.org/entity/Q6581072")))
@@ -159,14 +159,13 @@ g.add((SD["gender_type/wikidata"], ECRM.P2i_is_type_of, SD["gender/Q6581097"]))
 g.add((SD["gender/Q6581072"], ECRM.P2_has_type, SD["gender_type/wikidata"]))
 g.add((SD["gender/Q6581097"],   ECRM.P2_has_type, SD["gender_type/wikidata"]))
 
-# Gattung (dieselbe IRI wie in works.py)
+# Gattung
 g.add((SD["genre_type/sappho-digital"], RDF.type, ECRM.E55_Type))
 add_bilingual(g, SD["genre_type/sappho-digital"], "Sappho-Digital-Gattung", "Sappho Digital Genre")
 
 g.add((SD["genre/Lyrik"], RDF.type, ECRM.E55_Type))
 add_bilingual(g, SD["genre/Lyrik"], "Lyrik", "Lyric Poetry")
 g.add((SD["genre/Lyrik"], ECRM.P2_has_type, SD["genre_type/sappho-digital"]))
-# P2i_is_type_of setzt works.py (sonst überschreibt merge.py die Liste)
 
 # Autorin Sappho
 g.add((SD["person/author_sappho"], RDF.type, ECRM.E21_Person))
@@ -323,7 +322,7 @@ with open(INPUT_FILE, newline='', encoding="utf-8") as f:
         all_expressions.append(expr_uri)
         all_fragments.append(frag_uri)
 
-        # Fragment als Werk (F1): Mitglied von Sapphos Gesamtwerk (R10), realisiert in der Expression (R3)
+        # Fragment als Werk (F1)
         g.add((frag_uri, RDF.type, LRMOO.F1_Work))
         add_sd_identifier(frag_uri, f"work_{frag_id}")
         add_bilingual(g, frag_uri,

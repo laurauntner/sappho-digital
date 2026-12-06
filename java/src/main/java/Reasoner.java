@@ -74,7 +74,7 @@ public class Reasoner {
         System.out.println("   TBox axioms: " + tbox.getAxiomCount() + " (ms=" + (t2 - t1) + ")");
 
         // =========================================================
-        // LOAD ABOX (separate manager to avoid ontology IRI collisions)
+        // LOAD ABOX
         // =========================================================
         System.out.println("2) Loading ABox: " + aboxFile.getPath());
         OWLOntologyManager aboxManager = OWLManager.createOWLOntologyManager();
@@ -190,7 +190,7 @@ public class Reasoner {
                 df.getOWLLiteral("Sappho Digital Graph – Asserted and Inferred Triples", "en")
         );
 
-        // add labels as ontology annotations (anonymous ontology ID stays unchanged)
+        // labels
         manager.applyChange(new AddOntologyAnnotation(inferred, labelInferred));
         manager.applyChange(new AddOntologyAnnotation(assertedAndInferred, labelAssertedAndInferred));
 
@@ -207,7 +207,7 @@ public class Reasoner {
         manager.saveOntology(assertedAndInferred, ttlFormat, IRI.create(outAssertedInferredTTL));
         manager.saveOntology(assertedAndInferred, rdfxmlFormat, IRI.create(outAssertedInferredRDF));
 
-        // gzip copies for git (uncompressed files exceed GitHub's 100 MB limit and are gitignored)
+        // gzip copies
         File outAssertedInferredTTLGz = gzipCopy(outAssertedInferredTTL);
         File outAssertedInferredRDFGz = gzipCopy(outAssertedInferredRDF);
 
@@ -261,19 +261,15 @@ public class Reasoner {
      * - INTRO  -> imports/INTRO.owl
      * - LRMoo  -> imports/LRMoo.owl
      * - ECRM   -> imports/ECRM.owl
-     *
-     * Each local file is mapped from the import IRI used in ontology.ttl
-     * (owl:imports) as well as from its ontology IRI, so that the local copy
-     * is used no matter which of the two is requested.
      */
     private static void addImportMappings(OWLOntologyManager manager) {
 
-        // INTRO v1.0 (ontology IRI https://w3id.org/lso/intro/, version IRI .../v1.0)
+        // INTRO v1.0
         mapLocal(manager, "imports/INTRO.owl",
                 "https://w3id.org/lso/intro/v1.0",
                 "https://w3id.org/lso/intro/");
 
-        // LRMoo 1.1.1 (imports CIDOC CRM 7.1.3, which is still resolved online)
+        // LRMoo 1.1.1
         mapLocal(manager, "imports/LRMoo.owl",
                 "https://cidoc-crm.org/extensions/lrmoo/owl/1.1.1/LRMoo_v1.1.1.owl",
                 "http://iflastandards.info/ns/lrm/lrmoo/");

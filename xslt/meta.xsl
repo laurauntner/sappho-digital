@@ -10,8 +10,7 @@
     <xsl:import href="./partials/html_head.xsl"/>
     <xsl:import href="./partials/html_footer.xsl"/>
 
-    <!-- Ant passes the output filename of this particular meta.xsl invocation (e.g. "orientierung.html"),
-         since a single meta.xsl instance is reused for several distinct output pages. -->
+    <!-- output filename -->
     <xsl:param name="current_page" select="'index.html'"/>
 
     <xsl:template match="/">

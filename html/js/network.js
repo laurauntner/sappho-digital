@@ -230,7 +230,6 @@ document.fonts.ready.then(function () {
     }, 4000);
   });
 
-  // Maus über Tooltip -> Timer stoppen (damit man den Link anklicken kann)
   tooltip.addEventListener("mouseenter", function () {
     clearTimeout(_tooltipHideTimer);
   });
@@ -657,8 +656,6 @@ document.fonts.ready.then(function () {
       // Schritt 1: schnelle Prefix-Suche via binärer Suche
       var prefixMatches = binarySearchPrefix(all, q);
 
-      // Schritt 2: zusätzlich Substring-Treffer (die nicht schon Prefix-Treffer sind)
-      // Nur durchsuchen wenn Prefix-Ergebnis nicht bereits groß genug
       var prefixSet = new Set(prefixMatches.map(function (n) { return n.id; }));
       var substringMatches = all.filter(function (n) {
         if (prefixSet.has(n.id)) return false;
@@ -669,7 +666,6 @@ document.fonts.ready.then(function () {
 
       results = prefixMatches.concat(substringMatches);
     } else {
-      // Fallback: reine Substring-Suche (z.B. bei URI-Fragmenten mit Sonderzeichen)
       results = all.filter(function (n) {
         return n._labelLower.includes(q)
           || n._uriLower.includes(q)
@@ -677,7 +673,6 @@ document.fonts.ready.then(function () {
       });
     }
 
-    // Checked nodes immer oben anzeigen, auch wenn sie zum Suchbegriff passen
     if (checkedNodeIds.size > 0) {
       var checkedResults   = results.filter(function (n) { return checkedNodeIds.has(n.id); });
       var uncheckedResults = results.filter(function (n) { return !checkedNodeIds.has(n.id); });
@@ -774,7 +769,6 @@ document.fonts.ready.then(function () {
     list.innerHTML = parts.join("");
   }
 
-  // onscroll nur einmal setzen (nicht bei jedem renderInstanceList-Aufruf)
   (function initScroll() {
     var scrollEl = _vScrollGetScrollParent();
     scrollEl.addEventListener("scroll", _vScrollPaint, { passive: true });
@@ -792,7 +786,6 @@ document.fonts.ready.then(function () {
 
     var list = document.getElementById("instance-list");
     list.style.position = "relative";
-    // Gesamthöhe explizit setzen, damit der Scrollcontainer die richtige Höhe hat
     list.style.height = (nodes.length * _vScroll.itemH) + "px";
 
     _vScrollPaint();
@@ -842,7 +835,7 @@ document.fonts.ready.then(function () {
       tab.classList.add("active");
       activeTab = tab.dataset.cls;
       document.getElementById("instance-search").value = "";
-      // Cache für neuen Tab vorwärmen (läuft einmalig beim Tab-Wechsel)
+      // Cache vorwärmen
       buildInstanceCache(activeTab);
       renderInstanceList("");
     };
@@ -893,7 +886,6 @@ document.fonts.ready.then(function () {
   // Start
   buildClassFilter();
 
-  // Instanz-Caches für alle Tabs vorwärmen (im Hintergrund, nach dem ersten Paint)
   setTimeout(function () {
     Object.keys(INSTANCE_CLASSES).forEach(function (key) { buildInstanceCache(key); });
     buildInstanceCache("ALL");
@@ -952,8 +944,6 @@ document.fonts.ready.then(function () {
     }, "image/png");
   };
 
-  // SVG-Export: vis-network zeichnet den aktuellen Ausschnitt einmal auf einen
-  // SVG-Zeichenkontext (svgcanvas) statt auf das Canvas.
   document.getElementById("btn-exp-svg").onclick = function () {
     var canvas = document.querySelector("#graph canvas");
     if (!canvas || typeof svgcanvas === "undefined") {
@@ -961,15 +951,13 @@ document.fonts.ready.then(function () {
       return;
     }
     var ctx = new svgcanvas.Context(canvas.width, canvas.height);
-    // vis-network ergänzt CanvasRenderingContext2D um eigene Formen (circle, square, ...);
-    // diese Methoden auf den SVG-Kontext übertragen.
+    // vis-Formen auf den SVG-Kontext übertragen
     ["circle", "square", "triangle", "triangleDown", "star", "diamond", "roundRect",
      "ellipse_vis", "database", "hexagon", "dashedLine"].forEach(function (n) {
       var f = CanvasRenderingContext2D.prototype[n];
       if (typeof f === "function" && typeof ctx[n] !== "function") ctx[n] = f;
     });
-    // svgcanvas legt bei save() eine neue Gruppe an; vis ruft danach fill() auf (save -> fill -> restore)
-    // und würde damit die Gruppe statt des Pfads füllen. Daher fill/stroke immer auf den letzten Pfad leiten.
+    // fill/stroke auf den letzten Pfad
     var lastPath = null;
     var beginPath = ctx.beginPath;
     ctx.beginPath = function () { beginPath.apply(this, arguments); lastPath = this.__currentElement; };

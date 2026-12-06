@@ -750,7 +750,6 @@
                         )"/>
                 <xsl:variable name="passages" select="distinct-values(data($phr[matches(., '/textpassage/')]))"/>
 
-                <!-- passages quoting one of the two related texts are direct quotations, not shared ones -->
                 <xsl:sequence select="
                         if ($kind = 'workpassages-direct') then
                             $passages[u:passage-target-ids(.) = $textIds]
@@ -783,7 +782,7 @@
                 )"/>
     </xsl:function>
 
-    <!-- ids of the works a text passage quotes (via its work_ref actualizations) -->
+    <!-- quoted works -->
     <xsl:function name="u:passage-target-ids" as="xs:string*">
         <xsl:param name="tp" as="xs:string"/>
         <xsl:sequence select="
@@ -1101,7 +1100,7 @@
         <xsl:text>)</xsl:text>
     </xsl:template>
 
-    <!-- Shared helper: compute occTexts for a feature URI via Actualization -> R18i + Relations R13/R12 fallback -->
+    <!-- occTexts -->
     <xsl:function name="u:occ-texts-for-feature" as="xs:string*">
         <xsl:param name="feature-uri" as="xs:string"/>
         <xsl:param name="all-rels" as="element(intro:INT31_IntertextualRelation)*"/>

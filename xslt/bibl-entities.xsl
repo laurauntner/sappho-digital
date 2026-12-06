@@ -71,7 +71,7 @@
                 local:side-iris(., 'R12_hasReferredToEntity') = $work-uri
                 ]"/>
 
-        <!-- work_ref features whose actualization shows they refer back to this very work -->
+        <!-- work_ref features -->
         <xsl:variable name="self-referencing-work-features" select="
                 if ($feature-type = 'work') then
                     distinct-values(
@@ -191,7 +191,7 @@
     </xsl:function>
 
 
-    <!-- number of shared phenomena of one relation (same logic as u:common-uris in reception-entities.xsl) -->
+    <!-- shared phenomena per relation -->
     <xsl:function name="local:common-count" as="xs:integer">
         <xsl:param name="rel" as="element(intro:INT31_IntertextualRelation)"/>
         <xsl:variable name="sim" select="$rel/intro:R22i_relationIsBasedOnSimilarity/(@rdf:resource | *[1]/@rdf:about)"/>
@@ -210,7 +210,7 @@
                 )))"/>
     </xsl:function>
 
-    <!-- weight of the connection between two works: shared phenomena summed over all their relations -->
+    <!-- weight -->
     <xsl:function name="local:partner-weight" as="xs:integer">
         <xsl:param name="rels" as="element(intro:INT31_IntertextualRelation)*"/>
         <xsl:param name="partner-uri" as="xs:string"/>
@@ -221,7 +221,7 @@
                 return local:common-count($r)))"/>
     </xsl:function>
 
-    <!-- targets of a work reference feature/actualization -->
+    <!-- work reference targets -->
     <xsl:function name="local:workref-targets" as="xs:string*">
         <xsl:param name="uri" as="xs:string"/>
         <xsl:variable name="acts" as="xs:string*" select="
@@ -235,7 +235,7 @@
                     key('by-about', $a, $receptionEntities)/ecrm:P67_refers_to/@rdf:resource/string(.)"/>
     </xsl:function>
 
-    <!-- works a text passage quotes (via its work_ref actualizations) -->
+    <!-- quoted works -->
     <xsl:function name="local:passage-targets" as="xs:string*">
         <xsl:param name="tp" as="xs:string"/>
         <xsl:sequence select="
@@ -244,7 +244,7 @@
                     key('by-about', $a, $receptionEntities)/ecrm:P67_refers_to/@rdf:resource/string(.)"/>
     </xsl:function>
 
-    <!-- shared phenomena (URIs) of one kind across the given relations -->
+    <!-- shared phenomena -->
     <xsl:function name="local:commons" as="xs:string*">
         <xsl:param name="rels" as="element(intro:INT31_IntertextualRelation)*"/>
         <xsl:param name="kind" as="xs:string"/>
@@ -274,7 +274,7 @@
                 )"/>
     </xsl:function>
 
-    <!-- composition of the relation(s) between this work and one partner -->
+    <!-- composition -->
     <xsl:template name="render-relation-composition">
         <xsl:param name="rels" as="element(intro:INT31_IntertextualRelation)*"/>
         <xsl:param name="partner-uri" as="xs:string"/>
@@ -494,7 +494,6 @@
                                     <xsl:value-of select="$lbl"/>
                                 </a>
                             </xsl:for-each>
-                            <!-- passages of an already listed work would only repeat its label -->
                             <xsl:for-each select="$workpassages[not(lower-case(normalize-space(@label)) = $work-refs/lower-case(normalize-space(@label)))]">
                                 <xsl:sort select="lower-case(@label)"/>
                                 <a href="{i18n:href('werke.html')}" class="feat-tag feat-tag--passage">

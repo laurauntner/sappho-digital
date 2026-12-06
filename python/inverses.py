@@ -26,8 +26,7 @@ def inverse_pairs() -> dict[URIRef, URIRef]:
 
 
 def add_missing_inverses(g: Graph) -> int:
-    """Fügt zu jedem Tripel (s, p, o) mit bekanntem Inversen das Tripel (o, p⁻¹, s) hinzu,
-    sofern es fehlt. Gibt die Zahl der neuen Tripel zurück."""
+    """Ergänzt fehlende Inverse und gibt deren Anzahl zurück."""
     pairs = inverse_pairs()
     missing = [
         (o, pairs[p], s)

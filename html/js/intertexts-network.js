@@ -173,8 +173,6 @@ if (container) {
         });
 
         // ---------- Layout in Chunks (kein UI-Freeze) ----------
-        // ForceAtlas2 wird in kleinen Häppchen ausgeführt; zwischen jedem
-        // Chunk gibt setTimeout(0) dem Browser Zeit zum Atmen.
         const CHUNK = 50;
         const TOTAL = Math.min(300, Math.round(G.order * 0.5));
         const FA2_SETTINGS = {

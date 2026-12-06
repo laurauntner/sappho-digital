@@ -81,8 +81,7 @@ LEGEND = (
 
 
 def _pick_date(bibl: etree._Element) -> tuple[str, int | None]:
-    """Beschriftet alle Datierungen mit ihrer Art, früheste zuerst (bei gleichem Jahr E vor P);
-    das früheste Jahr dient zum Sortieren."""
+    """Beschriftet alle Datierungen mit ihrer Art, früheste zuerst."""
     dated = []
     for date in bibl.findall("t:date", NS):
         kind = date.get("type")
@@ -125,7 +124,7 @@ def _norm(value: str) -> str:
 
 
 def _sort_key(value: str) -> tuple:
-    """Deutsche Sortierung: Umlaute wie Grundbuchstaben (Ü = U, ß = ss), Zahlen numerisch (2 vor 10)."""
+    """Deutsche Sortierung."""
     base = unicodedata.normalize("NFD", _norm(value))
     base = "".join(ch for ch in base if not unicodedata.combining(ch)).replace("ß", "ss")
     return tuple((0, int(part)) if part.isdigit() else (1, part) for part in re.split(r"(\d+)", base) if part)
@@ -172,7 +171,7 @@ def _evenly_spaced(items: list[Entry], n: int) -> list[Entry]:
 
 
 def _sentence(text: str) -> str:
-    """Schließt mit Punkt ab, ohne doppelte Satzzeichen (»…«., »Fragment,.«, »said:.«)."""
+    """Schließt mit Punkt ab."""
     if text.endswith((".", "!", "?", "…")):
         return text
     return f"{text.rstrip(',;:').rstrip()}."
@@ -213,8 +212,7 @@ def grouped(entries: list[Entry], group_by: str) -> Iterator[tuple[str, list[Ent
     yield from groups.items()
 
 
-# Formatvorlagen wie in der Dissertation (Werte in Twips bzw. halben Punkten), damit die Liste beim
-# Einfügen 1:1 übernommen wird; gleichnamige Vorlagen im Zieldokument greifen dann identisch.
+# Formatvorlagen
 STYLES_XML = """
 <w:style xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"
     w:type="paragraph" w:customStyle="1" w:styleId="Rezeptionsliste">

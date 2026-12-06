@@ -11,7 +11,7 @@
         <fileset dir="${target}" includes="*.html"/>
     </delete>
 
-    <!-- runs one XSLT transform for a given language; lang=en implies an "-en" output filename -->
+    <!-- xslt -->
     <macrodef name="run-xslt">
         <attribute name="in"/>
         <attribute name="out"/>
@@ -26,8 +26,7 @@
         </sequential>
     </macrodef>
 
-    <!-- same as run-xslt, but also passes the output page's own filename as $current_page
-         (needed by meta.xsl, which is reused for several distinct output pages) -->
+    <!-- xslt with page name -->
     <macrodef name="run-xslt-page">
         <attribute name="in"/>
         <attribute name="out"/>
@@ -136,19 +135,19 @@
     <run-xslt in="./data/lists/sappho-rez_sonstige.xml" out="${target}/toc-other.html"
         style="./xslt/toc.xsl" lang="en"/>
 
-    <!-- bibl entities (each invocation fans out into many result-document pages) -->
+    <!-- bibl entities -->
     <run-xslt in="./data/lists/sappho-rez_alle.xml" out="${target}/_bibl-entities-dummy.html"
         style="./xslt/bibl-entities.xsl" lang="de"/>
     <run-xslt in="./data/lists/sappho-rez_alle.xml" out="${target}/_bibl-entities-dummy-en.html"
         style="./xslt/bibl-entities.xsl" lang="en"/>
 
-    <!-- reception entities (each invocation fans out into many result-document pages) -->
+    <!-- reception entities -->
     <run-xslt in="./data/rdf/sappho-reception.rdf" out="${target}/_reception-entities-dummy.html"
         style="./xslt/reception-entities.xsl" lang="de"/>
     <run-xslt in="./data/rdf/sappho-reception.rdf" out="${target}/_reception-entities-dummy-en.html"
         style="./xslt/reception-entities.xsl" lang="en"/>
 
-    <!-- sappho fragments (each invocation fans out into many result-document pages) -->
+    <!-- sappho fragments -->
     <run-xslt in="./data/rdf/fragments.rdf" out="${target}/_fragments-dummy.html"
         style="./xslt/sappho-fragments.xsl" lang="de"/>
     <run-xslt in="./data/rdf/fragments.rdf" out="${target}/_fragments-dummy-en.html"
@@ -212,7 +211,7 @@
     <delete file="${target}/_fragments-dummy.html"/>
     <delete file="${target}/_fragments-dummy-en.html"/>
 
-    <!-- committed gzipped (>100 MB uncompressed); served uncompressed -->
+    <!-- rdf files -->
     <gunzip src="data/rdf/sappho-reception_asserted-and-inferred.ttl.gz"
         dest="html/sappho-reception_asserted-and-inferred.ttl"/>
 
@@ -229,7 +228,7 @@
 
     <copy file="documentation/ontology/shapes.ttl" tofile="html/shapes.ttl" overwrite="true"/>
 
-    <!-- sitemap (scans the freshly built ${target}/*.html pages) -->
+    <!-- sitemap -->
     <exec executable="python3" failonerror="true">
         <arg value="python/generate_sitemap.py"/>
         <arg value="${target}"/>
