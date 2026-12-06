@@ -4,7 +4,6 @@ html/sitemap.xml
 html/pagefind/
 .claude/
 .venv-build/
-html/*.gz
 # uncompressed reasoner output (>100 MB, committed as .gz)
 data/rdf/sappho-reception_asserted-and-inferred.ttl
 data/rdf/sappho-reception_asserted-and-inferred.rdf

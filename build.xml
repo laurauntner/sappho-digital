@@ -212,8 +212,9 @@
     <delete file="${target}/_fragments-dummy.html"/>
     <delete file="${target}/_fragments-dummy-en.html"/>
 
-    <copy file="data/rdf/sappho-reception_asserted-and-inferred.ttl.gz"
-        tofile="html/sappho-reception_asserted-and-inferred.ttl.gz" overwrite="true"/>
+    <!-- committed gzipped (>100 MB uncompressed); served uncompressed -->
+    <gunzip src="data/rdf/sappho-reception_asserted-and-inferred.ttl.gz"
+        dest="html/sappho-reception_asserted-and-inferred.ttl"/>
 
     <copy file="data/rdf/sappho-reception.ttl"
         tofile="html/sappho-reception.ttl" overwrite="true"/>

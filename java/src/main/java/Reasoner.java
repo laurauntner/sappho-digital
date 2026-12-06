@@ -1,7 +1,9 @@
 import java.io.File;
 import java.io.FileNotFoundException;
+import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.IOException;
+import java.io.InputStream;
 import java.io.OutputStream;
 import java.util.zip.GZIPOutputStream;
 import java.util.List;
@@ -44,8 +46,8 @@ public class Reasoner {
         // OUTPUTS
         // =========================================================
 
-        File outAssertedInferredTTL = new File("../data/rdf/sappho-reception_asserted-and-inferred.ttl.gz");
-        File outAssertedInferredRDF = new File("../data/rdf/sappho-reception_asserted-and-inferred.rdf.gz");
+        File outAssertedInferredTTL = new File("../data/rdf/sappho-reception_asserted-and-inferred.ttl");
+        File outAssertedInferredRDF = new File("../data/rdf/sappho-reception_asserted-and-inferred.rdf");
         File outInferredTTL         = new File("../data/rdf/sappho-reception_inferred.ttl");
         File outInferredRDF         = new File("../data/rdf/sappho-reception_inferred.rdf");
 
@@ -201,15 +203,21 @@ public class Reasoner {
         manager.saveOntology(inferred, ttlFormat, IRI.create(outInferredTTL));
         manager.saveOntology(inferred, rdfxmlFormat, IRI.create(outInferredRDF));
 
-        // asserted + inferred (gzip-compressed: uncompressed files exceed GitHub's 100 MB limit)
-        saveGzipped(manager, assertedAndInferred, ttlFormat, outAssertedInferredTTL);
-        saveGzipped(manager, assertedAndInferred, rdfxmlFormat, outAssertedInferredRDF);
+        // asserted + inferred
+        manager.saveOntology(assertedAndInferred, ttlFormat, IRI.create(outAssertedInferredTTL));
+        manager.saveOntology(assertedAndInferred, rdfxmlFormat, IRI.create(outAssertedInferredRDF));
+
+        // gzip copies for git (uncompressed files exceed GitHub's 100 MB limit and are gitignored)
+        File outAssertedInferredTTLGz = gzipCopy(outAssertedInferredTTL);
+        File outAssertedInferredRDFGz = gzipCopy(outAssertedInferredRDF);
 
         long t13 = System.currentTimeMillis();
 
         System.out.println("   Wrote:");
         System.out.println("   - " + outAssertedInferredTTL.getPath());
         System.out.println("   - " + outAssertedInferredRDF.getPath());
+        System.out.println("   - " + outAssertedInferredTTLGz.getPath());
+        System.out.println("   - " + outAssertedInferredRDFGz.getPath());
         System.out.println("   - " + outInferredTTL.getPath());
         System.out.println("   - " + outInferredRDF.getPath());
         System.out.println("   -> save ms=" + (t13 - t12));
@@ -234,12 +242,13 @@ public class Reasoner {
         throw new FileNotFoundException(label + " not found. Tried: " + options);
     }
 
-    private static void saveGzipped(OWLOntologyManager manager, OWLOntology ont,
-                                    OWLDocumentFormat format, File out)
-            throws OWLOntologyStorageException, IOException {
-        try (OutputStream os = new GZIPOutputStream(new FileOutputStream(out), 1 << 16)) {
-            manager.saveOntology(ont, format, os);
+    private static File gzipCopy(File src) throws IOException {
+        File gz = new File(src.getPath() + ".gz");
+        try (InputStream in = new FileInputStream(src);
+             OutputStream out = new GZIPOutputStream(new FileOutputStream(gz), 1 << 16)) {
+            in.transferTo(out);
         }
+        return gz;
     }
 
     private static void ensureParentDir(File f) {
