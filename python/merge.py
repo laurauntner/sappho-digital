@@ -4,6 +4,8 @@ import re
 from rdflib import Graph, Namespace, URIRef, BNode, Literal, RDF, RDFS, OWL
 from rdflib.collection import Collection
 
+from inverses import add_missing_inverses
+
 # Namespaces
 
 ECRM = Namespace("http://erlangen-crm.org/current/")
@@ -72,6 +74,10 @@ def main():
         sys.exit(f"Verzeichnis nicht gefunden: {base_dir}")
 
     g = merge_with_precedence(base_dir, out_path)
+
+    # »last write wins« ersetzt bei gemeinsam genutzten Knoten (ID-Typen, Orte,
+    # Personen) alle Werte eines Prädikats; die so verlorenen Inversen ergänzen
+    print(f"Inverse ergänzt: {add_missing_inverses(g)}")
 
     # Turtle
     tmp_ttl = out_path.with_suffix(".ttl.tmp")

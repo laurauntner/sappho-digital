@@ -6,6 +6,8 @@ from rdflib import Graph, Namespace, URIRef, Literal
 from rdflib.namespace import RDF, RDFS, XSD, OWL
 from typing import Optional
 
+from inverses import add_missing_inverses
+
 # Wikidata
 SESSION = requests.Session()
 SESSION.headers.update({
@@ -168,7 +170,7 @@ g.add((SD["genre/Lyrik"], ECRM.P2_has_type, SD["genre_type/sappho-digital"]))
 
 # Autorin Sappho
 g.add((SD["person/author_sappho"], RDF.type, ECRM.E21_Person))
-g.add((SD["person/author_sappho"], RDFS.label, Literal("Sappho")))
+g.add((SD["person/author_sappho"], RDFS.label, Literal("Sappho", lang="de")))
 g.add((SD["person/author_sappho"], ECRM.P1_is_identified_by, SD["identifier/Q17892"]))
 g.add((SD["person/author_sappho"], ECRM.P1_is_identified_by, SD["identifier/author_sappho"]))
 g.add((SD["person/author_sappho"], ECRM.P2_has_type, SD["gender/Q6581072"]))
@@ -189,7 +191,7 @@ g.add((SD["id_type/wikidata"], ECRM.P2i_is_type_of, SD["identifier/Q17892"]))
 
 # Editor Bagordo
 g.add((SD["person/editor_bagordo"], RDF.type, ECRM.E21_Person))
-g.add((SD["person/editor_bagordo"], RDFS.label, Literal("Andreas Bagordo")))
+g.add((SD["person/editor_bagordo"], RDFS.label, Literal("Andreas Bagordo", lang="de")))
 g.add((SD["person/editor_bagordo"], ECRM.P1_is_identified_by, SD["identifier/Q495907"]))
 g.add((SD["person/editor_bagordo"], ECRM.P1_is_identified_by, SD["identifier/editor_bagordo"]))
 g.add((SD["person/editor_bagordo"], ECRM.P2_has_type, SD["gender/Q6581097"]))
@@ -207,10 +209,19 @@ g.add((SD["identifier/Q495907"], ECRM.P1i_identifies, SD["person/editor_bagordo"
 g.add((SD["identifier/Q495907"], ECRM.P2_has_type, SD["id_type/wikidata"]))
 g.add((SD["id_type/wikidata"], ECRM.P2i_is_type_of, SD["identifier/Q495907"]))
 
+def add_sd_identifier(target: URIRef, id_key: str) -> None:
+    """Lokale Sappho-Digital-ID (E42) für eine Ressource."""
+    id_uri = SD[f"identifier/{id_key}"]
+    g.add((target, ECRM.P1_is_identified_by, id_uri))
+    g.add((id_uri, RDF.type, ECRM.E42_Identifier))
+    g.add((id_uri, RDFS.label, Literal(id_key)))
+    g.add((id_uri, ECRM.P1i_identifies, target))
+    g.add((id_uri, ECRM.P2_has_type, SD["id_type/sappho-digital"]))
+
 # Gesamtwerk Sappho
 g.add((SD["work/sappho-work"], RDF.type, LRMOO.F1_Work))
+add_sd_identifier(SD["work/sappho-work"], "work_sappho-work")
 add_bilingual(g, SD["work/sappho-work"], "Sapphos Werk", "Sappho's Work")
-g.add((SD["work/sappho-work"], ECRM.P14_carried_out_by, SD["person/author_sappho"]))
 g.add((SD["work/sappho-work"], LRMOO.R16i_was_created_by, SD["work_creation/sappho-work"]))
 
 g.add((SD["work_creation/sappho-work"], RDF.type, LRMOO.F27_Work_Creation))
@@ -244,6 +255,11 @@ g.add((SD["identifier/Q141262334"], ECRM.P1i_identifies, manifestation_uri))
 g.add((SD["identifier/Q141262334"], ECRM.P2_has_type, SD["id_type/wikidata"]))
 g.add((SD["id_type/wikidata"], ECRM.P2i_is_type_of, SD["identifier/Q141262334"]))
 
+# Lokale Sappho-Digital-ID der Edition
+add_sd_identifier(manifestation_uri, "manifestation_sappho_bagordo")
+add_sd_identifier(publisher_uri, "publisher_patmos")
+add_sd_identifier(pub_place_uri, "place_42b32e43")
+
 g.add((manifestation_creation_uri, RDF.type, LRMOO.F30_Manifestation_Creation))
 add_bilingual(g, manifestation_creation_uri,
               "Entstehung von Andreas Bagordos Sappho-Ausgabe",
@@ -261,7 +277,7 @@ g.add((title_uri, ECRM.P102i_is_title_of, manifestation_uri))
 
 # Verlag
 g.add((publisher_uri, RDF.type, ECRM.E74_Group))
-g.add((publisher_uri, RDFS.label, Literal("Patmos")))
+g.add((publisher_uri, RDFS.label, Literal("Patmos", lang="de")))
 g.add((publisher_uri, ECRM.P14i_performed, manifestation_creation_uri))
 g.add((publisher_uri, OWL.sameAs, URIRef("http://www.wikidata.org/entity/Q1463096")))
 
@@ -309,6 +325,7 @@ with open(INPUT_FILE, newline='', encoding="utf-8") as f:
 
         # Fragment als Werk (F1): Mitglied von Sapphos Gesamtwerk (R10), realisiert in der Expression (R3)
         g.add((frag_uri, RDF.type, LRMOO.F1_Work))
+        add_sd_identifier(frag_uri, f"work_{frag_id}")
         add_bilingual(g, frag_uri,
                       f"Fragment {frag_num} Voigt",
                       f"Fragment {frag_num} Voigt")
@@ -406,6 +423,7 @@ for expr_uri in all_expressions:
 # -----------------------------------------------------------------------
 # Speichern
 # -----------------------------------------------------------------------
+print(f"Inverse ergänzt: {add_missing_inverses(g)}")
 Path(OUTPUT_FILE).parent.mkdir(parents=True, exist_ok=True)
 g.serialize(destination=OUTPUT_FILE, format="turtle")
 

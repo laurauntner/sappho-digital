@@ -5,6 +5,8 @@ import re
 from typing import Optional, List, Dict, Tuple
 import xml.etree.ElementTree as ET
 
+from inverses import add_missing_inverses
+
 # -----------------------------------------------------------------------
 # Pfade
 # -----------------------------------------------------------------------
@@ -408,6 +410,11 @@ def collect_f2_evidence(f2: URIRef) -> Tuple[Dict[str, Dict], set]:
                 passages.add(str(tp))
     return features_map, passages
 
+def actualizations_for_key(f2: URIRef, key: str) -> set:
+    """INT2-Aktualisierungen einer Expression, deren Kurzschlüssel dem Overlap-Trigger entspricht."""
+    return {a for a in g_analysis.objects(f2, INTRO["R18_showsActualization"])
+            if shorten_r18_key(f2, a) == key}
+
 # -----------------------------------------------------------------------
 # Materialisierung
 # -----------------------------------------------------------------------
@@ -505,11 +512,14 @@ for rel in relations_to_create:
         out.add((relation_uri, INTRO["R22i_relationIsBasedOnSimilarity"], feat_uri_ev))
         out.add((feat_uri_ev,  INTRO["R22_providesSimilarityForRelation"], relation_uri))
 
+    # beteiligte Aktualisierungen (INT2) beider Texte; Overlap-Trigger sind
+    # Kurzschlüssel (shorten_r18_key), direkte Referenzen volle Feature-URIs
     for fid in sorted(trigger_fids):
-        for act in features_a.get(fid, {}).get("actualizations", set()):
-            out.add((relation_uri, INTRO["R24_hasRelatedEntity"],  act))
-            out.add((act,          INTRO["R24i_isRelatedEntity"],  relation_uri))
-        for act in features_b.get(fid, {}).get("actualizations", set()):
+        acts = (features_a.get(fid, {}).get("actualizations", set())
+                | features_b.get(fid, {}).get("actualizations", set())
+                | actualizations_for_key(ref_uri, fid)
+                | actualizations_for_key(referred_uri, fid))
+        for act in acts:
             out.add((relation_uri, INTRO["R24_hasRelatedEntity"],  act))
             out.add((act,          INTRO["R24i_isRelatedEntity"],  relation_uri))
 
@@ -583,6 +593,8 @@ if relations_to_create:
                 out.remove((f2, p, o))
             for o in list(out.objects(f2, RDF.type)):
                 out.remove((f2, RDF.type, o))
+
+print(f"Inverse ergänzt: {add_missing_inverses(out)}")
 
 # -----------------------------------------------------------------------
 # Serialisieren

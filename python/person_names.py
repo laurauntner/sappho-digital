@@ -3,12 +3,11 @@ from collections import Counter
 from rdflib import Literal
 from rdflib.namespace import RDFS, SKOS
 
-XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
 TEI_AUTHOR = "{http://www.tei-c.org/ns/1.0}author"
 
 
 def preferred_person_names(bibls):
-    """Liefert {xml_id: (bevorzugter Name, [weitere Namen])}.
+    """Liefert {@key: (bevorzugter Name, [weitere Namen])}.
 
     Bevorzugt wird die häufigste Namensform ohne eckige Klammern und Fragezeichen
     (also ohne Pseudonym-Auflösung oder unsichere Zuschreibung), bei Gleichstand
@@ -17,7 +16,7 @@ def preferred_person_names(bibls):
     forms = {}
     for bibl in bibls:
         for el in bibl.iter(TEI_AUTHOR):
-            aid = el.get(XML_ID)
+            aid = el.get("key")
             name = (el.text or "").strip()
             if aid and name:
                 forms.setdefault(aid, Counter())[name] += 1

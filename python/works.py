@@ -9,6 +9,8 @@ from collections import defaultdict
 
 from person_names import preferred_person_names, add_person_names
 
+from inverses import add_missing_inverses
+
 # Wikidata
 SESSION = requests.Session()
 SESSION.headers.update({
@@ -224,8 +226,7 @@ def add_timespan(date_el, event_uri: URIRef) -> None:
 # -----------------------------------------------------------------------
 # XML parsen
 # -----------------------------------------------------------------------
-parser   = etree.XMLParser(recover=True)
-tree     = etree.parse(INPUT_FILE, parser=parser)
+tree     = etree.parse(INPUT_FILE)
 root     = tree.getroot()
 all_bibls  = root.findall(".//tei:bibl", namespaces=NSMAP)
 top_bibls  = [b for b in all_bibls if b.getparent().tag != f"{{{NSMAP['tei']}}}bibl"]
@@ -238,9 +239,31 @@ for _b in top_bibls:
     _nb = _b.find("tei:bibl", namespaces=NSMAP)
     if _dp is None or _nb is None:
         continue
-    _nid = _nb.get("{http://www.w3.org/XML/1998/namespace}id") or _b.get("{http://www.w3.org/XML/1998/namespace}id")
+    _nid = _nb.get("key") or _b.get(f"{XML_NS}id")
     _manif_years[_nid].add(_dp.get("when"))
 SPLIT_MANIF = {k for k, v in _manif_years.items() if len(v) > 1}
+
+# Erscheinungsorte: eine URI je Wikidata-Entität (der erste @key gewinnt;
+# dieselbe Regel nutzt authors.py für Geburts- und Sterbeorte)
+def _norm_wd(ref: str) -> str:
+    ref = (ref or "").strip()
+    return "https://" + ref[len("http://"):] if ref.startswith("http://www.wikidata.org/") else ref
+
+PLACE_BY_QID: dict = {}
+for _pp in root.findall(".//tei:pubPlace", namespaces=NSMAP):
+    _ref, _pid = _norm_wd(_pp.get("ref")), _pp.get("key")
+    if _ref.startswith("https://www.wikidata.org/entity/") and _pid:
+        PLACE_BY_QID.setdefault(_ref, _pid)
+
+
+def add_sd_identifier(target: URIRef, id_key: str) -> None:
+    """Lokale Sappho-Digital-ID (E42) für eine Ressource."""
+    id_uri = SD[f"identifier/{id_key}"]
+    g.add((target, ECRM.P1_is_identified_by, id_uri))
+    g.add((id_uri, RDF.type, ECRM.E42_Identifier))
+    g.add((id_uri, RDFS.label, Literal(id_key)))
+    g.add((id_uri, ECRM.P1i_identifies, target))
+    g.add((id_uri, ECRM.P2_has_type, SD["id_type/sappho-digital"]))
 
 PREFERRED_NAMES = preferred_person_names(top_bibls)
 
@@ -248,7 +271,7 @@ PREFERRED_NAMES = preferred_person_names(top_bibls)
 # Hauptschleife
 # -----------------------------------------------------------------------
 for bibl in top_bibls:
-    bibl_id = bibl.get("{http://www.w3.org/XML/1998/namespace}id")
+    bibl_id = bibl.get(f"{XML_NS}id")
     if not bibl_id:
         continue
 
@@ -408,7 +431,7 @@ for bibl in top_bibls:
     if date_published is not None:
         nested_bibl = bibl.find("tei:bibl", namespaces=NSMAP)
         if nested_bibl is not None:
-            nested_id      = nested_bibl.get("{http://www.w3.org/XML/1998/namespace}id") or bibl_id
+            nested_id      = nested_bibl.get("key") or bibl_id
             work_title_el  = nested_bibl.find("tei:title[@type='work']", namespaces=NSMAP)
             work_title     = work_title_el.text.strip() if work_title_el is not None and work_title_el.text else None
         else:
@@ -423,19 +446,31 @@ for bibl in top_bibls:
         # Normdaten des übergeordneten Titels (z. B. einer Zeitschrift) gelten
         # nicht für die einzelne Ausgabe: dann rdfs:seeAlso statt owl:sameAs
         manif_link = RDFS.seeAlso if nested_id in SPLIT_MANIF else OWL.sameAs
+        # ... und auch keine Identifikatoren der einzelnen Ausgabe
+        manif_own_ids = nested_id not in SPLIT_MANIF
 
         manifestation_uri  = SD[f"manifestation/{manif_id}"]
         creation_manif_uri = SD[f"manifestation_creation/{manif_id}"]
 
         g.add((manifestation_uri, RDF.type, LRMOO.F3_Manifestation))
         g.add((manifestation_uri, RDFS.label, Literal(final_label, lang="de")))
+        if work_title or title_string:
+            manif_title_uri = SD[f"title/manifestation/{manif_id}"]
+            g.add((manifestation_uri, ECRM.P102_has_title, manif_title_uri))
+            g.add((manif_title_uri, RDF.type, ECRM.E35_Title))
+            g.add((manif_title_uri, RDFS.label, Literal(final_label, lang="de")))
+            g.add((manif_title_uri, ECRM.P102i_is_title_of, manifestation_uri))
+        # Lokale Sappho-Digital-ID der Manifestation (eigener Namensraum, weil
+        # manif_id ohne inneres bibl mit der ID der Expression übereinstimmt)
+        add_sd_identifier(manifestation_uri, f"manifestation_{manif_id}")
         g.add((manifestation_uri, LRMOO.R4_embodies, bibl_uri))
         g.add((bibl_uri, LRMOO.R4i_is_embodied_in, manifestation_uri))
 
         if inner_is_wd:
             inner_qid = inner_ref.split("/")[-1]
             g.add((manifestation_uri, manif_link, URIRef(inner_ref)))
-            _add_wd_identifiers(manifestation_uri, inner_qid)
+            if manif_own_ids:
+                _add_wd_identifiers(manifestation_uri, inner_qid)
 
             if not outer_is_wd and entity:
                 # DBpedia
@@ -453,11 +488,12 @@ for bibl in top_bibls:
                 for link in dbpedia_links:
                     db_key    = link.rsplit("/", 1)[-1] or "resource"
                     db_id_uri = SD[f"identifier/{db_key}"]
-                    g.add((manifestation_uri, ECRM.P1_is_identified_by, db_id_uri))
-                    g.add((db_id_uri, RDF.type, ECRM.E42_Identifier))
-                    g.add((db_id_uri, RDFS.label, Literal(db_key)))
-                    g.add((db_id_uri, ECRM.P1i_identifies, manifestation_uri))
-                    g.add((db_id_uri, ECRM.P2_has_type, idtype_dbpedia))
+                    if manif_own_ids:
+                        g.add((manifestation_uri, ECRM.P1_is_identified_by, db_id_uri))
+                        g.add((db_id_uri, RDF.type, ECRM.E42_Identifier))
+                        g.add((db_id_uri, RDFS.label, Literal(db_key)))
+                        g.add((db_id_uri, ECRM.P1i_identifies, manifestation_uri))
+                        g.add((db_id_uri, ECRM.P2_has_type, idtype_dbpedia))
                     g.add((manifestation_uri, manif_link, URIRef(link)))
 
                 # GND
@@ -466,11 +502,12 @@ for bibl in top_bibls:
                     if not gnd:
                         continue
                     gnd_uri = SD[f"identifier/{gnd}"]
-                    g.add((manifestation_uri, ECRM.P1_is_identified_by, gnd_uri))
-                    g.add((gnd_uri, RDF.type, ECRM.E42_Identifier))
-                    g.add((gnd_uri, RDFS.label, Literal(gnd)))
-                    g.add((gnd_uri, ECRM.P1i_identifies, manifestation_uri))
-                    g.add((gnd_uri, ECRM.P2_has_type, idtype_gnd))
+                    if manif_own_ids:
+                        g.add((manifestation_uri, ECRM.P1_is_identified_by, gnd_uri))
+                        g.add((gnd_uri, RDF.type, ECRM.E42_Identifier))
+                        g.add((gnd_uri, RDFS.label, Literal(gnd)))
+                        g.add((gnd_uri, ECRM.P1i_identifies, manifestation_uri))
+                        g.add((gnd_uri, ECRM.P2_has_type, idtype_gnd))
                     g.add((manifestation_uri, manif_link, URIRef(f"https://d-nb.info/gnd/{gnd}")))
 
                 # VIAF
@@ -479,11 +516,12 @@ for bibl in top_bibls:
                     if not viaf:
                         continue
                     viaf_uri = SD[f"identifier/{viaf}"]
-                    g.add((manifestation_uri, ECRM.P1_is_identified_by, viaf_uri))
-                    g.add((viaf_uri, RDF.type, ECRM.E42_Identifier))
-                    g.add((viaf_uri, RDFS.label, Literal(viaf)))
-                    g.add((viaf_uri, ECRM.P1i_identifies, manifestation_uri))
-                    g.add((viaf_uri, ECRM.P2_has_type, idtype_viaf))
+                    if manif_own_ids:
+                        g.add((manifestation_uri, ECRM.P1_is_identified_by, viaf_uri))
+                        g.add((viaf_uri, RDF.type, ECRM.E42_Identifier))
+                        g.add((viaf_uri, RDFS.label, Literal(viaf)))
+                        g.add((viaf_uri, ECRM.P1i_identifies, manifestation_uri))
+                        g.add((viaf_uri, ECRM.P2_has_type, idtype_viaf))
                     g.add((manifestation_uri, manif_link, URIRef(f"https://viaf.org/viaf/{viaf}")))
 
                 # Goodreads
@@ -492,11 +530,12 @@ for bibl in top_bibls:
                     if not gr:
                         continue
                     gr_uri = SD[f"identifier/{gr}"]
-                    g.add((manifestation_uri, ECRM.P1_is_identified_by, gr_uri))
-                    g.add((gr_uri, RDF.type, ECRM.E42_Identifier))
-                    g.add((gr_uri, RDFS.label, Literal(gr)))
-                    g.add((gr_uri, ECRM.P1i_identifies, manifestation_uri))
-                    g.add((gr_uri, ECRM.P2_has_type, idtype_gr))
+                    if manif_own_ids:
+                        g.add((manifestation_uri, ECRM.P1_is_identified_by, gr_uri))
+                        g.add((gr_uri, RDF.type, ECRM.E42_Identifier))
+                        g.add((gr_uri, RDFS.label, Literal(gr)))
+                        g.add((gr_uri, ECRM.P1i_identifies, manifestation_uri))
+                        g.add((gr_uri, ECRM.P2_has_type, idtype_gr))
                     g.add((manifestation_uri, manif_link, URIRef(f"https://www.goodreads.com/work/show/{gr}")))
 
                 # Wikimedia-Bild
@@ -506,9 +545,10 @@ for bibl in top_bibls:
                     g.add((manifestation_uri, RDFS.seeAlso, URIRef(img_url)))
 
         elif outer_is_wd and _nested_bibl is None:
-            # Nur äußeres bibl, kein inneres: outer_ref gilt für F2 und F3
-            g.add((manifestation_uri, manif_link, URIRef(outer_ref)))
-            _add_wd_identifiers(manifestation_uri, outer_qid) 
+            # Nur äußeres bibl, kein inneres: Das Wikidata-Item ist schon per
+            # owl:sameAs an die F2 gebunden; owl:sameAs auch an der F3 würde
+            # F2 und F3 logisch gleichsetzen, daher nur rdfs:seeAlso
+            g.add((manifestation_uri, RDFS.seeAlso, URIRef(outer_ref)))
 
         g.add((creation_manif_uri, RDF.type, LRMOO.F30_Manifestation_Creation))
         add_bilingual(g, creation_manif_uri,
@@ -523,12 +563,13 @@ for bibl in top_bibls:
         # Erscheinungsort
         for pubplace_el in bibl.findall("tei:pubPlace", namespaces=NSMAP):
             place_qid   = pubplace_el.get("ref")
-            place_ref   = pubplace_el.get(f"{XML_NS}id")
+            place_ref   = PLACE_BY_QID.get(_norm_wd(place_qid), pubplace_el.get("key"))
             place_label = pubplace_el.text.strip() if pubplace_el.text else "Unbekannt"
 
             place_uri = SD[f"place/{place_ref}"]
             g.add((place_uri, RDF.type, ECRM.E53_Place))
             g.add((place_uri, RDFS.label, Literal(place_label, lang="de")))
+            add_sd_identifier(place_uri, place_ref)
 
             qid_place = None
             if place_qid:
@@ -554,11 +595,12 @@ for bibl in top_bibls:
             if pub.text:
                 pub_label  = pub.text.strip()
                 pub_ref    = pub.get("ref")
-                pub_xml_id = pub.get("{http://www.w3.org/XML/1998/namespace}id")
+                pub_xml_id = pub.get("key")
                 local_key  = pub_xml_id or (pub_ref.split("/")[-1] if pub_ref else pub_label.replace(" ", "_"))
                 pub_uri    = SD[f"publisher/{local_key}"]
                 g.add((pub_uri, RDF.type, ECRM.E74_Group))
                 g.add((pub_uri, RDFS.label, Literal(pub_label, lang="de")))
+                add_sd_identifier(pub_uri, local_key if local_key.startswith("publisher_") else f"publisher_{local_key}")
                 if pub_ref:
                     g.add((pub_uri, OWL.sameAs, URIRef(pub_ref)))
                 g.add((pub_uri, ECRM.P14i_performed, creation_manif_uri))
@@ -566,7 +608,7 @@ for bibl in top_bibls:
 
     # Autor_innen
     for auth in bibl.findall("tei:author", namespaces=NSMAP):
-        auth_id = auth.get("{http://www.w3.org/XML/1998/namespace}id")
+        auth_id = auth.get("key")
         if auth_id:
             person_uri = SD[f"person/{auth_id}"]
             g.add((person_uri, RDF.type, ECRM.E21_Person))
@@ -596,6 +638,7 @@ for bibl in top_bibls:
 # -----------------------------------------------------------------------
 # Speichern
 # -----------------------------------------------------------------------
+print(f"Inverse ergänzt: {add_missing_inverses(g)}")
 Path(OUTPUT_FILE).parent.mkdir(parents=True, exist_ok=True)
 g.serialize(destination=OUTPUT_FILE, format="turtle")
 

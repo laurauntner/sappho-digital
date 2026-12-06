@@ -114,7 +114,7 @@
                                                         0"/>
                                             <xsl:if test="$year &gt; 0">
                                                 <xsl:for-each select="tei:pubPlace">
-                                                    <xsl:variable name="place_id" select="@xml:id"/>
+                                                    <xsl:variable name="place_id" select="@key"/>
                                                     <xsl:variable name="place_name" select="normalize-space(.)"/>
                                                     <xsl:variable name="rdf_place" select="key('place-by-id', $place_id, $rdf_doc)"/>
                                                     <xsl:variable name="coords_raw" select="normalize-space($rdf_place/rdfs:comment[1])"/>
@@ -233,7 +233,7 @@
 
                                     <xsl:variable name="workHtml">
                                         <xsl:for-each select="tei:bibl[tei:title[@type = 'work']]">
-                                            <xsl:value-of select="concat('&lt;a href=&quot;', i18n:href(concat(@xml:id, '.html')), '&quot; class=&quot;link-plain&quot;&gt;', replace(normalize-space(tei:title), '&quot;', '&amp;quot;'), '&lt;/a&gt;')"/>
+                                            <xsl:value-of select="concat('&lt;a href=&quot;', i18n:href(concat(@key, '.html')), '&quot; class=&quot;link-plain&quot;&gt;', replace(normalize-space(tei:title), '&quot;', '&amp;quot;'), '&lt;/a&gt;')"/>
                                             <xsl:if test="@ref">
                                                 <xsl:value-of select="concat(' &lt;a href=&quot;', @ref, '&quot; target=&quot;_blank&quot;&gt;&lt;img src=&quot;images/wiki.png&quot; alt=&quot;Wikidata&quot; class=&quot;icon&quot;/&gt;&lt;/a&gt;')"/>
                                             </xsl:if>
@@ -245,7 +245,7 @@
 
                                     <xsl:variable name="authorHtml">
                                         <xsl:for-each select="tei:author">
-                                            <xsl:value-of select="concat('&lt;a href=&quot;', i18n:href(concat(@xml:id, '.html')), '&quot; class=&quot;link-plain&quot;&gt;', replace(normalize-space(.), '&quot;', '&amp;quot;'), '&lt;/a&gt;')"/>
+                                            <xsl:value-of select="concat('&lt;a href=&quot;', i18n:href(concat(@key, '.html')), '&quot; class=&quot;link-plain&quot;&gt;', replace(normalize-space(.), '&quot;', '&amp;quot;'), '&lt;/a&gt;')"/>
                                             <xsl:if test="@ref">
                                                 <xsl:value-of select="concat(' &lt;a href=&quot;', @ref, '&quot; target=&quot;_blank&quot;&gt;&lt;img src=&quot;images/wiki.png&quot; alt=&quot;Wikidata&quot; class=&quot;icon&quot;/&gt;&lt;/a&gt;')"/>
                                             </xsl:if>
@@ -283,7 +283,7 @@
 
                                     <xsl:variable name="placeHtml">
                                         <xsl:for-each select="tei:pubPlace">
-                                            <xsl:value-of select="concat('&lt;a href=&quot;', i18n:href(concat(@xml:id, '.html')), '&quot; class=&quot;link-plain&quot;&gt;', replace(normalize-space(.), '&quot;', '&amp;quot;'), '&lt;/a&gt;')"/>
+                                            <xsl:value-of select="concat('&lt;a href=&quot;', i18n:href(concat(@key, '.html')), '&quot; class=&quot;link-plain&quot;&gt;', replace(normalize-space(.), '&quot;', '&amp;quot;'), '&lt;/a&gt;')"/>
                                             <xsl:if test="@ref">
                                                 <xsl:value-of select="concat(' &lt;a href=&quot;', @ref, '&quot; target=&quot;_blank&quot;&gt;&lt;img src=&quot;images/wiki.png&quot; alt=&quot;Wikidata&quot; class=&quot;icon&quot;/&gt;&lt;/a&gt;')"/>
                                             </xsl:if>
@@ -294,7 +294,7 @@
 
                                     <xsl:variable name="publisherHtml">
                                         <xsl:for-each select="tei:publisher">
-                                            <xsl:value-of select="concat('&lt;a href=&quot;', i18n:href(concat(@xml:id, '.html')), '&quot; class=&quot;link-plain&quot;&gt;', replace(normalize-space(.), '&quot;', '&amp;quot;'), '&lt;/a&gt;')"/>
+                                            <xsl:value-of select="concat('&lt;a href=&quot;', i18n:href(concat(@key, '.html')), '&quot; class=&quot;link-plain&quot;&gt;', replace(normalize-space(.), '&quot;', '&amp;quot;'), '&lt;/a&gt;')"/>
                                             <xsl:if test="@ref">
                                                 <xsl:value-of select="concat(' &lt;a href=&quot;', @ref, '&quot; target=&quot;_blank&quot;&gt;&lt;img src=&quot;images/wiki.png&quot; alt=&quot;Wikidata&quot; class=&quot;icon&quot;/&gt;&lt;/a&gt;')"/>
                                             </xsl:if>

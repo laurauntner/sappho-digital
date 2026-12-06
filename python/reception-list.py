@@ -99,8 +99,7 @@ def _pick_date(bibl: etree._Element) -> tuple[str, int | None]:
 
 
 def parse_entries(path: Path) -> list[Entry]:
-    # xml:ids von Sammelwerken kommen mehrfach vor, daher tolerantes Parsen
-    parser = etree.XMLParser(recover=True, remove_blank_text=True)
+    parser = etree.XMLParser(remove_blank_text=True)
     tree = etree.parse(str(path), parser)
     entries = []
     for bibl in tree.iterfind(".//t:listBibl/t:bibl", NS):

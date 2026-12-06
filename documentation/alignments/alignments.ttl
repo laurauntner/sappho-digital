@@ -287,7 +287,7 @@ intertext_tx:TextSegment skos:closeMatch intro:INT21_TextPassage .
 
 golem:G0_Character-Stoff skos:closeMatch intro:INT_Character .
 
-golem:G14_Narrative_Stoff skos:broadMatch intro:INT_Plot .
+golem:G14_Narrative-Stoff skos:broadMatch intro:INT_Plot .
 
 golem:G1_Character skos:broadMatch intro:INT2_ActualizationOfFeature .
 
@@ -337,11 +337,18 @@ sappho_prop:expr_relation skos:closeMatch mimotext:P34,
         postdata_analysis:usesAsSource .
 
 sappho_prop:has_character skos:closeMatch postdata_core:hasCharacter,
-        golem:GP1i_has_character,
+        golem:GP1i_has_Character,
         schema:character .
 
 sappho_prop:has_manifestation skos:closeMatch postdata_core:isRealisedThrough,
         fabio:hasManifestation .
+
+sappho_prop:subject_of skos:closeMatch foaf:page,
+        schema:subjectOf .
+
+sappho_prop:character_in skos:closeMatch golem:GP1_is_character_in .
+
+sappho_prop:manifestation_of skos:closeMatch fabio:isManifestationOf .
 
 sappho_prop:references_person skos:broadMatch postdata_analysis:refersTo .
 
@@ -418,7 +425,9 @@ ecrm:P14_carried_out_by         owl:equivalentProperty crm:P14_carried_out_by .
 ecrm:P14i_performed             owl:equivalentProperty crm:P14i_performed .
 
 lrmoo:R10_is_member_of          owl:equivalentProperty efrbroo:R10i_is_member_of .
+lrmoo:R10_is_member_of          owl:equivalentProperty frbroo:R10i_is_member_of .
 lrmoo:R10i_has_member           owl:equivalentProperty efrbroo:R10_has_member .
+lrmoo:R10i_has_member           owl:equivalentProperty frbroo:R10_has_member .
 lrmoo:R16_created               owl:equivalentProperty efrbroo:R16_initiated .
 lrmoo:R16_created               owl:equivalentProperty frbroo:R16_initiated .
 lrmoo:R16i_was_created_by       owl:equivalentProperty efrbroo:R16i_was_initiated_by .

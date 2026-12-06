@@ -489,7 +489,7 @@
                                         = lower-case($lbl)
                                         ][1]"/>
                                 <a
-                                    href="{if ($hit) then i18n:href(concat($hit/@xml:id, '.html')) else i18n:href('werke.html')}"
+                                    href="{if ($hit) then i18n:href(concat($hit/(@xml:id | @key), '.html')) else i18n:href('werke.html')}"
                                     class="feat-tag feat-tag--work-ref">
                                     <xsl:value-of select="$lbl"/>
                                 </a>
@@ -579,7 +579,7 @@
     </xsl:template>
 
     <xsl:template match="/">
-        <xsl:for-each-group select="//tei:*[@xml:id]" group-by="@xml:id">
+        <xsl:for-each-group select="//tei:*[@xml:id or @key]" group-by="string((@xml:id | @key)[1])">
             <xsl:variable name="id" select="current-grouping-key()"/>
             <xsl:variable name="all-refs" select="current-group()/@ref[normalize-space()]"/>
             <xsl:variable name="label">
@@ -662,7 +662,7 @@
                                                 <!-- work image -->
                                                 <xsl:if test="self::tei:bibl">
                                                   <xsl:variable name="expr-iri"
-                                                  select="concat('https://sappho-digital.com/expression/', @xml:id)"/>
+                                                  select="concat('https://sappho-digital.com/expression/', (@xml:id | @key))"/>
                                                   <xsl:variable name="img-url" select="
                                                             string((
                                                             $works//*[@rdf:about = $expr-iri]/rdfs:seeAlso/@rdf:resource,
@@ -682,7 +682,7 @@
                                                   <xsl:variable name="authors"
                                                   select="doc('../data/rdf/authors.rdf')"/>
                                                   <xsl:variable name="person-iri"
-                                                  select="concat('https://sappho-digital.com/person/', @xml:id)"/>
+                                                  select="concat('https://sappho-digital.com/person/', (@xml:id | @key))"/>
                                                   <xsl:variable name="img" select="
                                                             $authors//ecrm:E36_Visual_Item[
                                                             ecrm:P138_represents/@rdf:resource = $person-iri
@@ -702,7 +702,7 @@
 
                                                 <!-- place map -->
                                                 <xsl:if test="self::tei:pubPlace and @ref">
-                                                  <div id="wikidata-map-{@xml:id}"
+                                                  <div id="wikidata-map-{(@xml:id | @key)}"
                                                   class="wikidata-map-container"
                                                   data-wikidata="{substring-after(@ref, 'entity/')}"
                                                   data-type="map"/>
@@ -766,8 +766,8 @@
                     <dd>
                         <xsl:for-each select="tei:author">
                             <xsl:choose>
-                                <xsl:when test="@xml:id">
-                                    <a href="{i18n:href(concat(@xml:id, '.html'))}">
+                                <xsl:when test="(@xml:id | @key)">
+                                    <a href="{i18n:href(concat((@xml:id | @key), '.html'))}">
                                         <xsl:value-of select="."/>
                                     </a>
                                 </xsl:when>
@@ -838,8 +838,8 @@
                     <dd>
                         <xsl:for-each select="tei:pubPlace">
                             <xsl:choose>
-                                <xsl:when test="@xml:id">
-                                    <a href="{i18n:href(concat(@xml:id, '.html'))}">
+                                <xsl:when test="(@xml:id | @key)">
+                                    <a href="{i18n:href(concat((@xml:id | @key), '.html'))}">
                                         <xsl:value-of select="."/>
                                     </a>
                                 </xsl:when>
@@ -865,8 +865,8 @@
                     <dd>
                         <xsl:for-each select="tei:publisher">
                             <xsl:choose>
-                                <xsl:when test="@xml:id">
-                                    <a href="{i18n:href(concat(@xml:id, '.html'))}">
+                                <xsl:when test="(@xml:id | @key)">
+                                    <a href="{i18n:href(concat((@xml:id | @key), '.html'))}">
                                         <xsl:value-of select="."/>
                                     </a>
                                 </xsl:when>
@@ -892,8 +892,8 @@
                     <dd>
                         <xsl:for-each select="tei:bibl">
                             <xsl:choose>
-                                <xsl:when test="@xml:id">
-                                    <a href="{i18n:href(concat(@xml:id, '.html'))}">
+                                <xsl:when test="(@xml:id | @key)">
+                                    <a href="{i18n:href(concat((@xml:id | @key), '.html'))}">
                                         <xsl:value-of select="tei:title"/>
                                     </a>
                                 </xsl:when>
@@ -931,14 +931,14 @@
 
     <!-- publisher -->
     <xsl:template match="self::tei:publisher">
-        <xsl:variable name="id" select="@xml:id"/>
+        <xsl:variable name="id" select="(@xml:id | @key)"/>
         <dl class="meta-dl">
             <div class="meta-row">
                 <dt><xsl:value-of select="i18n:t('Typ')"/></dt>
                 <dd><xsl:value-of select="i18n:t('Verlag/Druckerei')"/></dd>
             </div>
         </dl>
-        <xsl:variable name="matches" select="//tei:bibl[tei:publisher/@xml:id = $id]"/>
+        <xsl:variable name="matches" select="//tei:bibl[tei:publisher/@key = $id]"/>
         <xsl:variable name="count" select="count($matches)"/>
         <xsl:if test="$count &gt; 0">
             <p class="align-left meta-works-heading">
@@ -959,7 +959,7 @@
                     <xsl:variable name="t"
                         select="normalize-space((tei:title[@type = 'text'][1], tei:title[1])[1])"/>
                     <li>
-                        <a href="{i18n:href(concat(@xml:id, '.html'))}">
+                        <a href="{i18n:href(concat((@xml:id | @key), '.html'))}">
                             <xsl:choose>
                                 <xsl:when test="$t != ''">
                                     <xsl:value-of select="$t"/>
@@ -981,8 +981,8 @@
                     <dt><xsl:value-of select="i18n:t('Typ')"/></dt>
                     <dd><xsl:value-of select="i18n:t('Autor_in')"/></dd>
                 </div>
-                <xsl:variable name="id" select="@xml:id"/>
-                <xsl:variable name="matches" select="//tei:bibl[tei:author/@xml:id = $id]"/>
+                <xsl:variable name="id" select="(@xml:id | @key)"/>
+                <xsl:variable name="matches" select="//tei:bibl[tei:author/@key = $id]"/>
                 <xsl:variable name="count" select="count($matches)"/>
                 <xsl:if test="$count &gt; 0">
 
@@ -1094,8 +1094,8 @@
                 </xsl:if>
             </dl>
 
-            <xsl:variable name="id" select="@xml:id"/>
-            <xsl:variable name="matches" select="//tei:bibl[tei:author/@xml:id = $id]"/>
+            <xsl:variable name="id" select="(@xml:id | @key)"/>
+            <xsl:variable name="matches" select="//tei:bibl[tei:author/@key = $id]"/>
             <xsl:variable name="count" select="count($matches)"/>
             <xsl:if test="$count &gt; 0">
                 <p class="align-left meta-works-heading">
@@ -1116,7 +1116,7 @@
                         <xsl:variable name="t"
                             select="normalize-space((tei:title[@type = 'text'][1], tei:title[1])[1])"/>
                         <li>
-                            <a href="{i18n:href(concat(@xml:id, '.html'))}">
+                            <a href="{i18n:href(concat((@xml:id | @key), '.html'))}">
                                 <xsl:choose>
                                     <xsl:when test="$t != ''">
                                         <xsl:value-of select="$t"/>
@@ -1140,8 +1140,8 @@
                     <dd><xsl:value-of select="i18n:t('Publikations-/Aufführungsort')"/></dd>
                 </div>
             </dl>
-            <xsl:variable name="id" select="@xml:id"/>
-            <xsl:variable name="matches" select="//tei:bibl[tei:pubPlace/@xml:id = $id]"/>
+            <xsl:variable name="id" select="(@xml:id | @key)"/>
+            <xsl:variable name="matches" select="//tei:bibl[tei:pubPlace/@key = $id]"/>
             <xsl:variable name="count" select="count($matches)"/>
             <xsl:if test="$count &gt; 0">
                 <p class="align-left meta-works-heading">
@@ -1163,7 +1163,7 @@
                             select="normalize-space((tei:title[@type = 'text'][1], tei:title[1])[1])"/>
 
                         <li>
-                            <a href="{i18n:href(concat(@xml:id, '.html'))}">
+                            <a href="{i18n:href(concat((@xml:id | @key), '.html'))}">
                                 <xsl:choose>
                                     <xsl:when test="$t != ''">
                                         <xsl:value-of select="$t"/>
@@ -1180,9 +1180,9 @@
 
     <!-- superwork -->
     <xsl:template match="tei:bibl[tei:title[@type = 'work']]" priority="2">
-        <xsl:variable name="currentId" select="@xml:id"/>
+        <xsl:variable name="currentId" select="(@xml:id | @key)"/>
 
-        <xsl:variable name="containedWorks" select="//tei:bibl[tei:bibl/@xml:id = $currentId]"/>
+        <xsl:variable name="containedWorks" select="//tei:bibl[tei:bibl/@key = $currentId]"/>
 
         <xsl:next-match/>
 
@@ -1201,7 +1201,7 @@
                                 select="lower-case(normalize-space((tei:title[@type = 'text'][1], tei:title[1])[1]))"/>
                             <xsl:variable name="t"
                                 select="normalize-space((tei:title[@type = 'text'][1], tei:title[1])[1])"/>
-                            <a href="{i18n:href(concat(@xml:id, '.html'))}">
+                            <a href="{i18n:href(concat((@xml:id | @key), '.html'))}">
                                 <xsl:choose>
                                     <xsl:when test="$t != ''">
                                         <xsl:value-of select="$t"/>
@@ -1212,8 +1212,8 @@
                             <xsl:if test="tei:author">
                                 <xsl:text> (</xsl:text>
                                 <xsl:choose>
-                                    <xsl:when test="tei:author[1]/@xml:id">
-                                        <a href="{i18n:href(concat(tei:author[1]/@xml:id, '.html'))}">
+                                    <xsl:when test="tei:author[1]/@key">
+                                        <a href="{i18n:href(concat(tei:author[1]/@key, '.html'))}">
                                             <xsl:value-of select="tei:author[1]"/>
                                         </a>
                                     </xsl:when>
@@ -1253,8 +1253,8 @@
                         <dt><xsl:value-of select="i18n:t('Publ.-/Aufführungsort')"/></dt>
                         <dd>
                             <xsl:for-each-group select="$containedWorks/tei:pubPlace" group-by="
-                                    if (@xml:id) then
-                                        @xml:id
+                                    if (@xml:id | @key) then
+                                        (@xml:id | @key)
                                     else
                                         lower-case(normalize-space(string(.)))">
                                 <xsl:sort select="
@@ -1265,7 +1265,7 @@
                                 <xsl:sort
                                     select="lower-case(normalize-space(string(current-group()[1])))"/>
                                 <xsl:variable name="id"
-                                    select="string((current-group()/@xml:id)[1])"/>
+                                    select="string((current-group()/(@xml:id | @key))[1])"/>
                                 <xsl:variable name="ref" select="string((current-group()/@ref)[1])"/>
                                 <xsl:variable name="t"
                                     select="normalize-space(string(current-group()[1]))"/>
@@ -1306,8 +1306,8 @@
                         <dt>Verlag/Druckerei</dt>
                         <dd>
                             <xsl:for-each-group select="$containedWorks/tei:publisher" group-by="
-                                    if (@xml:id) then
-                                        @xml:id
+                                    if (@xml:id | @key) then
+                                        (@xml:id | @key)
                                     else
                                         lower-case(normalize-space(string(.)))">
                                 <xsl:sort select="
@@ -1318,7 +1318,7 @@
                                 <xsl:sort
                                     select="lower-case(normalize-space(string(current-group()[1])))"/>
                                 <xsl:variable name="id"
-                                    select="string((current-group()/@xml:id)[1])"/>
+                                    select="string((current-group()/(@xml:id | @key))[1])"/>
                                 <xsl:variable name="ref" select="string((current-group()/@ref)[1])"/>
                                 <xsl:variable name="t"
                                     select="normalize-space(string(current-group()[1]))"/>

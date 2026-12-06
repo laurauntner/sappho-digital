@@ -1,3 +1,4 @@
+import gzip
 from rdflib import Graph, URIRef
 from rdflib.namespace import SKOS, RDF
 from pathlib import Path
@@ -19,7 +20,7 @@ files = [
 
 # --- Reasoner outputs ---
 INFERRED_TTL = data_dir / "sappho-reception_inferred.ttl"
-ASSERTED_INFERRED_TTL = data_dir / "sappho-reception_asserted-and-inferred.ttl"
+ASSERTED_INFERRED_TTL = data_dir / "sappho-reception_asserted-and-inferred.ttl.gz"
 
 # Types
 GROUP_KEYS = ["motif", "place", "person", "topos", "plot", "topic", "work"]
@@ -42,9 +43,13 @@ MATCH_PROPS = [
 # ---------------- Helpers ----------------
 
 def count_triples(file_path: Path) -> int:
-    """Zähle Tripel in einer Turtle-Datei."""
+    """Zähle Tripel in einer (ggf. gzip-komprimierten) Turtle-Datei."""
     g = Graph()
-    g.parse(file_path, format="turtle")
+    if file_path.suffix == ".gz":
+        with gzip.open(file_path, "rb") as f:
+            g.parse(f, format="turtle")
+    else:
+        g.parse(file_path, format="turtle")
     return len(g)
 
 def local_id(uri: URIRef) -> str:

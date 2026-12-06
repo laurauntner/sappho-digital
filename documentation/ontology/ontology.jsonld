@@ -3981,6 +3981,72 @@
         "@id": "ecrm:P11i_participated_in"
       },
       "skos:notation": "P144i"
+    },
+    {
+      "@id": "sappho_prop:subject_of",
+      "@type": "owl:ObjectProperty",
+      "owl:inverseOf": {
+        "@id": "sappho_prop:about"
+      },
+      "rdfs:comment": {
+        "@language": "en",
+        "@value": "An INT4_Feature (topic, motif, character, plot, topos, reference) is actualized in an F2_Expression."
+      },
+      "rdfs:domain": {
+        "@id": "intro:INT4_Feature"
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "subject_of"
+      },
+      "rdfs:range": {
+        "@id": "lrmoo:F2_Expression"
+      }
+    },
+    {
+      "@id": "sappho_prop:character_in",
+      "@type": "owl:ObjectProperty",
+      "owl:inverseOf": {
+        "@id": "sappho_prop:has_character"
+      },
+      "rdfs:comment": {
+        "@language": "en",
+        "@value": "An INT_Character is actualized in an F2_Expression."
+      },
+      "rdfs:domain": {
+        "@id": "intro:INT_Character"
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "character_in"
+      },
+      "rdfs:range": {
+        "@id": "lrmoo:F2_Expression"
+      },
+      "rdfs:subPropertyOf": {
+        "@id": "sappho_prop:subject_of"
+      }
+    },
+    {
+      "@id": "sappho_prop:manifestation_of",
+      "@type": "owl:ObjectProperty",
+      "owl:inverseOf": {
+        "@id": "sappho_prop:has_manifestation"
+      },
+      "rdfs:comment": {
+        "@language": "en",
+        "@value": "A F3_Manifestation is a manifestation of a F1_Work."
+      },
+      "rdfs:domain": {
+        "@id": "lrmoo:F3_Manifestation"
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "manifestation of"
+      },
+      "rdfs:range": {
+        "@id": "lrmoo:F1_Work"
+      }
     }
   ]
 }

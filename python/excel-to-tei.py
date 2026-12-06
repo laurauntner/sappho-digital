@@ -195,7 +195,7 @@ def generate_tei(df_filtered, title_text):
         for i, title_text in enumerate(work_titles):
             work_bibl = ET.Element("bibl")
             if i < len(work_ids):
-                work_bibl.attrib["xml:id"] = work_ids[i]
+                work_bibl.attrib["key"] = work_ids[i]
             if work_qid:
                 work_bibl.attrib["ref"] = f"https://www.wikidata.org/entity/{work_qid}"
             ET.SubElement(work_bibl, "title", {"type": "work"}).text = title_text
@@ -210,7 +210,7 @@ def generate_tei(df_filtered, title_text):
             aid = ids[i] if i < len(ids) else ""
             elem = create_element_with_ref("author", author, qid)
             if elem is not None and aid:
-                elem.attrib["xml:id"] = aid
+                elem.attrib["key"] = aid
             if elem is not None:
                 bibl.append(elem)
 
@@ -224,7 +224,7 @@ def generate_tei(df_filtered, title_text):
             qid = place_qids[i] if i < len(place_qids) else ""
             elem = create_element_with_ref("pubPlace", place, qid)
             if elem is not None and i < len(place_ids):
-                elem.attrib["xml:id"] = place_ids[i]
+                elem.attrib["key"] = place_ids[i]
             if elem is not None:
                 bibl.append(elem)
 
@@ -235,7 +235,7 @@ def generate_tei(df_filtered, title_text):
             qid = verlag_qids[i] if i < len(verlag_qids) else ""
             elem = create_element_with_ref("publisher", verlag, qid)
             if elem is not None and i < len(verlag_ids):
-                elem.attrib["xml:id"] = verlag_ids[i]
+                elem.attrib["key"] = verlag_ids[i]
             if elem is not None:
                 bibl.append(elem)
 

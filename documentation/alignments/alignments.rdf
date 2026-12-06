@@ -202,7 +202,7 @@
     <skos:broadMatch rdf:resource="http://postdata.linhd.uned.es/ontology/postdata-poeticAnalysis#refersTo"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/sappho-digital/ontology/has_character">
-    <skos:closeMatch rdf:resource="https://ontology.golemlab.eu/GP1i_has_character"/>
+    <skos:closeMatch rdf:resource="https://ontology.golemlab.eu/GP1i_has_Character"/>
     <skos:closeMatch rdf:resource="http://postdata.linhd.uned.es/ontology/postdata-core#hasCharacter"/>
     <skos:closeMatch rdf:resource="https://schema.org/character"/>
   </rdf:Description>
@@ -258,7 +258,7 @@
   <rdf:Description rdf:about="http://purl.org/spar/fabio/Work">
     <skos:closeMatch rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F1_Work"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://ontology.golemlab.eu/G14_Narrative_Stoff">
+  <rdf:Description rdf:about="https://ontology.golemlab.eu/G14_Narrative-Stoff">
     <skos:broadMatch rdf:resource="https://w3id.org/lso/intro/INT_Plot"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://postdata.linhd.uned.es/ontology/postdata-core#Organization">
@@ -373,6 +373,19 @@
   <rdf:Description rdf:about="https://w3id.org/sappho-digital/ontology/references_place">
     <skos:broadMatch rdf:resource="http://postdata.linhd.uned.es/ontology/postdata-poeticAnalysis#refersTo"/>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/sappho-digital/ontology/subject_of">
+    <skos:closeMatch rdf:resource="http://xmlns.com/foaf/0.1/page"/>
+    <skos:closeMatch rdf:resource="https://schema.org/subjectOf"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="https://w3id.org/sappho-digital/ontology/character_in">
+    <skos:closeMatch rdf:resource="https://ontology.golemlab.eu/GP1_is_character_in"/>
+  </rdf:Description>
+
+  <rdf:Description rdf:about="https://w3id.org/sappho-digital/ontology/manifestation_of">
+    <skos:closeMatch rdf:resource="http://purl.org/spar/fabio/isManifestationOf"/>
+  </rdf:Description>
+
   <rdf:Description rdf:about="https://w3id.org/sappho-digital/ontology/has_manifestation">
     <skos:closeMatch rdf:resource="http://purl.org/spar/fabio/hasManifestation"/>
     <skos:closeMatch rdf:resource="http://postdata.linhd.uned.es/ontology/postdata-core#isRealisedThrough"/>
@@ -653,10 +666,12 @@
 
   <rdf:Description rdf:about="http://iflastandards.info/ns/lrm/lrmoo/R10_is_member_of">
     <owl:equivalentProperty rdf:resource="http://erlangen-crm.org/efrbroo/R10i_is_member_of"/>
+    <owl:equivalentProperty rdf:resource="http://iflastandards.info/ns/fr/frbr/frbroo/R10i_is_member_of"/>
   </rdf:Description>
 
   <rdf:Description rdf:about="http://iflastandards.info/ns/lrm/lrmoo/R10i_has_member">
     <owl:equivalentProperty rdf:resource="http://erlangen-crm.org/efrbroo/R10_has_member"/>
+    <owl:equivalentProperty rdf:resource="http://iflastandards.info/ns/fr/frbr/frbroo/R10_has_member"/>
   </rdf:Description>
 
   <rdf:Description rdf:about="http://iflastandards.info/ns/lrm/lrmoo/R16_created">

@@ -9,6 +9,8 @@ from collections import defaultdict
 from rdflib import Graph, Namespace, URIRef, Literal
 from rdflib.namespace import RDF, RDFS, XSD, SKOS
 
+from inverses import add_missing_inverses
+
 # -----------------------------------------------------------------------
 # Pfade
 # -----------------------------------------------------------------------
@@ -505,7 +507,6 @@ for text_id, cats in elements_per_text.items():
 
         g.add((feat_uri, RDF.type, INTRO.INT_Motif))
         add_bilingual(g, feat_uri, f"{v} (Motiv)", f"{label_en} (Motif)")
-        add_identifier(g, used_id, feat_uri)
         if voc:
             link_exact_match(feat_uri, voc)
         act_uri = add_actualization_common(
@@ -531,7 +532,6 @@ for text_id, cats in elements_per_text.items():
 
         g.add((feat_uri, RDF.type, INTRO.INT_Plot))
         add_bilingual(g, feat_uri, f"{v_with_modus} (Stoff)", f"{label_en} (Plot)")
-        add_identifier(g, used_id, feat_uri)
         if voc:
             link_exact_match(feat_uri, voc)
         act_uri = add_actualization_common(
@@ -551,7 +551,6 @@ for text_id, cats in elements_per_text.items():
 
         g.add((feat_uri, RDF.type, INTRO.INT_Topic))
         add_bilingual(g, feat_uri, f"{v} (Thema)", f"{label_en} (Topic)")
-        add_identifier(g, used_id, feat_uri)
         if voc:
             link_exact_match(feat_uri, voc)
         act_uri = add_actualization_common(
@@ -588,8 +587,6 @@ for text_id, cats in elements_per_text.items():
         add_bilingual(g, feat_uri,
                       f"Referenz auf {ref_label} (Werk)",
                       f"Reference to {label_en} (Work)")
-        add_identifier(g, feat_id, feat_uri)
-
         if voc:
             link_exact_match(feat_uri, voc)
         if ref_target_uri is not None:
@@ -706,6 +703,9 @@ for text_id, cats in elements_per_text.items():
             add_bilingual(g, char_feat_uri,
                           f"{v} (Figur)",
                           f"{label_en} (Character)")
+            # Features tragen keine eigene ID, sie sind über skos:exactMatch ans Vokabular gebunden
+            if voc:
+                link_exact_match(char_feat_uri, voc)
 
             char_act_uri = add_actualization_common(
                 g, "character", text_id, f"character_{used_id}", char_feat_uri,
@@ -720,8 +720,9 @@ for text_id, cats in elements_per_text.items():
         if not passes_filter("topos", phr):
             continue
 
-        topos_id = distinct_topos_to_id.get(phr) or f"topos_{stable_id(phr)}"
-        feat_uri = uri(f"feature/topos/{topos_id}")
+        # wie bei Motiven, Themen und Stoffen: URI und ID aus dem Vokabular
+        topos_fallback = distinct_topos_to_id.get(phr) or f"topos_{stable_id(phr)}"
+        feat_uri, topos_id = get_feature_uri_with_vocab("topos", phr, topos_fallback)
         voc      = find_vocab("topos", phr)
         label_en = get_en_label(voc, phr)
 
@@ -729,8 +730,6 @@ for text_id, cats in elements_per_text.items():
         add_bilingual(g, feat_uri,
                       f"{phr} (Topos)",
                       f"{label_en} (Topos)")
-        add_identifier(g, topos_id, feat_uri)
-
         if voc:
             link_exact_match(feat_uri, voc)
 
@@ -743,6 +742,7 @@ for text_id, cats in elements_per_text.items():
 # -----------------------------------------------------------------------
 # Schreiben
 # -----------------------------------------------------------------------
+print(f"Inverse ergänzt: {add_missing_inverses(g)}")
 OUT_TTL.parent.mkdir(parents=True, exist_ok=True)
 g.serialize(destination=OUT_TTL.as_posix(), format="turtle")
 

@@ -98,8 +98,7 @@
   skos:broader :motifs;
   skos:narrower :motif_ecfabfc090d9d609, :motif_b7009f43de3da4ad, :motif_d8dc25c9b4d4bd52;
   skos:related :motif_ee611d65b870ad00, :motif_8d88e091e3bb28d8, :motif_278e356ed64cbb3f,
-    :motif_0824726b36365ab5, :person_e585b2a779019b7e;
-  skos:exactMatch <http://www.wikidata.org/entity/Q35831>, <https://dbpedia.org/resource/Sleep> .
+    :motif_0824726b36365ab5, :person_e585b2a779019b7e .
 
 :motif_48abc1d4ebad9497 a skos:Concept;
   skos:inScheme <https://w3id.org/sappho-digital/vocab>;
@@ -456,7 +455,7 @@
   skos:prefLabel "Elfenbein"@de, "ivory"@en;
   skos:notation "motif_jg054872d7377l2p";
   skos:broader :motif_ecdd7525fe74838a;
-  skos:exactMatch <https://www.wikidata.org/entity/Q82001>, <https://dbpedia.org/resource/Ivory> .
+  skos:exactMatch <http://www.wikidata.org/entity/Q82001>, <https://dbpedia.org/resource/Ivory> .
 
 :person_803864de40878a17 a skos:Concept;
   skos:inScheme <https://w3id.org/sappho-digital/vocab>;
@@ -567,7 +566,7 @@
   skos:broader :motif_48abc1d4ebad9497;
   skos:related :person_e585b2a779019b7e, :motif_5047cf2d5e1607fa, :topic_0424470816a8c5ac,
     :motif_ea72ee231feeee11;
-  skos:exactMatch <http://www.wikidata.org/entity/Q1519566>, <https://dbpedia.org/resource/Ruhm> .
+  skos:exactMatch <http://www.wikidata.org/entity/Q1519566> .
 
 :motif_3b55ac3756f8ab42 a skos:Concept;
   skos:inScheme <https://w3id.org/sappho-digital/vocab>;
@@ -1535,7 +1534,7 @@
   skos:broader :topic_522a85ce59f9c66a;
   skos:related :person_e585b2a779019b7e, :motif_b310d7fa48a3989f, :motif_5047cf2d5e1607fa,
     :motif_ea72ee231feeee11, :plot_86a1ad47f8e7fa03, :place_938d82612b2cbf3a, :place_be670e476be162e1;
-  skos:exactMatch <http://www.wikidata.org/entity/Q1519566>, <https://dbpedia.org/resource/Ruhm> .
+  skos:exactMatch <http://www.wikidata.org/entity/Q1519566> .
 
 :topic_5f98e5b87c9f2f96 a skos:Concept;
   skos:inScheme <https://w3id.org/sappho-digital/vocab>;
@@ -1608,7 +1607,7 @@
 
 :topic_e3f9c28d697807a6 a skos:Concept;
   skos:inScheme <https://w3id.org/sappho-digital/vocab>;
-  skos:prefLabel "Hass"@de, "hatred"@en;
+  skos:prefLabel "Hass (Thema)"@de, "hatred (topic)"@en;
   skos:notation "topic_e3f9c28d697807a6";
   skos:broader :topic_173f939586542d39;
   skos:related :motif_7a31b1efe2cb20da, :motif_88112d916a887aa5, :person_a31e921338acf862;
@@ -2335,7 +2334,7 @@
   skos:broader :person_06c6360bcd505db1;
   skos:related :person_e585b2a779019b7e, :place_8f3a4ee0def96e05, :topic_83a2d3f58ce463ad,
     :place_9bd33c7fdd67c764;
-  skos:exactMatch <http://www.wikidata.org/entity/Q134929>, <https://dbpedia.org/resource/Pindar> .
+  skos:exactMatch <http://www.wikidata.org/entity/Q859>, <https://dbpedia.org/resource/Plato> .
 
 :place_a47b52347c0cc636 a skos:Concept;
   skos:inScheme <https://w3id.org/sappho-digital/vocab>;
@@ -3728,8 +3727,8 @@
   skos:notation "plot_b3d6b24g6qb93wdj";
   skos:broader :plot_b2d8b14d68b73dd5;
   skos:related :plot_dedcc9b1e7fb8e79;
-  skos:broadMatch <https://www.wikidata.org/entity/Q29042975>;
-  skos:relatedMatch <https://www.wikidata.org/wiki/Q8388> .
+  skos:broadMatch <http://www.wikidata.org/entity/Q29042975>;
+  skos:relatedMatch <http://www.wikidata.org/entity/Q8388> .
 
 :place_f80dc51761a44c4c a skos:Concept;
   skos:inScheme <https://w3id.org/sappho-digital/vocab>;
@@ -3767,3 +3766,137 @@
   skos:notation "place_2e23b3c7057bdc84";
   skos:broader :place_39fc06d60391f952;
   skos:exactMatch <http://www.wikidata.org/entity/Q232615>, <https://dbpedia.org/resource/Sardis> .
+
+:motif_bf57fec366fb0571 a skos:Concept;
+  skos:inScheme <https://w3id.org/sappho-digital/vocab>;
+  skos:prefLabel "Mund"@de, "mouth"@en;
+  skos:notation "motif_bf57fec366fb0571";
+  skos:broader :motif_e49a5f49d3750700;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9635>, <https://dbpedia.org/resource/Mouth> .
+
+:motif_e8912423565e1e9a a skos:Concept;
+  skos:inScheme <https://w3id.org/sappho-digital/vocab>;
+  skos:prefLabel "Baum"@de, "tree"@en;
+  skos:notation "motif_e8912423565e1e9a";
+  skos:broader :motif_f2aa906d0ec4e3f4;
+  skos:exactMatch <http://www.wikidata.org/entity/Q10884>, <https://dbpedia.org/resource/Tree> .
+
+:motif_c88bea2208e45f46 a skos:Concept;
+  skos:inScheme <https://w3id.org/sappho-digital/vocab>;
+  skos:prefLabel "Marmor"@de, "marble"@en;
+  skos:notation "motif_c88bea2208e45f46";
+  skos:broader :motif_ecdd7525fe74838a;
+  skos:exactMatch <http://www.wikidata.org/entity/Q40861>, <https://dbpedia.org/resource/Marble> .
+
+:motif_0d5815b8b2ca6f69 a skos:Concept;
+  skos:inScheme <https://w3id.org/sappho-digital/vocab>;
+  skos:prefLabel "Licht"@de, "light"@en;
+  skos:notation "motif_0d5815b8b2ca6f69";
+  skos:broader :motif_b39aa0e2a40a8ee4;
+  skos:exactMatch <http://www.wikidata.org/entity/Q9128>, <https://dbpedia.org/resource/Light> .
+
+:motif_07b2fb74620f71d5 a skos:Concept;
+  skos:inScheme <https://w3id.org/sappho-digital/vocab>;
+  skos:prefLabel "Erotik"@de, "eroticism"@en;
+  skos:notation "motif_07b2fb74620f71d5";
+  skos:broader :motif_58aba2ccf82b6543;
+  skos:exactMatch <http://www.wikidata.org/entity/Q3519050>, <https://dbpedia.org/resource/Eroticism> .
+
+:motif_43f8fc1893a5c647 a skos:Concept;
+  skos:inScheme <https://w3id.org/sappho-digital/vocab>;
+  skos:prefLabel "Schlaf"@de, "sleep"@en;
+  skos:notation "motif_43f8fc1893a5c647";
+  skos:broader :motif_cf06ac1a51be3c55;
+  skos:exactMatch <http://www.wikidata.org/entity/Q35831>, <https://dbpedia.org/resource/Sleep> .
+
+:motif_1ca454fd22df69f2 a skos:Concept;
+  skos:inScheme <https://w3id.org/sappho-digital/vocab>;
+  skos:prefLabel "Hass (Motiv)"@de, "hatred (motif)"@en;
+  skos:notation "motif_1ca454fd22df69f2";
+  skos:broader :motif_2126df79f7250a93;
+  skos:related :topic_e3f9c28d697807a6;
+  skos:exactMatch <http://www.wikidata.org/entity/Q160232>, <https://dbpedia.org/resource/Hatred> .
+
+:plot_cc590c49ca601303 a skos:Concept;
+  skos:inScheme <https://w3id.org/sappho-digital/vocab>;
+  skos:prefLabel "Sappho-Stoff mit Fokus auf Sapphos Suizid (Dekonstruktion)"@de, "Sappho plot focusing on Sappho's suicide (deconstruction)"@en;
+  skos:notation "plot_cc590c49ca601303";
+  skos:broader :plot_011312b82eb4fc98;
+  skos:broadMatch <http://www.wikidata.org/entity/Q134285870> .
+
+:work_dfbe735d8619118c a skos:Concept;
+  skos:inScheme <https://w3id.org/sappho-digital/vocab>;
+  skos:prefLabel "Fragment 55 Voigt"@de, "Fragment 55 Voigt"@en;
+  skos:notation "work_dfbe735d8619118c";
+  skos:broader :work_67d314d5db550e06;
+  skos:exactMatch <http://www.wikidata.org/entity/Q119289031> .
+
+:work_7dbb5474a23676f2 a skos:Concept;
+  skos:inScheme <https://w3id.org/sappho-digital/vocab>;
+  skos:prefLabel "Fragment 94 Voigt"@de, "Fragment 94 Voigt"@en;
+  skos:notation "work_7dbb5474a23676f2";
+  skos:broader :work_67d314d5db550e06;
+  skos:exactMatch <http://www.wikidata.org/entity/Q28229948>, <https://dbpedia.org/resource/Sappho_94> .
+
+:work_06be98eced3f48c0 a skos:Concept;
+  skos:inScheme <https://w3id.org/sappho-digital/vocab>;
+  skos:prefLabel "Fragment 98 Voigt"@de, "Fragment 98 Voigt"@en;
+  skos:notation "work_06be98eced3f48c0";
+  skos:broader :work_67d314d5db550e06;
+  skos:exactMatch <http://www.wikidata.org/entity/Q119290037> .
+
+:work_5c707516bd011f2c a skos:Concept;
+  skos:inScheme <https://w3id.org/sappho-digital/vocab>;
+  skos:prefLabel "Fragment 136 Voigt"@de, "Fragment 136 Voigt"@en;
+  skos:notation "work_5c707516bd011f2c";
+  skos:broader :work_67d314d5db550e06;
+  skos:exactMatch <http://www.wikidata.org/entity/Q119292276> .
+
+:work_c18e5766f96c15df a skos:Concept;
+  skos:inScheme <https://w3id.org/sappho-digital/vocab>;
+  skos:prefLabel "Fragment 150 Voigt"@de, "Fragment 150 Voigt"@en;
+  skos:notation "work_c18e5766f96c15df";
+  skos:broader :work_67d314d5db550e06;
+  skos:exactMatch <http://www.wikidata.org/entity/Q119292412> .
+
+:work_dd81e7c5ab22cfda a skos:Concept;
+  skos:inScheme <https://w3id.org/sappho-digital/vocab>;
+  skos:prefLabel "Fragment 158 Voigt"@de, "Fragment 158 Voigt"@en;
+  skos:notation "work_dd81e7c5ab22cfda";
+  skos:broader :work_67d314d5db550e06;
+  skos:exactMatch <http://www.wikidata.org/entity/Q119292522> .
+
+:person_4cc7656af1a07e38 a skos:Concept;
+  skos:inScheme <https://w3id.org/sappho-digital/vocab>;
+  skos:prefLabel "Dika"@de, "Dika"@en;
+  skos:notation "person_4cc7656af1a07e38";
+  skos:broader :person_a66ff1aaf842f1d4 .
+
+:place_6826a2b39ceb073b a skos:Concept;
+  skos:inScheme <https://w3id.org/sappho-digital/vocab>;
+  skos:prefLabel "Sizilien"@de, "Sicily"@en;
+  skos:notation "place_6826a2b39ceb073b";
+  skos:broader :place_65e7187dfcae7a96;
+  skos:exactMatch <http://www.wikidata.org/entity/Q1460>, <https://dbpedia.org/resource/Sicily> .
+
+:motif_e49a5f49d3750700 skos:narrower :motif_bf57fec366fb0571 .
+:motif_f2aa906d0ec4e3f4 skos:narrower :motif_e8912423565e1e9a .
+:motif_ecdd7525fe74838a skos:narrower :motif_c88bea2208e45f46 .
+:motif_b39aa0e2a40a8ee4 skos:narrower :motif_0d5815b8b2ca6f69 .
+:motif_58aba2ccf82b6543 skos:narrower :motif_07b2fb74620f71d5 .
+:motif_cf06ac1a51be3c55 skos:narrower :motif_43f8fc1893a5c647 .
+:motif_2126df79f7250a93 skos:narrower :motif_1ca454fd22df69f2 .
+:topic_e3f9c28d697807a6 skos:related :motif_1ca454fd22df69f2 .
+:plot_011312b82eb4fc98 skos:narrower :plot_cc590c49ca601303 .
+:work_67d314d5db550e06 skos:narrower :work_dfbe735d8619118c .
+:work_67d314d5db550e06 skos:narrower :work_7dbb5474a23676f2 .
+:work_67d314d5db550e06 skos:narrower :work_06be98eced3f48c0 .
+:work_67d314d5db550e06 skos:narrower :work_5c707516bd011f2c .
+:work_67d314d5db550e06 skos:narrower :work_c18e5766f96c15df .
+:work_67d314d5db550e06 skos:narrower :work_dd81e7c5ab22cfda .
+:person_a66ff1aaf842f1d4 skos:narrower :person_4cc7656af1a07e38 .
+:place_65e7187dfcae7a96 skos:narrower :place_6826a2b39ceb073b .
+:work_ae36dc82bbca7cbf skos:exactMatch <http://www.wikidata.org/entity/Q119291547> .
+:work_3eebfbf61e577d43 skos:exactMatch <http://www.wikidata.org/entity/Q38199509> .
+:work_3eebfbf61e577d43 skos:exactMatch <https://dbpedia.org/resource/Sappho_2> .
+:work_5744284c4623de0d skos:exactMatch <http://www.wikidata.org/entity/Q119292515> .

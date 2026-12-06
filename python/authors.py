@@ -11,6 +11,8 @@ from typing import Optional
 
 from person_names import preferred_person_names, add_person_names
 
+from inverses import add_missing_inverses
+
 SESSION = requests.Session()
 SESSION.headers.update({
     "User-Agent": "SapphoDigital/1.0 (+mailto:laura.untner@fu-berlin.de)"
@@ -28,7 +30,6 @@ PROV = Namespace("http://www.w3.org/ns/prov#")
 WD = "https://www.wikidata.org/entity/"
 WDCOM = "http://commons.wikimedia.org/wiki/Special:FilePath/"
 NS = {"tei": "http://www.tei-c.org/ns/1.0"}
-XML_NS = "{http://www.w3.org/XML/1998/namespace}"
 
 # -----------------------------------------------------------------------
 # Labels
@@ -86,7 +87,7 @@ def _load_pubplace_index(xml_path: str) -> dict[str, str]:
         return idx
     for el in root.findall(".//tei:pubPlace", NS):
         ref = (el.get("ref") or "").strip()
-        xml_id = (el.get(f"{XML_NS}id") or "").strip()
+        xml_id = (el.get("key") or "").strip()
         if not ref or not xml_id:
             continue
         if ref.startswith("http://www.wikidata.org/"):
@@ -100,9 +101,20 @@ def _place_uri_from_index_or_random(pubplace_idx: dict[str, str], wikidata_qid: 
     xml_id = pubplace_idx.get(wd_uri)
     if xml_id:
         return SD[f"place/{xml_id}"], wd_uri
-    return SD[f"place/place_{uuid.uuid4().hex[:8]}"], wd_uri
+    # deterministisch statt zufällig: eine URI je Wikidata-Entität
+    return SD[f"place/place_{wikidata_qid.lower()}"], wd_uri
 
 _pubplace_idx = _load_pubplace_index(INPUT_FILE)
+
+def add_place_identifier(place_uri: URIRef) -> None:
+    """Lokale Sappho-Digital-ID eines Ortes (gleiche URI wie in works.py)."""
+    id_key = str(place_uri).rsplit("/", 1)[-1]
+    id_uri = SD[f"identifier/{id_key}"]
+    g.add((place_uri, ECRM.P1_is_identified_by, id_uri))
+    g.add((id_uri, RDF.type, ECRM.E42_Identifier))
+    g.add((id_uri, RDFS.label, Literal(id_key)))
+    g.add((id_uri, ECRM.P1i_identifies, place_uri))
+    g.add((id_uri, ECRM.P2_has_type, SD["id_type/sappho-digital"]))
 
 def normalize_id(name):
     return name.strip().lower().replace(" ", "_")
@@ -210,8 +222,7 @@ def dbpedia_from_sitelinks(entity: dict) -> Optional[str]:
 # Autor_innen aus XML lesen
 # -----------------------------------------------------------------------
 
-parser = etree.XMLParser(recover=True)
-tree = etree.parse(INPUT_FILE, parser=parser)
+tree = etree.parse(INPUT_FILE)
 root = tree.getroot()
 authors = root.findall(".//tei:author", namespaces=NS)
 PREFERRED_NAMES = preferred_person_names(root.findall(".//tei:bibl", namespaces=NS))
@@ -219,7 +230,7 @@ seen = set()
 
 for el in authors:
     name = el.text.strip()
-    xml_id = el.get("{http://www.w3.org/XML/1998/namespace}id")
+    xml_id = el.get("key")
     if not xml_id:
         continue
     if xml_id in seen:
@@ -359,7 +370,16 @@ for el in authors:
             g.add((place_uri, RDF.type, ECRM.E53_Place))
             add_bilingual(g, place_uri, place_label_de, place_label_en)
             g.add((place_uri, OWL.sameAs, URIRef(same_as)))
+            add_place_identifier(place_uri)
             g.add((place_uri, ECRM["P7i_witnessed"], SD[f"birth/{xml_id}"]))
+            # Ereignis auch ohne Datum anlegen, sonst verweist der Ort ins Leere
+            ev_uri = SD[f"birth/{xml_id}"]
+            g.add((ev_uri, ECRM.P7_took_place_at, place_uri))
+            g.add((person_uri, ECRM.P98i_was_born, ev_uri))
+            g.add((ev_uri, RDF.type, ECRM.E67_Birth))
+            add_bilingual(g, ev_uri, f"Geburt von {name}", f"Birth of {name}")
+            g.add((ev_uri, ECRM.P98_brought_into_life, person_uri))
+            g.add((ev_uri, PROV.wasDerivedFrom, URIRef(WD + qid)))
 
         # Sterbeort
         death_place_qid = get_claim_val(entity, "P20")
@@ -374,7 +394,16 @@ for el in authors:
             g.add((place_uri, RDF.type, ECRM.E53_Place))
             add_bilingual(g, place_uri, place_label_de, place_label_en)
             g.add((place_uri, OWL.sameAs, URIRef(same_as)))
+            add_place_identifier(place_uri)
             g.add((place_uri, ECRM["P7i_witnessed"], SD[f"death/{xml_id}"]))
+            # Ereignis auch ohne Datum anlegen, sonst verweist der Ort ins Leere
+            ev_uri = SD[f"death/{xml_id}"]
+            g.add((ev_uri, ECRM.P7_took_place_at, place_uri))
+            g.add((person_uri, ECRM.P100i_died_in, ev_uri))
+            g.add((ev_uri, RDF.type, ECRM.E69_Death))
+            add_bilingual(g, ev_uri, f"Tod von {name}", f"Death of {name}")
+            g.add((ev_uri, ECRM.P100_was_death_of, person_uri))
+            g.add((ev_uri, PROV.wasDerivedFrom, URIRef(WD + qid)))
 
         # Geschlecht
         gender_qid = get_claim_val(entity, "P21")
@@ -416,6 +445,7 @@ for el in authors:
 # -----------------------------------------------------------------------
 # Speichern
 # -----------------------------------------------------------------------
+print(f"Inverse ergänzt: {add_missing_inverses(g)}")
 Path(OUTPUT_FILE).parent.mkdir(parents=True, exist_ok=True)
 g.serialize(destination=OUTPUT_FILE, format="turtle")
 

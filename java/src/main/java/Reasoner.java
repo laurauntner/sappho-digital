@@ -1,5 +1,9 @@
 import java.io.File;
 import java.io.FileNotFoundException;
+import java.io.FileOutputStream;
+import java.io.IOException;
+import java.io.OutputStream;
+import java.util.zip.GZIPOutputStream;
 import java.util.List;
 import java.util.stream.Collectors;
 
@@ -40,8 +44,8 @@ public class Reasoner {
         // OUTPUTS
         // =========================================================
 
-        File outAssertedInferredTTL = new File("../data/rdf/sappho-reception_asserted-and-inferred.ttl");
-        File outAssertedInferredRDF = new File("../data/rdf/sappho-reception_asserted-and-inferred.rdf");
+        File outAssertedInferredTTL = new File("../data/rdf/sappho-reception_asserted-and-inferred.ttl.gz");
+        File outAssertedInferredRDF = new File("../data/rdf/sappho-reception_asserted-and-inferred.rdf.gz");
         File outInferredTTL         = new File("../data/rdf/sappho-reception_inferred.ttl");
         File outInferredRDF         = new File("../data/rdf/sappho-reception_inferred.rdf");
 
@@ -197,9 +201,9 @@ public class Reasoner {
         manager.saveOntology(inferred, ttlFormat, IRI.create(outInferredTTL));
         manager.saveOntology(inferred, rdfxmlFormat, IRI.create(outInferredRDF));
 
-        // asserted + inferred
-        manager.saveOntology(assertedAndInferred, ttlFormat, IRI.create(outAssertedInferredTTL));
-        manager.saveOntology(assertedAndInferred, rdfxmlFormat, IRI.create(outAssertedInferredRDF));
+        // asserted + inferred (gzip-compressed: uncompressed files exceed GitHub's 100 MB limit)
+        saveGzipped(manager, assertedAndInferred, ttlFormat, outAssertedInferredTTL);
+        saveGzipped(manager, assertedAndInferred, rdfxmlFormat, outAssertedInferredRDF);
 
         long t13 = System.currentTimeMillis();
 
@@ -228,6 +232,14 @@ public class Reasoner {
                 .map(File::getPath)
                 .collect(Collectors.joining(", "));
         throw new FileNotFoundException(label + " not found. Tried: " + options);
+    }
+
+    private static void saveGzipped(OWLOntologyManager manager, OWLOntology ont,
+                                    OWLDocumentFormat format, File out)
+            throws OWLOntologyStorageException, IOException {
+        try (OutputStream os = new GZIPOutputStream(new FileOutputStream(out), 1 << 16)) {
+            manager.saveOntology(ont, format, os);
+        }
     }
 
     private static void ensureParentDir(File f) {

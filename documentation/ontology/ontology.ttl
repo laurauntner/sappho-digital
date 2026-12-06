@@ -1067,6 +1067,21 @@ sappho_prop:has_character a owl:ObjectProperty ;
     rdfs:domain lrmoo:F2_Expression ;
     rdfs:range intro:INT_Character .
 
+sappho_prop:subject_of a owl:ObjectProperty ;
+    rdfs:label "subject_of"@en ;
+    rdfs:comment "An INT4_Feature (topic, motif, character, plot, topos, reference) is actualized in an F2_Expression."@en ;
+    rdfs:domain intro:INT4_Feature ;
+    rdfs:range lrmoo:F2_Expression ;
+    owl:inverseOf sappho_prop:about .
+
+sappho_prop:character_in a owl:ObjectProperty ;
+    rdfs:label "character_in"@en ;
+    rdfs:comment "An INT_Character is actualized in an F2_Expression."@en ;
+    rdfs:subPropertyOf sappho_prop:subject_of ;
+    rdfs:domain intro:INT_Character ;
+    rdfs:range lrmoo:F2_Expression ;
+    owl:inverseOf sappho_prop:has_character .
+
 sappho_prop:expr_relation a owl:ObjectProperty, owl:SymmetricProperty ;
     rdfs:label "expr_relation"@en ;
     rdfs:comment "A symmetric relation between two F2_Expressions, or between an F2_Expression and an F1_Work, that are linked as referring entity (R13) and referred-to entity (R12) of the same INT31_IntertextualRelation. The chain therefore never relates an expression to itself; relations without a determinable direction (only R24) are not covered."@en ;
@@ -1080,6 +1095,13 @@ sappho_prop:has_manifestation a owl:ObjectProperty ;
     rdfs:domain lrmoo:F1_Work ;
     rdfs:range lrmoo:F3_Manifestation ;
     owl:propertyChainAxiom ( lrmoo:R3_is_realised_in lrmoo:R4i_is_embodied_in ) .
+
+sappho_prop:manifestation_of a owl:ObjectProperty ;
+    rdfs:label "manifestation of"@en ;
+    rdfs:comment "A F3_Manifestation is a manifestation of a F1_Work."@en ;
+    rdfs:domain lrmoo:F3_Manifestation ;
+    rdfs:range lrmoo:F1_Work ;
+    owl:inverseOf sappho_prop:has_manifestation .
 
 sappho_prop:expr_references a owl:ObjectProperty ;
     rdfs:label "expr_references"@en ;

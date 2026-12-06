@@ -1345,4 +1345,26 @@
     <rdfs:comment xml:lang="en">Usage in Sappho Digital: upper outer boundary of an approximately dated time-span. Set for creation or publication dates given as a range (@notBefore/@notAfter) or as a terminus ante quem ("n. n." = nicht nach, @notAfter only) in the TEI lists; the value is the last second of the latest possible year as xsd:dateTime (e.g. "1791-12-31T23:59:59"). Exactly dated time-spans (@when) carry only an xsd:gYear label.</rdfs:comment>
     <skos:notation>P82b</skos:notation>
   </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="https://w3id.org/sappho-digital/ontology/subject_of">
+    <rdfs:label xml:lang="en">subject_of</rdfs:label>
+    <rdfs:comment xml:lang="en">An INT4_Feature (topic, motif, character, plot, topos, reference) is actualized in an F2_Expression.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/lso/intro/INT4_Feature"/>
+    <rdfs:range rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F2_Expression"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/sappho-digital/ontology/about"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://w3id.org/sappho-digital/ontology/character_in">
+    <rdfs:label xml:lang="en">character_in</rdfs:label>
+    <rdfs:comment xml:lang="en">An INT_Character is actualized in an F2_Expression.</rdfs:comment>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/sappho-digital/ontology/subject_of"/>
+    <rdfs:domain rdf:resource="https://w3id.org/lso/intro/INT_Character"/>
+    <rdfs:range rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F2_Expression"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/sappho-digital/ontology/has_character"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://w3id.org/sappho-digital/ontology/manifestation_of">
+    <rdfs:label xml:lang="en">manifestation of</rdfs:label>
+    <rdfs:comment xml:lang="en">A F3_Manifestation is a manifestation of a F1_Work.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F3_Manifestation"/>
+    <rdfs:range rdf:resource="http://iflastandards.info/ns/lrm/lrmoo/F1_Work"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/sappho-digital/ontology/has_manifestation"/>
+  </owl:ObjectProperty>
 </rdf:RDF>

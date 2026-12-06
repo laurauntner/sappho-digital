@@ -212,8 +212,8 @@
     <delete file="${target}/_fragments-dummy.html"/>
     <delete file="${target}/_fragments-dummy-en.html"/>
 
-    <copy file="data/rdf/sappho-reception_asserted-and-inferred.ttl"
-        tofile="html/sappho-reception_asserted-and-inferred.ttl" overwrite="true"/>
+    <copy file="data/rdf/sappho-reception_asserted-and-inferred.ttl.gz"
+        tofile="html/sappho-reception_asserted-and-inferred.ttl.gz" overwrite="true"/>
 
     <copy file="data/rdf/sappho-reception.ttl"
         tofile="html/sappho-reception.ttl" overwrite="true"/>

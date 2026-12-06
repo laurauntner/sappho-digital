@@ -174,8 +174,6 @@
 	<skos:related rdf:resource="https://w3id.org/sappho-digital/vocab/motif_278e356ed64cbb3f"/>
 	<skos:related rdf:resource="https://w3id.org/sappho-digital/vocab/motif_0824726b36365ab5"/>
 	<skos:related rdf:resource="https://w3id.org/sappho-digital/vocab/person_e585b2a779019b7e"/>
-	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q35831"/>
-	<skos:exactMatch rdf:resource="https://dbpedia.org/resource/Sleep"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/motif_48abc1d4ebad9497">
@@ -795,7 +793,7 @@
 	<skos:prefLabel xml:lang="en">ivory</skos:prefLabel>
 	<skos:notation>motif_jg054872d7377l2p</skos:notation>
 	<skos:broader rdf:resource="https://w3id.org/sappho-digital/vocab/motif_ecdd7525fe74838a"/>
-	<skos:exactMatch rdf:resource="https://www.wikidata.org/entity/Q82001"/>
+	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q82001"/>
 	<skos:exactMatch rdf:resource="https://dbpedia.org/resource/Ivory"/>
 </rdf:Description>
 
@@ -1052,7 +1050,6 @@
 	<skos:related rdf:resource="https://w3id.org/sappho-digital/vocab/topic_0424470816a8c5ac"/>
 	<skos:related rdf:resource="https://w3id.org/sappho-digital/vocab/motif_ea72ee231feeee11"/>
 	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q1519566"/>
-	<skos:exactMatch rdf:resource="https://dbpedia.org/resource/Ruhm"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/motif_3b55ac3756f8ab42">
@@ -2846,7 +2843,6 @@
 	<skos:related rdf:resource="https://w3id.org/sappho-digital/vocab/place_938d82612b2cbf3a"/>
 	<skos:related rdf:resource="https://w3id.org/sappho-digital/vocab/place_be670e476be162e1"/>
 	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q1519566"/>
-	<skos:exactMatch rdf:resource="https://dbpedia.org/resource/Ruhm"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/topic_5f98e5b87c9f2f96">
@@ -2983,8 +2979,8 @@
 <rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/topic_e3f9c28d697807a6">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
 	<skos:inScheme rdf:resource="https://w3id.org/sappho-digital/vocab"/>
-	<skos:prefLabel xml:lang="de">Hass</skos:prefLabel>
-	<skos:prefLabel xml:lang="en">hatred</skos:prefLabel>
+	<skos:prefLabel xml:lang="de">Hass (Thema)</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">hatred (topic)</skos:prefLabel>
 	<skos:notation>topic_e3f9c28d697807a6</skos:notation>
 	<skos:broader rdf:resource="https://w3id.org/sappho-digital/vocab/topic_173f939586542d39"/>
 	<skos:related rdf:resource="https://w3id.org/sappho-digital/vocab/motif_7a31b1efe2cb20da"/>
@@ -4252,8 +4248,8 @@
 	<skos:related rdf:resource="https://w3id.org/sappho-digital/vocab/place_8f3a4ee0def96e05"/>
 	<skos:related rdf:resource="https://w3id.org/sappho-digital/vocab/topic_83a2d3f58ce463ad"/>
 	<skos:related rdf:resource="https://w3id.org/sappho-digital/vocab/place_9bd33c7fdd67c764"/>
-	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q134929"/>
-	<skos:exactMatch rdf:resource="https://dbpedia.org/resource/Pindar"/>
+	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q859"/>
+	<skos:exactMatch rdf:resource="https://dbpedia.org/resource/Plato"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/place_a47b52347c0cc636">
@@ -6634,8 +6630,8 @@
 	<skos:notation>plot_b3d6b24g6qb93wdj</skos:notation>
 	<skos:broader rdf:resource="https://w3id.org/sappho-digital/vocab/plot_b2d8b14d68b73dd5"/>
 	<skos:related rdf:resource="https://w3id.org/sappho-digital/vocab/plot_dedcc9b1e7fb8e79"/>
-	<skos:broadMatch rdf:resource="https://www.wikidata.org/entity/Q29042975"/>
-	<skos:relatedMatch rdf:resource="https://www.wikidata.org/wiki/Q8388"/>
+	<skos:broadMatch rdf:resource="http://www.wikidata.org/entity/Q29042975"/>
+	<skos:relatedMatch rdf:resource="http://www.wikidata.org/entity/Q8388"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/place_f80dc51761a44c4c">
@@ -6693,6 +6689,259 @@
 	<skos:broader rdf:resource="https://w3id.org/sappho-digital/vocab/place_39fc06d60391f952"/>
 	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q232615"/>
 	<skos:exactMatch rdf:resource="https://dbpedia.org/resource/Sardis"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/motif_bf57fec366fb0571">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:inScheme rdf:resource="https://w3id.org/sappho-digital/vocab"/>
+	<skos:prefLabel xml:lang="de">Mund</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">mouth</skos:prefLabel>
+	<skos:notation>motif_bf57fec366fb0571</skos:notation>
+	<skos:broader rdf:resource="https://w3id.org/sappho-digital/vocab/motif_e49a5f49d3750700"/>
+	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q9635"/>
+	<skos:exactMatch rdf:resource="https://dbpedia.org/resource/Mouth"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/motif_e8912423565e1e9a">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:inScheme rdf:resource="https://w3id.org/sappho-digital/vocab"/>
+	<skos:prefLabel xml:lang="de">Baum</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">tree</skos:prefLabel>
+	<skos:notation>motif_e8912423565e1e9a</skos:notation>
+	<skos:broader rdf:resource="https://w3id.org/sappho-digital/vocab/motif_f2aa906d0ec4e3f4"/>
+	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q10884"/>
+	<skos:exactMatch rdf:resource="https://dbpedia.org/resource/Tree"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/motif_c88bea2208e45f46">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:inScheme rdf:resource="https://w3id.org/sappho-digital/vocab"/>
+	<skos:prefLabel xml:lang="de">Marmor</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">marble</skos:prefLabel>
+	<skos:notation>motif_c88bea2208e45f46</skos:notation>
+	<skos:broader rdf:resource="https://w3id.org/sappho-digital/vocab/motif_ecdd7525fe74838a"/>
+	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q40861"/>
+	<skos:exactMatch rdf:resource="https://dbpedia.org/resource/Marble"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/motif_0d5815b8b2ca6f69">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:inScheme rdf:resource="https://w3id.org/sappho-digital/vocab"/>
+	<skos:prefLabel xml:lang="de">Licht</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">light</skos:prefLabel>
+	<skos:notation>motif_0d5815b8b2ca6f69</skos:notation>
+	<skos:broader rdf:resource="https://w3id.org/sappho-digital/vocab/motif_b39aa0e2a40a8ee4"/>
+	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q9128"/>
+	<skos:exactMatch rdf:resource="https://dbpedia.org/resource/Light"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/motif_07b2fb74620f71d5">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:inScheme rdf:resource="https://w3id.org/sappho-digital/vocab"/>
+	<skos:prefLabel xml:lang="de">Erotik</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">eroticism</skos:prefLabel>
+	<skos:notation>motif_07b2fb74620f71d5</skos:notation>
+	<skos:broader rdf:resource="https://w3id.org/sappho-digital/vocab/motif_58aba2ccf82b6543"/>
+	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q3519050"/>
+	<skos:exactMatch rdf:resource="https://dbpedia.org/resource/Eroticism"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/motif_43f8fc1893a5c647">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:inScheme rdf:resource="https://w3id.org/sappho-digital/vocab"/>
+	<skos:prefLabel xml:lang="de">Schlaf</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">sleep</skos:prefLabel>
+	<skos:notation>motif_43f8fc1893a5c647</skos:notation>
+	<skos:broader rdf:resource="https://w3id.org/sappho-digital/vocab/motif_cf06ac1a51be3c55"/>
+	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q35831"/>
+	<skos:exactMatch rdf:resource="https://dbpedia.org/resource/Sleep"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/motif_1ca454fd22df69f2">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:inScheme rdf:resource="https://w3id.org/sappho-digital/vocab"/>
+	<skos:prefLabel xml:lang="de">Hass (Motiv)</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">hatred (motif)</skos:prefLabel>
+	<skos:notation>motif_1ca454fd22df69f2</skos:notation>
+	<skos:broader rdf:resource="https://w3id.org/sappho-digital/vocab/motif_2126df79f7250a93"/>
+	<skos:related rdf:resource="https://w3id.org/sappho-digital/vocab/topic_e3f9c28d697807a6"/>
+	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q160232"/>
+	<skos:exactMatch rdf:resource="https://dbpedia.org/resource/Hatred"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/plot_cc590c49ca601303">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:inScheme rdf:resource="https://w3id.org/sappho-digital/vocab"/>
+	<skos:prefLabel xml:lang="de">Sappho-Stoff mit Fokus auf Sapphos Suizid (Dekonstruktion)</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">Sappho plot focusing on Sappho's suicide (deconstruction)</skos:prefLabel>
+	<skos:notation>plot_cc590c49ca601303</skos:notation>
+	<skos:broader rdf:resource="https://w3id.org/sappho-digital/vocab/plot_011312b82eb4fc98"/>
+	<skos:broadMatch rdf:resource="http://www.wikidata.org/entity/Q134285870"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/work_dfbe735d8619118c">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:inScheme rdf:resource="https://w3id.org/sappho-digital/vocab"/>
+	<skos:prefLabel xml:lang="de">Fragment 55 Voigt</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">Fragment 55 Voigt</skos:prefLabel>
+	<skos:notation>work_dfbe735d8619118c</skos:notation>
+	<skos:broader rdf:resource="https://w3id.org/sappho-digital/vocab/work_67d314d5db550e06"/>
+	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q119289031"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/work_7dbb5474a23676f2">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:inScheme rdf:resource="https://w3id.org/sappho-digital/vocab"/>
+	<skos:prefLabel xml:lang="de">Fragment 94 Voigt</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">Fragment 94 Voigt</skos:prefLabel>
+	<skos:notation>work_7dbb5474a23676f2</skos:notation>
+	<skos:broader rdf:resource="https://w3id.org/sappho-digital/vocab/work_67d314d5db550e06"/>
+	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q28229948"/>
+	<skos:exactMatch rdf:resource="https://dbpedia.org/resource/Sappho_94"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/work_06be98eced3f48c0">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:inScheme rdf:resource="https://w3id.org/sappho-digital/vocab"/>
+	<skos:prefLabel xml:lang="de">Fragment 98 Voigt</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">Fragment 98 Voigt</skos:prefLabel>
+	<skos:notation>work_06be98eced3f48c0</skos:notation>
+	<skos:broader rdf:resource="https://w3id.org/sappho-digital/vocab/work_67d314d5db550e06"/>
+	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q119290037"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/work_5c707516bd011f2c">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:inScheme rdf:resource="https://w3id.org/sappho-digital/vocab"/>
+	<skos:prefLabel xml:lang="de">Fragment 136 Voigt</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">Fragment 136 Voigt</skos:prefLabel>
+	<skos:notation>work_5c707516bd011f2c</skos:notation>
+	<skos:broader rdf:resource="https://w3id.org/sappho-digital/vocab/work_67d314d5db550e06"/>
+	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q119292276"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/work_c18e5766f96c15df">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:inScheme rdf:resource="https://w3id.org/sappho-digital/vocab"/>
+	<skos:prefLabel xml:lang="de">Fragment 150 Voigt</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">Fragment 150 Voigt</skos:prefLabel>
+	<skos:notation>work_c18e5766f96c15df</skos:notation>
+	<skos:broader rdf:resource="https://w3id.org/sappho-digital/vocab/work_67d314d5db550e06"/>
+	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q119292412"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/work_dd81e7c5ab22cfda">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:inScheme rdf:resource="https://w3id.org/sappho-digital/vocab"/>
+	<skos:prefLabel xml:lang="de">Fragment 158 Voigt</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">Fragment 158 Voigt</skos:prefLabel>
+	<skos:notation>work_dd81e7c5ab22cfda</skos:notation>
+	<skos:broader rdf:resource="https://w3id.org/sappho-digital/vocab/work_67d314d5db550e06"/>
+	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q119292522"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/person_4cc7656af1a07e38">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:inScheme rdf:resource="https://w3id.org/sappho-digital/vocab"/>
+	<skos:prefLabel xml:lang="de">Dika</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">Dika</skos:prefLabel>
+	<skos:notation>person_4cc7656af1a07e38</skos:notation>
+	<skos:broader rdf:resource="https://w3id.org/sappho-digital/vocab/person_a66ff1aaf842f1d4"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/place_6826a2b39ceb073b">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:inScheme rdf:resource="https://w3id.org/sappho-digital/vocab"/>
+	<skos:prefLabel xml:lang="de">Sizilien</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">Sicily</skos:prefLabel>
+	<skos:notation>place_6826a2b39ceb073b</skos:notation>
+	<skos:broader rdf:resource="https://w3id.org/sappho-digital/vocab/place_65e7187dfcae7a96"/>
+	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q1460"/>
+	<skos:exactMatch rdf:resource="https://dbpedia.org/resource/Sicily"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/motif_e49a5f49d3750700">
+	<skos:narrower rdf:resource="https://w3id.org/sappho-digital/vocab/motif_bf57fec366fb0571"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/motif_f2aa906d0ec4e3f4">
+	<skos:narrower rdf:resource="https://w3id.org/sappho-digital/vocab/motif_e8912423565e1e9a"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/motif_ecdd7525fe74838a">
+	<skos:narrower rdf:resource="https://w3id.org/sappho-digital/vocab/motif_c88bea2208e45f46"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/motif_b39aa0e2a40a8ee4">
+	<skos:narrower rdf:resource="https://w3id.org/sappho-digital/vocab/motif_0d5815b8b2ca6f69"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/motif_58aba2ccf82b6543">
+	<skos:narrower rdf:resource="https://w3id.org/sappho-digital/vocab/motif_07b2fb74620f71d5"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/motif_cf06ac1a51be3c55">
+	<skos:narrower rdf:resource="https://w3id.org/sappho-digital/vocab/motif_43f8fc1893a5c647"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/motif_2126df79f7250a93">
+	<skos:narrower rdf:resource="https://w3id.org/sappho-digital/vocab/motif_1ca454fd22df69f2"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/topic_e3f9c28d697807a6">
+	<skos:related rdf:resource="https://w3id.org/sappho-digital/vocab/motif_1ca454fd22df69f2"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/plot_011312b82eb4fc98">
+	<skos:narrower rdf:resource="https://w3id.org/sappho-digital/vocab/plot_cc590c49ca601303"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/work_67d314d5db550e06">
+	<skos:narrower rdf:resource="https://w3id.org/sappho-digital/vocab/work_dfbe735d8619118c"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/work_67d314d5db550e06">
+	<skos:narrower rdf:resource="https://w3id.org/sappho-digital/vocab/work_7dbb5474a23676f2"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/work_67d314d5db550e06">
+	<skos:narrower rdf:resource="https://w3id.org/sappho-digital/vocab/work_06be98eced3f48c0"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/work_67d314d5db550e06">
+	<skos:narrower rdf:resource="https://w3id.org/sappho-digital/vocab/work_5c707516bd011f2c"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/work_67d314d5db550e06">
+	<skos:narrower rdf:resource="https://w3id.org/sappho-digital/vocab/work_c18e5766f96c15df"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/work_67d314d5db550e06">
+	<skos:narrower rdf:resource="https://w3id.org/sappho-digital/vocab/work_dd81e7c5ab22cfda"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/person_a66ff1aaf842f1d4">
+	<skos:narrower rdf:resource="https://w3id.org/sappho-digital/vocab/person_4cc7656af1a07e38"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/place_65e7187dfcae7a96">
+	<skos:narrower rdf:resource="https://w3id.org/sappho-digital/vocab/place_6826a2b39ceb073b"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/work_ae36dc82bbca7cbf">
+	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q119291547"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/work_3eebfbf61e577d43">
+	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q38199509"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/work_3eebfbf61e577d43">
+	<skos:exactMatch rdf:resource="https://dbpedia.org/resource/Sappho_2"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://w3id.org/sappho-digital/vocab/work_5744284c4623de0d">
+	<skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q119292515"/>
 </rdf:Description>
 
 </rdf:RDF>
