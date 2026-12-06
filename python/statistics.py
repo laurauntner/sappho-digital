@@ -1164,7 +1164,8 @@ def main(ttl_path: str, xml_out: str) -> None:
     # nur Autor_innen von Rezeptionszeugnissen (ohne Sappho aus fragments.ttl)
     all_persons: dict[URIRef, str] = {}
     for person in g.subjects(RDF.type, E21_Person):
-        if "/author_" in str(person) and (person, P14i_performed, None) in g:
+        if ("/author_" in str(person) and not str(person).endswith("/author_sappho")
+                and (person, P14i_performed, None) in g):
             all_persons[person] = gender_key(person)
 
     n_male    = sum(1 for g2 in all_persons.values() if g2 == "male")

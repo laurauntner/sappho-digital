@@ -120,8 +120,8 @@
           führt schließlich alle zuvor erzeugten Dateien zu einem gemeinsamen Graphen zusammen (nach
           der Regel »last write wins«); der zusammengeführte Graph wird anschließend mit dem
           Java-basierten Reasoner <ref target="http://www.hermit-reasoner.com/">HermiT</ref>
-          verarbeitet. So entstanden über 400.000 Tripel, die sich durch das <hi rend="italics"
-            >reasoning</hi> auf über 600.000 erweitern lassen.</p>
+          verarbeitet. So entstanden über 500.000 Tripel, die sich durch das <hi rend="italics"
+            >reasoning</hi> auf über 700.000 erweitern lassen.</p>
         <p>Zur Repräsentation der Daten wurde eine eigene <ref
             target="https://sappho-digital.com/ontology.html">Ontologie</ref> entwickelt, die auf
           den bestehenden Ontologien <ref target="https://cidoc-crm.org/">CIDOC CRM</ref>, <ref
@@ -140,9 +140,9 @@
           hierarchisiert. Intern wurden sie über hierarchische
             (<code>skos:broader</code>/<code>skos:narrower</code>) und assoziative
             (<code>skos:related</code>) Relationen verknüpft, extern wo möglich mit Wikidata
-            (<code>skos:relatedMatch</code>, <code>skos:closeMatch</code>,
+            (<code>skos:exactMatch</code>, <code>skos:relatedMatch</code>, <code>skos:closeMatch</code>,
             <code>skos:narrowMatch</code>, <code>skos:broadMatch</code>). Insgesamt umfasst das
-          Vokabular 427 Konzepte und gut 5.000 Tripel; den größten Anteil bilden Motive und
+          Vokabular 443 Konzepte und gut 5.500 Tripel; den größten Anteil bilden Motive und
           Personen.</p>
         <p>Die resultierenden Daten sind in einem <ref
             target="https://github.com/laurauntner/sappho-digital">GitHub-Repositorium</ref> offen

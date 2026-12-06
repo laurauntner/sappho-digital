@@ -35,6 +35,7 @@ def main(ttl_path: str, xml_out: str) -> None:
     # nur Autor_innen (ohne Sappho aus fragments.ttl)
     n_authors = sum(1 for p in g.subjects(RDF.type, E21_Person)
                     if "/author_" in str(p)
+                    and not str(p).endswith("/author_sappho")
                     and (p, ECRM["P14i_performed"], None) in g)
     print(f"  Autor_innen: {n_authors}", file=sys.stderr)
 

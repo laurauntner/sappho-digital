@@ -127,7 +127,7 @@
                     files into a single graph (following a “last write wins” rule); the merged graph
                     is then processed with the Java-based reasoner <ref
                         target="http://www.hermit-reasoner.com/">HermiT</ref>. This produced over
-                    400,000 triples, extendable to over 600,000 through <hi rend="italics"
+                    500,000 triples, extendable to over 700,000 through <hi rend="italics"
                         >reasoning</hi>.</p>
                 <p>To represent the data, a dedicated <ref
                         target="https://sappho-digital.com/ontology.html">ontology</ref> was
@@ -148,10 +148,10 @@
                         target="https://vocbench.uniroma2.it/">VocBench</ref>. Internally, they were
                     linked via hierarchical (<code>skos:broader</code>/ <code>skos:narrower</code>)
                     and associative (<code>skos:related</code>) relations, externally, wherever
-                    possible, to Wikidata (<code>skos:relatedMatch</code>,
+                    possible, to Wikidata (<code>skos:exactMatch</code>, <code>skos:relatedMatch</code>,
                         <code>skos:closeMatch</code>, <code>skos:narrowMatch</code>,
-                        <code>skos:broadMatch</code>). In total, the vocabulary comprises 427
-                    concepts and just over 5,000 triples; motifs and persons make up the largest
+                        <code>skos:broadMatch</code>). In total, the vocabulary comprises 443
+                    concepts and just over 5,500 triples; motifs and persons make up the largest
                     share.</p>
                 <p>The resulting data is openly accessible in a <ref
                         target="https://github.com/laurauntner/sappho-digital">GitHub
