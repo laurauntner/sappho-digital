@@ -1,5 +1,7 @@
 # Sappho Digital
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24942436.svg)](https://doi.org/10.5281/zenodo.24942436)
+
 A digital humanities dissertation project documenting and analyzing the productive literary reception of the ancient Greek poet Sappho across more than 1,000 German-language texts from the 15th to the 21st century — using Linked Data and formal ontologies.
 
 For a full project description, see the **[project website](https://sappho-digital.com/index.html)** (built with [DSE-Static-Cookiecutter](https://github.com/acdh-oeaw/dse-static-cookiecutter)). If the website is unavailable, an archived version can be accessed via the [Wayback Machine](https://web.archive.org/).
@@ -8,7 +10,7 @@ For a full project description, see the **[project website](https://sappho-digit
 
 ## Citation
 
-> Laura Untner: *Sappho Digital. Die literarische Sappho-Rezeption im deutschsprachigen Raum.* Berlin/Vienna 2024–[2027], https://sappho-digital.com.
+> Laura Untner: *Sappho Digital. Die literarische Sappho-Rezeption im deutschsprachigen Raum.* Berlin/Vienna 2024–[2027], https://sappho-digital.com, https://doi.org/10.5281/zenodo.24942436.
 
 <details>
 <summary>BibTeX</summary>
@@ -19,6 +21,7 @@ For a full project description, see the **[project website](https://sappho-digit
   title     = {Sappho Digital. Die literarische Sappho-Rezeption im deutschsprachigen Raum},
   year      = {2024},
   url       = {https://sappho-digital.com},
+  doi       = {10.5281/zenodo.24942436},
   note      = {Berlin/Vienna, 2024--[2027]}
 }
 ```
