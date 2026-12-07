@@ -1020,6 +1020,11 @@
                                             href="https://lod-cloud.net/dataset/sappho-digital"
                                             >LOD Cloud</a>
                                     </li>
+                                    <li>
+                                        <a class="dropdown-item custom-dropdown-link"
+                                            href="https://doi.org/10.5281/zenodo.24942436"
+                                            >Zenodo</a>
+                                    </li>
                                 </ul>
                             </li>
                             <li class="nav-item">
