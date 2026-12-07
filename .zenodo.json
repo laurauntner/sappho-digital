@@ -1,0 +1,60 @@
+{
+  "upload_type": "dataset",
+  "title": "Sappho Digital. Die literarische Sappho-Rezeption im deutschsprachigen Raum",
+  "creators": [
+    {
+      "name": "Untner, Laura",
+      "affiliation": "Freie Universität Berlin",
+      "orcid": "0000-0002-9649-0870"
+    }
+  ],
+  "description": "<p>A digital humanities dissertation project documenting and analyzing the productive literary reception of the ancient Greek poet Sappho across more than 1,000 German-language texts from the 15th to the 21st century, using Linked Data and formal ontologies.</p><p>The repository contains TEI/XML lists of reception testimonies; RDF data (RDF/XML, Turtle, JSON-LD) on authors, works, Sappho fragments and intertextual phenomena for an exemplary subcorpus of 197 fragments and 99 reception testimonies (700,000+ triples); the Sappho Digital Ontology (based on CIDOC CRM, LRMoo and INTRO) with alignments and SHACL shapes; a SKOS vocabulary of 400+ concepts; anonymized data from an analysis of Sappho-related fanfiction on Archive of Our Own; and the XSLT, Python, JavaScript and Java code used for data transformation, reasoning, statistics and the project website.</p><p>Project website: <a href=\"https://sappho-digital.com\">https://sappho-digital.com</a></p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "deu",
+  "keywords": [
+    "Sappho",
+    "reception studies",
+    "German literature",
+    "intertextuality",
+    "digital humanities",
+    "Linked Open Data",
+    "RDF",
+    "ontology",
+    "CIDOC CRM",
+    "LRMoo",
+    "INTRO",
+    "SKOS",
+    "TEI",
+    "Wikidata",
+    "fanfiction"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://sappho-digital.com",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/laurauntner/sappho-digital",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://w3id.org/sappho-digital/ontology/",
+      "relation": "hasPart",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://w3id.org/sappho-digital/vocab/",
+      "relation": "hasPart",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/laurauntner/wikidata-to-cidoc-crm",
+      "relation": "isRelatedTo",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "Published in Berlin/Vienna, 2024–[2027]. Languages: German and English. Funded by the City of Vienna Culture (MA 7 Wissenschaft). The repository includes Saxon-HE, licensed separately under the Mozilla Public License 2.0. Much of the code was created or refined with the help of Claude Code."
+}
