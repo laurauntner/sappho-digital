@@ -107,8 +107,6 @@ frbroo:F38_Character skos:broadMatch intro:INT2_ActualizationOfFeature,
 
 postdata_core:Organisation skos:broadMatch ecrm:E74_Group .
 
-postdata_core:Organization skos:broadMatch ecrm:E74_Group .
-
 postdata_core:Person skos:closeMatch ecrm:E21_Person .
 
 postdata_core:Place skos:closeMatch ecrm:E53_Place .

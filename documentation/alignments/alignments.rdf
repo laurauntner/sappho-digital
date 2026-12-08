@@ -261,9 +261,6 @@
   <rdf:Description rdf:about="https://ontology.golemlab.eu/G14_Narrative-Stoff">
     <skos:broadMatch rdf:resource="https://w3id.org/lso/intro/INT_Plot"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://postdata.linhd.uned.es/ontology/postdata-core#Organization">
-    <skos:broadMatch rdf:resource="http://erlangen-crm.org/current/E74_Group"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://intertextuality.org/abstract#Mediator">
     <skos:narrowMatch rdf:resource="https://w3id.org/lso/intro/INT4_Feature"/>
     <skos:narrowMatch rdf:resource="https://w3id.org/lso/intro/INT21_TextPassage"/>
