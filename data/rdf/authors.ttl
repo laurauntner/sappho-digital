@@ -97,6 +97,10 @@
     rdfs:label "1576-01-19"^^xsd:date ;
     ecrm:P4i_is_time-span_of <https://sappho-digital.com/death/author_6cc9f98c> .
 
+<https://sappho-digital.com/timespan/15830315> a ecrm:E52_Time-Span ;
+    rdfs:label "1583-03-15"^^xsd:date ;
+    ecrm:P4i_is_time-span_of <https://sappho-digital.com/birth/author_a455787b> .
+
 <https://sappho-digital.com/timespan/15851011> a ecrm:E52_Time-Span ;
     rdfs:label "1585-10-11"^^xsd:date ;
     ecrm:P4i_is_time-span_of <https://sappho-digital.com/birth/author_012dbb67> .
@@ -132,10 +136,6 @@
 <https://sappho-digital.com/timespan/16000000> a ecrm:E52_Time-Span ;
     rdfs:label "1600-00-00" ;
     ecrm:P4i_is_time-span_of <https://sappho-digital.com/birth/author_7c5c7291> .
-
-<https://sappho-digital.com/timespan/16000101> a ecrm:E52_Time-Span ;
-    rdfs:label "1600-01-01"^^xsd:date ;
-    ecrm:P4i_is_time-span_of <https://sappho-digital.com/birth/author_a455787b> .
 
 <https://sappho-digital.com/timespan/16050729> a ecrm:E52_Time-Span ;
     rdfs:label "1605-07-29"^^xsd:date ;
@@ -6146,13 +6146,6 @@
     ecrm:P98_brought_into_life <https://sappho-digital.com/person/author_2308f519> ;
     prov:wasDerivedFrom <https://www.wikidata.org/entity/Q138661019> .
 
-<https://sappho-digital.com/birth/author_260cada1> a ecrm:E67_Birth ;
-    rdfs:label "Geburt von Heinrich Zirndorf"@de,
-        "Birth of Heinrich Zirndorf"@en ;
-    ecrm:P4_has_time-span <https://sappho-digital.com/timespan/18290101> ;
-    ecrm:P98_brought_into_life <https://sappho-digital.com/person/author_260cada1> ;
-    prov:wasDerivedFrom <https://www.wikidata.org/entity/Q81310569> .
-
 <https://sappho-digital.com/birth/author_39519faa> a ecrm:E67_Birth ;
     rdfs:label "Geburt von Käthe H. Fleckenstein"@de,
         "Birth of Käthe H. Fleckenstein"@en ;
@@ -6341,13 +6334,6 @@
     ecrm:P100_was_death_of <https://sappho-digital.com/person/author_1f7bb685> ;
     ecrm:P4_has_time-span <https://sappho-digital.com/timespan/18020101> ;
     prov:wasDerivedFrom <https://www.wikidata.org/entity/Q94989682> .
-
-<https://sappho-digital.com/death/author_260cada1> a ecrm:E69_Death ;
-    rdfs:label "Tod von Heinrich Zirndorf"@de,
-        "Death of Heinrich Zirndorf"@en ;
-    ecrm:P100_was_death_of <https://sappho-digital.com/person/author_260cada1> ;
-    ecrm:P4_has_time-span <https://sappho-digital.com/timespan/18930101> ;
-    prov:wasDerivedFrom <https://www.wikidata.org/entity/Q81310569> .
 
 <https://sappho-digital.com/death/author_26c71d20> a ecrm:E69_Death ;
     rdfs:label "Tod von Carl Anton von Gruber"@de,
@@ -7258,11 +7244,6 @@
 <https://sappho-digital.com/identifier/116116331> a ecrm:E42_Identifier ;
     rdfs:label "116116331" ;
     ecrm:P1i_identifies <https://sappho-digital.com/person/author_cbc43ec0> ;
-    ecrm:P2_has_type <https://sappho-digital.com/id_type/gnd> .
-
-<https://sappho-digital.com/identifier/1161221913> a ecrm:E42_Identifier ;
-    rdfs:label "1161221913" ;
-    ecrm:P1i_identifies <https://sappho-digital.com/person/author_a455787b> ;
     ecrm:P2_has_type <https://sappho-digital.com/id_type/gnd> .
 
 <https://sappho-digital.com/identifier/11613156X> a ecrm:E42_Identifier ;
@@ -10368,11 +10349,6 @@
 <https://sappho-digital.com/identifier/276947108> a ecrm:E42_Identifier ;
     rdfs:label "276947108" ;
     ecrm:P1i_identifies <https://sappho-digital.com/person/author_9c0e35cb> ;
-    ecrm:P2_has_type <https://sappho-digital.com/id_type/viaf> .
-
-<https://sappho-digital.com/identifier/2772152932543709830008> a ecrm:E42_Identifier ;
-    rdfs:label "2772152932543709830008" ;
-    ecrm:P1i_identifies <https://sappho-digital.com/person/author_a455787b> ;
     ecrm:P2_has_type <https://sappho-digital.com/id_type/viaf> .
 
 <https://sappho-digital.com/identifier/27807484> a ecrm:E42_Identifier ;
@@ -22130,6 +22106,11 @@
     ecrm:P1i_identifies <https://sappho-digital.com/place/place_q430449> ;
     ecrm:P2_has_type <https://sappho-digital.com/id_type/sappho-digital> .
 
+<https://sappho-digital.com/identifier/place_q43196> a ecrm:E42_Identifier ;
+    rdfs:label "place_q43196" ;
+    ecrm:P1i_identifies <https://sappho-digital.com/place/place_q43196> ;
+    ecrm:P2_has_type <https://sappho-digital.com/id_type/sappho-digital> .
+
 <https://sappho-digital.com/identifier/place_q433187> a ecrm:E42_Identifier ;
     rdfs:label "place_q433187" ;
     ecrm:P1i_identifies <https://sappho-digital.com/place/place_q433187> ;
@@ -24267,13 +24248,6 @@
     ecrm:P7i_witnessed <https://sappho-digital.com/birth/author_3f92e64c> ;
     owl:sameAs <https://www.wikidata.org/entity/Q303015> .
 
-<https://sappho-digital.com/place/place_q3075> a ecrm:E53_Place ;
-    rdfs:label "Fürth"@de,
-        "Fürth"@en ;
-    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/place_q3075> ;
-    ecrm:P7i_witnessed <https://sappho-digital.com/birth/author_2f4449aa> ;
-    owl:sameAs <https://www.wikidata.org/entity/Q3075> .
-
 <https://sappho-digital.com/place/place_q30764762> a ecrm:E53_Place ;
     rdfs:label "Schloss Zdislawitz"@de,
         "Schloss Zdislawitz"@en ;
@@ -24567,6 +24541,13 @@
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/place_q430449> ;
     ecrm:P7i_witnessed <https://sappho-digital.com/death/author_b6688b19> ;
     owl:sameAs <https://www.wikidata.org/entity/Q430449> .
+
+<https://sappho-digital.com/place/place_q43196> a ecrm:E53_Place ;
+    rdfs:label "Cincinnati"@de,
+        "Cincinnati"@en ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/place_q43196> ;
+    ecrm:P7i_witnessed <https://sappho-digital.com/death/author_260cada1> ;
+    owl:sameAs <https://www.wikidata.org/entity/Q43196> .
 
 <https://sappho-digital.com/place/place_q433187> a ecrm:E53_Place ;
     rdfs:label "Alt Olvenstedt"@de,
@@ -26455,6 +26436,14 @@
     ecrm:P7_took_place_at <https://sappho-digital.com/place/place_e575530b> ;
     ecrm:P98_brought_into_life <https://sappho-digital.com/person/author_24ebe8ef> ;
     prov:wasDerivedFrom <https://www.wikidata.org/entity/Q18456> .
+
+<https://sappho-digital.com/birth/author_260cada1> a ecrm:E67_Birth ;
+    rdfs:label "Geburt von Heinrich Zirndorf"@de,
+        "Birth of Heinrich Zirndorf"@en ;
+    ecrm:P4_has_time-span <https://sappho-digital.com/timespan/18290101> ;
+    ecrm:P7_took_place_at <https://sappho-digital.com/place/place_q3075> ;
+    ecrm:P98_brought_into_life <https://sappho-digital.com/person/author_260cada1> ;
+    prov:wasDerivedFrom <https://www.wikidata.org/entity/Q81310569> .
 
 <https://sappho-digital.com/birth/author_268fcc92> a ecrm:E67_Birth ;
     rdfs:label "Geburt von Bartholomäus Ringwaldt"@de,
@@ -28531,7 +28520,7 @@
 <https://sappho-digital.com/birth/author_a455787b> a ecrm:E67_Birth ;
     rdfs:label "Geburt von Heinrich Klose"@de,
         "Birth of Heinrich Klose"@en ;
-    ecrm:P4_has_time-span <https://sappho-digital.com/timespan/16000101> ;
+    ecrm:P4_has_time-span <https://sappho-digital.com/timespan/15830315> ;
     ecrm:P7_took_place_at <https://sappho-digital.com/place/place_q387396> ;
     ecrm:P98_brought_into_life <https://sappho-digital.com/person/author_a455787b> ;
     prov:wasDerivedFrom <https://www.wikidata.org/entity/Q1451352> .
@@ -30447,6 +30436,14 @@
     ecrm:P4_has_time-span <https://sappho-digital.com/timespan/19140621> ;
     ecrm:P7_took_place_at <https://sappho-digital.com/place/place_95b8315b> ;
     prov:wasDerivedFrom <https://www.wikidata.org/entity/Q18456> .
+
+<https://sappho-digital.com/death/author_260cada1> a ecrm:E69_Death ;
+    rdfs:label "Tod von Heinrich Zirndorf"@de,
+        "Death of Heinrich Zirndorf"@en ;
+    ecrm:P100_was_death_of <https://sappho-digital.com/person/author_260cada1> ;
+    ecrm:P4_has_time-span <https://sappho-digital.com/timespan/18930101> ;
+    ecrm:P7_took_place_at <https://sappho-digital.com/place/place_q43196> ;
+    prov:wasDerivedFrom <https://www.wikidata.org/entity/Q81310569> .
 
 <https://sappho-digital.com/death/author_268fcc92> a ecrm:E69_Death ;
     rdfs:label "Tod von Bartholomäus Ringwaldt"@de,
@@ -33547,6 +33544,14 @@
     ecrm:P7i_witnessed <https://sappho-digital.com/birth/author_c2fce185>,
         <https://sappho-digital.com/birth/author_e68bfecf> ;
     owl:sameAs <https://www.wikidata.org/entity/Q2978> .
+
+<https://sappho-digital.com/place/place_q3075> a ecrm:E53_Place ;
+    rdfs:label "Fürth"@de,
+        "Fürth"@en ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/place_q3075> ;
+    ecrm:P7i_witnessed <https://sappho-digital.com/birth/author_260cada1>,
+        <https://sappho-digital.com/birth/author_2f4449aa> ;
+    owl:sameAs <https://www.wikidata.org/entity/Q3075> .
 
 <https://sappho-digital.com/place/place_q3138> a ecrm:E53_Place ;
     rdfs:label "Trier"@de,
@@ -37077,6 +37082,21 @@
         <https://dbpedia.org/resource/Daniela_Danz>,
         <https://viaf.org/viaf/42139895>,
         <https://www.wikidata.org/entity/Q1163355> .
+
+<https://sappho-digital.com/person/author_a455787b> a ecrm:E21_Person ;
+    rdfs:label "Heinrich Klose"@de ;
+    ecrm:P100i_died_in <https://sappho-digital.com/death/author_a455787b> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/12415364X>,
+        <https://sappho-digital.com/identifier/77240844>,
+        <https://sappho-digital.com/identifier/Heinrich_Klose_(Kirchenlieddichter)>,
+        <https://sappho-digital.com/identifier/Q1451352>,
+        <https://sappho-digital.com/identifier/author_a455787b> ;
+    ecrm:P2_has_type <https://sappho-digital.com/gender/Q6581097> ;
+    ecrm:P98i_was_born <https://sappho-digital.com/birth/author_a455787b> ;
+    owl:sameAs <https://d-nb.info/gnd/12415364X>,
+        <https://dbpedia.org/resource/Heinrich_Klose_(Kirchenlieddichter)>,
+        <https://viaf.org/viaf/77240844>,
+        <https://www.wikidata.org/entity/Q1451352> .
 
 <https://sappho-digital.com/person/author_acae0b75> a ecrm:E21_Person ;
     rdfs:label "Christian Steinbacher"@de ;
@@ -42211,25 +42231,6 @@
         <https://viaf.org/viaf/59543001>,
         <https://www.wikidata.org/entity/Q103704> .
 
-<https://sappho-digital.com/person/author_a455787b> a ecrm:E21_Person ;
-    rdfs:label "Heinrich Klose"@de ;
-    ecrm:P100i_died_in <https://sappho-digital.com/death/author_a455787b> ;
-    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/1161221913>,
-        <https://sappho-digital.com/identifier/12415364X>,
-        <https://sappho-digital.com/identifier/2772152932543709830008>,
-        <https://sappho-digital.com/identifier/77240844>,
-        <https://sappho-digital.com/identifier/Heinrich_Klose_(Kirchenlieddichter)>,
-        <https://sappho-digital.com/identifier/Q1451352>,
-        <https://sappho-digital.com/identifier/author_a455787b> ;
-    ecrm:P2_has_type <https://sappho-digital.com/gender/Q6581097> ;
-    ecrm:P98i_was_born <https://sappho-digital.com/birth/author_a455787b> ;
-    owl:sameAs <https://d-nb.info/gnd/1161221913>,
-        <https://d-nb.info/gnd/12415364X>,
-        <https://dbpedia.org/resource/Heinrich_Klose_(Kirchenlieddichter)>,
-        <https://viaf.org/viaf/2772152932543709830008>,
-        <https://viaf.org/viaf/77240844>,
-        <https://www.wikidata.org/entity/Q1451352> .
-
 <https://sappho-digital.com/person/author_a58ca455> a ecrm:E21_Person ;
     rdfs:label "Ida Hahn-Hahn"@de ;
     ecrm:P100i_died_in <https://sappho-digital.com/death/author_a58ca455> ;
@@ -44321,7 +44322,6 @@
         <https://sappho-digital.com/identifier/2734181>,
         <https://sappho-digital.com/identifier/2747148390829510830001>,
         <https://sappho-digital.com/identifier/276947108>,
-        <https://sappho-digital.com/identifier/2772152932543709830008>,
         <https://sappho-digital.com/identifier/27807484>,
         <https://sappho-digital.com/identifier/27839141>,
         <https://sappho-digital.com/identifier/27844974>,
@@ -45443,7 +45443,6 @@
         <https://sappho-digital.com/identifier/116063653>,
         <https://sappho-digital.com/identifier/116078774>,
         <https://sappho-digital.com/identifier/116116331>,
-        <https://sappho-digital.com/identifier/1161221913>,
         <https://sappho-digital.com/identifier/11613156X>,
         <https://sappho-digital.com/identifier/116156031>,
         <https://sappho-digital.com/identifier/1161769021>,
@@ -46813,6 +46812,7 @@
         <https://sappho-digital.com/identifier/place_q4126>,
         <https://sappho-digital.com/identifier/place_q4225>,
         <https://sappho-digital.com/identifier/place_q430449>,
+        <https://sappho-digital.com/identifier/place_q43196>,
         <https://sappho-digital.com/identifier/place_q433187>,
         <https://sappho-digital.com/identifier/place_q433253>,
         <https://sappho-digital.com/identifier/place_q44840>,

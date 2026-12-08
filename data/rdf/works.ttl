@@ -1662,8 +1662,8 @@
     rdfs:seeAlso <https://www.deutschestextarchiv.de/book/view/platen_gedichte_1828> .
 
 <https://sappho-digital.com/digital/bibl_8ebf0c28> a ecrm:E73_Information_Object ;
-    rdfs:label "Digitale Kopie von Theaterg’schichten durch Liebe, Intrige, Geld und Dummheit. Posse mit Gesang in zwei Akten"@de,
-        "Digital Copy of Theaterg’schichten durch Liebe, Intrige, Geld und Dummheit. Posse mit Gesang in zwei Akten"@en ;
+    rdfs:label "Digitale Kopie von Theaterg’schichten durch Liebe, Intrigue, Geld und Dummheit. Posse mit Gesang in zwei Akten"@de,
+        "Digital Copy of Theaterg’schichten durch Liebe, Intrigue, Geld und Dummheit. Posse mit Gesang in zwei Akten"@en ;
     ecrm:P130_shows_features_of <https://sappho-digital.com/expression/bibl_8ebf0c28> ;
     rdfs:seeAlso <https://books.google.com/books?id=CbtoAAAAcAAJ> .
 
@@ -4152,7 +4152,7 @@ Philosophen zu Sanssouci"""@en ;
     ecrm:P102i_is_title_of <https://sappho-digital.com/expression/bibl_00e10174> .
 
 <https://sappho-digital.com/title/expression/bibl_00e9aff1> a ecrm:E35_Title ;
-    rdfs:label "Von den plejaden her vierzehn gedichte im hinblick auf Lesbos"@de ;
+    rdfs:label "Von den plejaden her vierzehn gedichte im hinblick auf lesbos"@de ;
     ecrm:P102i_is_title_of <https://sappho-digital.com/expression/bibl_00e9aff1> .
 
 <https://sappho-digital.com/title/expression/bibl_0111d6f5> a ecrm:E35_Title ;
@@ -6356,7 +6356,7 @@ Philosophen zu Sanssouci"""@en ;
     ecrm:P102i_is_title_of <https://sappho-digital.com/expression/bibl_8e8db76b> .
 
 <https://sappho-digital.com/title/expression/bibl_8ebf0c28> a ecrm:E35_Title ;
-    rdfs:label "Theaterg’schichten durch Liebe, Intrige, Geld und Dummheit. Posse mit Gesang in zwei Akten"@de ;
+    rdfs:label "Theaterg’schichten durch Liebe, Intrigue, Geld und Dummheit. Posse mit Gesang in zwei Akten"@de ;
     ecrm:P102i_is_title_of <https://sappho-digital.com/expression/bibl_8ebf0c28> .
 
 <https://sappho-digital.com/title/expression/bibl_8edba42e> a ecrm:E35_Title ;
@@ -9971,7 +9971,7 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern""
     ecrm:P102i_is_title_of <https://sappho-digital.com/manifestation/bibl_8e8089bd> .
 
 <https://sappho-digital.com/title/manifestation/bibl_8ebf0c28> a ecrm:E35_Title ;
-    rdfs:label "Theaterg’schichten durch Liebe, Intrige, Geld und Dummheit. Posse mit Gesang in zwei Akten"@de ;
+    rdfs:label "Theaterg’schichten durch Liebe, Intrigue, Geld und Dummheit. Posse mit Gesang in zwei Akten"@de ;
     ecrm:P102i_is_title_of <https://sappho-digital.com/manifestation/bibl_8ebf0c28> .
 
 <https://sappho-digital.com/title/manifestation/bibl_8f7960f9> a ecrm:E35_Title ;
@@ -13665,8 +13665,8 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern""
     lrmoo:R17_created <https://sappho-digital.com/expression/bibl_8e8db76b> .
 
 <https://sappho-digital.com/expression_creation/bibl_8ebf0c28> a lrmoo:F28_Expression_Creation ;
-    rdfs:label "Expressionserstellung von Theaterg’schichten durch Liebe, Intrige, Geld und Dummheit. Posse mit Gesang in zwei Akten"@de,
-        "Expression Creation of Theaterg’schichten durch Liebe, Intrige, Geld und Dummheit. Posse mit Gesang in zwei Akten"@en ;
+    rdfs:label "Expressionserstellung von Theaterg’schichten durch Liebe, Intrigue, Geld und Dummheit. Posse mit Gesang in zwei Akten"@de,
+        "Expression Creation of Theaterg’schichten durch Liebe, Intrigue, Geld und Dummheit. Posse mit Gesang in zwei Akten"@en ;
     ecrm:P14_carried_out_by <https://sappho-digital.com/person/author_e00f499f> ;
     lrmoo:R17_created <https://sappho-digital.com/expression/bibl_8ebf0c28> .
 
@@ -31729,7 +31729,7 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern""
     owl:sameAs <https://www.wikidata.org/entity/Q66314> .
 
 <https://sappho-digital.com/place/place_8c8dfa84> a ecrm:E53_Place ;
-    rdfs:label "Neustadt am Rübenberg"@de,
+    rdfs:label "Neustadt am Rübenberge"@de,
         "Neustadt am Rübenberge"@en ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/place_8c8dfa84> ;
     ecrm:P7i_witnessed <https://sappho-digital.com/manifestation_creation/bibl_d4b14eee> ;
@@ -31769,7 +31769,7 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern""
     owl:sameAs <https://www.wikidata.org/entity/Q156080> .
 
 <https://sappho-digital.com/place/place_98b13b5x> a ecrm:E53_Place ;
-    rdfs:label "Wheil am Rhein"@de,
+    rdfs:label "Weil am Rhein"@de,
         "Weil am Rhein"@en ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/place_98b13b5x> ;
     ecrm:P7i_witnessed <https://sappho-digital.com/manifestation_creation/bibl_31a193b7> ;
@@ -34100,8 +34100,8 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern""
     lrmoo:R17i_was_created_by <https://sappho-digital.com/expression_creation/bibl_feb31bf5> .
 
 <https://sappho-digital.com/expression_creation/bibl_00e9aff1> a lrmoo:F28_Expression_Creation ;
-    rdfs:label "Expressionserstellung von Von den plejaden her vierzehn gedichte im hinblick auf Lesbos"@de,
-        "Expression Creation of Von den plejaden her vierzehn gedichte im hinblick auf Lesbos"@en ;
+    rdfs:label "Expressionserstellung von Von den plejaden her vierzehn gedichte im hinblick auf lesbos"@de,
+        "Expression Creation of Von den plejaden her vierzehn gedichte im hinblick auf lesbos"@en ;
     ecrm:P14_carried_out_by <https://sappho-digital.com/person/author_547138e4> ;
     ecrm:P4_has_time-span <https://sappho-digital.com/timespan/1981> ;
     lrmoo:R17_created <https://sappho-digital.com/expression/bibl_00e9aff1> .
@@ -39990,7 +39990,7 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern""
     lrmoo:R4_embodies <https://sappho-digital.com/expression/bibl_35b8e8e5> .
 
 <https://sappho-digital.com/manifestation/bibl_8ebf0c28> a lrmoo:F3_Manifestation ;
-    rdfs:label "Theaterg’schichten durch Liebe, Intrige, Geld und Dummheit. Posse mit Gesang in zwei Akten"@de ;
+    rdfs:label "Theaterg’schichten durch Liebe, Intrigue, Geld und Dummheit. Posse mit Gesang in zwei Akten"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/manifestation/bibl_8ebf0c28> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/manifestation_bibl_8ebf0c28> ;
     lrmoo:R24i_was_created_through <https://sappho-digital.com/manifestation_creation/bibl_8ebf0c28> ;
@@ -43276,7 +43276,7 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern""
     lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_d45466bd> .
 
 <https://sappho-digital.com/expression/bibl_00e9aff1> a lrmoo:F2_Expression ;
-    rdfs:label "Von den plejaden her vierzehn gedichte im hinblick auf Lesbos"@de ;
+    rdfs:label "Von den plejaden her vierzehn gedichte im hinblick auf lesbos"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_00e9aff1> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_00e9aff1> ;
     ecrm:P2_has_type <https://sappho-digital.com/genre/Lyrik> ;
@@ -50893,8 +50893,8 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern""
     lrmoo:R24_created <https://sappho-digital.com/manifestation/bibl_8e8089bd> .
 
 <https://sappho-digital.com/manifestation_creation/bibl_8ebf0c28> a lrmoo:F30_Manifestation_Creation ;
-    rdfs:label "Manifestationserstellung von Theaterg’schichten durch Liebe, Intrige, Geld und Dummheit. Posse mit Gesang in zwei Akten"@de,
-        "Manifestation Creation of Theaterg’schichten durch Liebe, Intrige, Geld und Dummheit. Posse mit Gesang in zwei Akten"@en ;
+    rdfs:label "Manifestationserstellung von Theaterg’schichten durch Liebe, Intrigue, Geld und Dummheit. Posse mit Gesang in zwei Akten"@de,
+        "Manifestation Creation of Theaterg’schichten durch Liebe, Intrigue, Geld und Dummheit. Posse mit Gesang in zwei Akten"@en ;
     ecrm:P14_carried_out_by <https://sappho-digital.com/person/author_e00f499f>,
         <https://sappho-digital.com/publisher/publisher_2210b6d4> ;
     ecrm:P4_has_time-span <https://sappho-digital.com/timespan/1854> ;
@@ -55415,7 +55415,7 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern""
     lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_e5dc3632> .
 
 <https://sappho-digital.com/expression/bibl_8ebf0c28> a lrmoo:F2_Expression ;
-    rdfs:label "Theaterg’schichten durch Liebe, Intrige, Geld und Dummheit. Posse mit Gesang in zwei Akten"@de ;
+    rdfs:label "Theaterg’schichten durch Liebe, Intrigue, Geld und Dummheit. Posse mit Gesang in zwei Akten"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/expression/bibl_8ebf0c28> ;
     ecrm:P130i_features_are_also_found_on <https://sappho-digital.com/digital/bibl_8ebf0c28> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/bibl_8ebf0c28> ;
