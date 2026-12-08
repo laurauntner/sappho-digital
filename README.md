@@ -66,7 +66,7 @@ Further files directly in [`data/`](https://github.com/laurauntner/sappho-digita
 
 Ontology versions used in developing the [Sappho Digital Ontology](https://sappho-digital.com/ontology.html):
 
-- Erlangen CRM 240307 (based on [CIDOC CRM](https://cidoc-crm.org/) 7.1.3)
+- [Erlangen CRM](https://erlangen-crm.org/current-version) 240307 (based on [CIDOC CRM](https://cidoc-crm.org/) 7.1.3)
 - [LRMoo](https://repository.ifla.org/items/729b094a-92d6-4317-9dee-a300053ffdb4) 1.1.1
 - [INTRO](https://github.com/BOberreither/INTRO) 1.0
 
