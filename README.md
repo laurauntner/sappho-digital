@@ -10,7 +10,7 @@ For a full project description, see the **[project website](https://sappho-digit
 
 ## Citation
 
-> Laura Untner: *Sappho Digital. Die literarische Sappho-Rezeption im deutschsprachigen Raum.* Berlin/Vienna 2024–[2027], https://sappho-digital.com, https://doi.org/10.5281/zenodo.24942436.
+> Laura Untner: *Sappho Digital. Die literarische Sappho-Rezeption im deutschsprachigen Raum.* Berlin/Vienna 2024–[2027], https://sappho-digital.com / https://doi.org/10.5281/zenodo.24942436.
 
 <details>
 <summary>BibTeX</summary>
