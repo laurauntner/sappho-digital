@@ -51,16 +51,16 @@
                         world,</item>
                     <item>a formal <hi rend="bold">ontology</hi> for the machine-readable modelling
                         of detailed knowledge about literary reception histories,</item>
-                    <item>a <hi rend="bold">semantic graph</hi> holding this detailed knowledge about
-                        99 sample reception testimonies and 165 Sappho fragments and their
+                    <item>a <hi rend="bold">semantic graph</hi> holding this detailed knowledge
+                        about 99 sample reception testimonies and 165 Sappho fragments and their
                         intertextual relationships, as well as</item>
                     <item>a controlled <hi rend="bold">vocabulary</hi> for classifying recurring
                         elements in the literary reception of Sappho.</item>
                 </list>
                 <p>This data is analysed and presented in various ways. An <hi rend="bold"
                         >overview</hi> of all the components of the website can be found <ref
-                        target="orientierung.html">here</ref>. Notes on the exemplary analysis can be
-                    read <ref target="analyse.html">here</ref>. </p>
+                        target="orientierung.html">here</ref>. Notes on the exemplary analysis can
+                    be read <ref target="analyse.html">here</ref>. </p>
                 <p>Full texts of the reception testimonies are never provided. A selection of texts
                     can be found in the volume <hi rend="italics"><ref
                             target="https://verlag.koenigshausen-neumann.de/product/9783826077418-sappho/"
@@ -79,7 +79,9 @@
                 <head>Suggested Citation</head>
                 <p>Laura Untner: Sappho Digital. Die literarische Sappho-Rezeption im
                     deutschsprachigen Raum. Berlin/Wien 2024–[2027], <ref
-                        target="https://sappho-digital.com">https://sappho-digital.com</ref>.</p>
+                        target="https://sappho-digital.com">https://sappho-digital.com</ref> / <ref
+                        target="https://doi.org/10.5281/zenodo.24942436"
+                        >https://doi.org/10.5281/zenodo.24942436</ref>.</p>
                 <p>To ensure better reproducibility, it is advisable to state the date of the data’s
                     last update, given in the bottom line of the website.</p>
             </div>
@@ -87,20 +89,21 @@
                 <head>About Me: Laura Untner</head>
                 <p>I am a doctoral candidate at the <ref
                         target="https://www.geisteswissenschaften.fu-berlin.de/friedrichschlegel/index.html"
-                        >Friedrich Schlegel Graduate School for Literary Studies</ref> and a research
-                    associate at <ref target="https://www.fu-berlin.de/">Freie Universität
+                        >Friedrich Schlegel Graduate School for Literary Studies</ref> and a
+                    research associate at <ref target="https://www.fu-berlin.de/">Freie Universität
                         Berlin</ref>. A detailed overview of my work – research interests,
                     publications, talks, teaching, and more – can be found on my <ref
-                        target="https://laurauntner.github.io/website/">website</ref>.
-                    For questions, feel free to reach me at <ref
+                        target="https://laurauntner.github.io/website/">website</ref>. For
+                    questions, feel free to reach me at <ref
                         target="mailto:laura.untner@fu-berlin.de"
-                        >laura.untner@fu-berlin.de</ref>.</p>
+                    >laura.untner@fu-berlin.de</ref>.</p>
             </div>
             <div>
                 <head>Contact</head>
                 <p>Do you know of a literary text from the German-speaking world that has to do with
                     Sappho but is not listed here? I am very grateful for tips of any kind: <ref
-                        target="mailto:laura.untner@fu-berlin.de">laura.untner@fu-berlin.de</ref>.</p>
+                        target="mailto:laura.untner@fu-berlin.de"
+                    >laura.untner@fu-berlin.de</ref>.</p>
                 <p>Have you found a suggestion for improvement or even an error? I would be glad to
                     hear about that too. The best way is to open an issue on <ref
                         target="https://github.com/laurauntner/sappho-digital/issues">GitHub</ref>
