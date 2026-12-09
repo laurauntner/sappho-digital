@@ -14274,6 +14274,11 @@
         "Interpretation of Intertextual Relation between Sappho and Ein apokaliptisches Fragment"@en ;
     intro:R17i_featureActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_4110fba1_bibl_b53e5151> .
 
+<https://sappho-digital.com/feature/interpretation/bibl_4110fba1_bibl_ba71b2e5> a intro:INT_Interpretation ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen Sappho und Sappho. Trauerspiel in fünf Aufzügen"@de,
+        "Interpretation of Intertextual Relation between Sappho and Sappho. Trauerspiel in fünf Aufzügen"@en ;
+    intro:R17i_featureActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_4110fba1_bibl_ba71b2e5> .
+
 <https://sappho-digital.com/feature/interpretation/bibl_4110fba1_bibl_c908fde2> a intro:INT_Interpretation ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Sappho und Lob der Dichterinnen"@de,
         "Interpretation of Intertextual Relation between Sappho and Lob der Dichterinnen"@en ;
@@ -38840,11 +38845,6 @@
     rdfs:label "Interpretation der intertextuellen Relation zwischen Sappho. Trauerspiel in fünf Aufzügen und Die moderne Sappho. Ein musikalisch-dramatisches Durcheinander ohne Sinn und ohne Verstand. Bestehend aus zwei Akten und einem monodramatischen Finale"@de,
         "Interpretation of Intertextual Relation between Sappho. Trauerspiel in fünf Aufzügen and Die moderne Sappho. Ein musikalisch-dramatisches Durcheinander ohne Sinn und ohne Verstand. Bestehend aus zwei Akten und einem monodramatischen Finale"@en ;
     intro:R17i_featureActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_ba71b2e5_bibl_339f7bbc> .
-
-<https://sappho-digital.com/feature/interpretation/bibl_ba71b2e5_bibl_4110fba1> a intro:INT_Interpretation ;
-    rdfs:label "Interpretation der intertextuellen Relation zwischen Sappho. Trauerspiel in fünf Aufzügen und Sappho"@de,
-        "Interpretation of Intertextual Relation between Sappho. Trauerspiel in fünf Aufzügen and Sappho"@en ;
-    intro:R17i_featureActualizedIn <https://sappho-digital.com/actualization/interpretation/bibl_ba71b2e5_bibl_4110fba1> .
 
 <https://sappho-digital.com/feature/interpretation/bibl_ba71b2e5_bibl_458b7c88> a intro:INT_Interpretation ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Sappho. Trauerspiel in fünf Aufzügen und Sappho und Phaon"@de,
@@ -76270,6 +76270,12 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_4110fba1_bibl_b53e5151> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b53e5151> .
 
+<https://sappho-digital.com/actualization/interpretation/bibl_4110fba1_bibl_ba71b2e5> a intro:INT2_ActualizationOfFeature ;
+    rdfs:label "Interpretation der intertextuellen Relation zwischen Sappho und Sappho. Trauerspiel in fünf Aufzügen"@de,
+        "Interpretation of Intertextual Relation between Sappho and Sappho. Trauerspiel in fünf Aufzügen"@en ;
+    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_4110fba1_bibl_ba71b2e5> ;
+    intro:R21_identifies <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5> .
+
 <https://sappho-digital.com/actualization/interpretation/bibl_4110fba1_bibl_c908fde2> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Sappho und Lob der Dichterinnen"@de,
         "Interpretation of Intertextual Relation between Sappho and Lob der Dichterinnen"@en ;
@@ -105720,12 +105726,6 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_ba71b2e5_bibl_339f7bbc> ;
     intro:R21_identifies <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_339f7bbc> .
 
-<https://sappho-digital.com/actualization/interpretation/bibl_ba71b2e5_bibl_4110fba1> a intro:INT2_ActualizationOfFeature ;
-    rdfs:label "Interpretation der intertextuellen Relation zwischen Sappho. Trauerspiel in fünf Aufzügen und Sappho"@de,
-        "Interpretation of Intertextual Relation between Sappho. Trauerspiel in fünf Aufzügen and Sappho"@en ;
-    intro:R17_actualizesFeature <https://sappho-digital.com/feature/interpretation/bibl_ba71b2e5_bibl_4110fba1> ;
-    intro:R21_identifies <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1> .
-
 <https://sappho-digital.com/actualization/interpretation/bibl_ba71b2e5_bibl_458b7c88> a intro:INT2_ActualizationOfFeature ;
     rdfs:label "Interpretation der intertextuellen Relation zwischen Sappho. Trauerspiel in fünf Aufzügen und Sappho und Phaon"@de,
         "Interpretation of Intertextual Relation between Sappho. Trauerspiel in fünf Aufzügen and Sappho und Phaon"@en ;
@@ -129586,8 +129586,8 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/relation/bibl_a0bace6b_bibl_0491bde2> .
 
 <https://sappho-digital.com/actualization/topic/bibl_4110fba1_topic_61418e73ecf18fa9> intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_4110fba1> ;
-    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_63209746_bibl_4110fba1>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
+    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
+        <https://sappho-digital.com/relation/bibl_63209746_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ec11b447_bibl_4110fba1> .
 
 <https://sappho-digital.com/actualization/topic/bibl_4e970562_topic_216c06ff845256fe> intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_4e970562> ;
@@ -129626,8 +129626,8 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/relation/bibl_a0bace6b_bibl_936bf0a5> .
 
 <https://sappho-digital.com/actualization/topic/bibl_ba71b2e5_topic_61418e73ecf18fa9> intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_ba71b2e5> ;
-    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_63209746_bibl_ba71b2e5>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
+    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
+        <https://sappho-digital.com/relation/bibl_63209746_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_ec11b447_bibl_ba71b2e5> .
 
 <https://sappho-digital.com/actualization/topic/bibl_ec11b447_topic_61418e73ecf18fa9> intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_ec11b447> ;
@@ -132858,17 +132858,6 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_3363e3bf_sappho-work> ;
     intro:R24_hasRelatedEntity <https://sappho-digital.com/expression/bibl_3363e3bf>,
         <https://sappho-digital.com/work/sappho-work> .
-
-<https://sappho-digital.com/relation/bibl_339f7bbc_bibl_ba71b2e5> a intro:INT31_IntertextualRelation ;
-    rdfs:label "Intertextuelle Relation zwischen Die moderne Sappho. Ein musikalisch-dramatisches Durcheinander ohne Sinn und ohne Verstand. Bestehend aus zwei Akten und einem monodramatischen Finale und Sappho. Trauerspiel in fünf Aufzügen"@de,
-        "Intertextual Relation between Die moderne Sappho. Ein musikalisch-dramatisches Durcheinander ohne Sinn und ohne Verstand. Bestehend aus zwei Akten und einem monodramatischen Finale and Sappho. Trauerspiel in fünf Aufzügen"@en ;
-    rdfs:comment "Für die Analyse wurden für Die moderne Sappho. Ein musikalisch-dramatisches Durcheinander ohne Sinn und ohne Verstand. Bestehend aus zwei Akten und einem monodramatischen Finale die Seite(n) 144–146 aus der Anthologie bzw. S. 59–62 aus dem Erstdruck sowie für Sappho. Trauerspiel in fünf Aufzügen die Seite(n) 137–143 aus der Anthologie bzw. S. 121–127 aus dem Erstdruck herangezogen."@de,
-        "The analysis is based on for Die moderne Sappho. Ein musikalisch-dramatisches Durcheinander ohne Sinn und ohne Verstand. Bestehend aus zwei Akten und einem monodramatischen Finale page(s) 144–146 from the anthology and p. 59–62 from the first print edition and for Sappho. Trauerspiel in fünf Aufzügen page(s) 137–143 from the anthology and p. 121–127 from the first print edition."@en ;
-    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_339f7bbc_bibl_ba71b2e5> ;
-    intro:R22i_relationIsBasedOnSimilarity <https://sappho-digital.com/feature/work_ref/work_0b367126b900439f> ;
-    intro:R24_hasRelatedEntity <https://sappho-digital.com/actualization/work_ref/bibl_339f7bbc_work_0b367126b900439f>,
-        <https://sappho-digital.com/expression/bibl_339f7bbc>,
-        <https://sappho-digital.com/expression/bibl_ba71b2e5> .
 
 <https://sappho-digital.com/relation/bibl_339f7bbc_sappho-work> a intro:INT31_IntertextualRelation ;
     rdfs:label "Intertextuelle Relation zwischen Die moderne Sappho. Ein musikalisch-dramatisches Durcheinander ohne Sinn und ohne Verstand. Bestehend aus zwei Akten und einem monodramatischen Finale und Sapphos Werk"@de,
@@ -142242,9 +142231,9 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
         <https://sappho-digital.com/relation/bibl_a0bace6b_bibl_0491bde2>,
         <https://sappho-digital.com/relation/bibl_a0bace6b_bibl_936bf0a5> .
 
-<https://sappho-digital.com/feature/topic/topic_61418e73ecf18fa9> intro:R22_providesSimilarityForRelation <https://sappho-digital.com/relation/bibl_63209746_bibl_4110fba1>,
+<https://sappho-digital.com/feature/topic/topic_61418e73ecf18fa9> intro:R22_providesSimilarityForRelation <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
+        <https://sappho-digital.com/relation/bibl_63209746_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_63209746_bibl_ba71b2e5>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ec11b447_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ec11b447_bibl_63209746>,
         <https://sappho-digital.com/relation/bibl_ec11b447_bibl_ba71b2e5> .
@@ -147876,6 +147865,19 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     lrmoo:R4i_is_embodied_in <https://sappho-digital.com/manifestation/bibl_875c617n_1954> ;
     intro:R13i_isReferringEntity <https://sappho-digital.com/relation/bibl_ffc59e54_sappho-work> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_ffc59e54_sappho-work> .
+
+<https://sappho-digital.com/relation/bibl_339f7bbc_bibl_ba71b2e5> a intro:INT31_IntertextualRelation ;
+    rdfs:label "Intertextuelle Relation zwischen Die moderne Sappho. Ein musikalisch-dramatisches Durcheinander ohne Sinn und ohne Verstand. Bestehend aus zwei Akten und einem monodramatischen Finale und Sappho. Trauerspiel in fünf Aufzügen"@de,
+        "Intertextual Relation between Die moderne Sappho. Ein musikalisch-dramatisches Durcheinander ohne Sinn und ohne Verstand. Bestehend aus zwei Akten und einem monodramatischen Finale and Sappho. Trauerspiel in fünf Aufzügen"@en ;
+    rdfs:comment "Für die Analyse wurden für Die moderne Sappho. Ein musikalisch-dramatisches Durcheinander ohne Sinn und ohne Verstand. Bestehend aus zwei Akten und einem monodramatischen Finale die Seite(n) 144–146 aus der Anthologie bzw. S. 59–62 aus dem Erstdruck sowie für Sappho. Trauerspiel in fünf Aufzügen die Seite(n) 137–143 aus der Anthologie bzw. S. 121–127 aus dem Erstdruck herangezogen."@de,
+        "The analysis is based on for Die moderne Sappho. Ein musikalisch-dramatisches Durcheinander ohne Sinn und ohne Verstand. Bestehend aus zwei Akten und einem monodramatischen Finale page(s) 144–146 from the anthology and p. 59–62 from the first print edition and for Sappho. Trauerspiel in fünf Aufzügen page(s) 137–143 from the anthology and p. 121–127 from the first print edition."@en ;
+    intro:R12_hasReferredToEntity <https://sappho-digital.com/expression/bibl_ba71b2e5> ;
+    intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_339f7bbc> ;
+    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_339f7bbc_bibl_ba71b2e5> ;
+    intro:R22i_relationIsBasedOnSimilarity <https://sappho-digital.com/feature/work_ref/work_0b367126b900439f> ;
+    intro:R24_hasRelatedEntity <https://sappho-digital.com/actualization/work_ref/bibl_339f7bbc_work_0b367126b900439f>,
+        <https://sappho-digital.com/expression/bibl_339f7bbc>,
+        <https://sappho-digital.com/expression/bibl_ba71b2e5> .
 
 <https://sappho-digital.com/relation/bibl_5aa55e45_bibl_sappho_150> a intro:INT31_IntertextualRelation ;
     rdfs:label "Intertextuelle Relation zwischen Sappho. Ein dramatisches Gedicht und Fragment 150 Voigt"@de,
@@ -217897,11 +217899,11 @@ Philosophen zu Sanssouci"""@de ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_00e9aff1_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_0434022c>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_684109f1>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_sappho_21351_9-12_21376r_1-8>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_sappho_44>,
         <https://sappho-digital.com/relation/bibl_5f1d7d40_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_63209746_bibl_4110fba1>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_cbfea792_bibl_4110fba1> .
 
 <https://sappho-digital.com/actualization/motif/bibl_458b7c88_motif_637a4ceb95c9c2f5> intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_458b7c88> ;
@@ -218027,10 +218029,10 @@ Philosophen zu Sanssouci"""@de ;
 
 <https://sappho-digital.com/actualization/motif/bibl_ba71b2e5_motif_d46b25ce34a468d0> intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_ba71b2e5> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_00e9aff1_bibl_ba71b2e5>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_5f1d7d40_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_63209746_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_0434022c>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_684109f1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_sappho_21351_9-12_21376r_1-8>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_sappho_44>,
@@ -218415,8 +218417,8 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_5283cfa8>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b0693a0e>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_d85ade6a>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_cbfea792_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_e745799e_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ec11b447_bibl_4110fba1> .
@@ -218456,7 +218458,7 @@ Philosophen zu Sanssouci"""@de ;
 
 <https://sappho-digital.com/actualization/plot/bibl_ba71b2e5_plot_42557e8d70c24751> intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_ba71b2e5> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_3d6a534d_bibl_ba71b2e5>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5283cfa8>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_b0693a0e>,
@@ -219295,8 +219297,8 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_0434022c>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b53e5151>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_b695354d_bibl_4110fba1>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_e58bccae_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_e745799e_bibl_4110fba1> .
 
@@ -219364,9 +219366,9 @@ Philosophen zu Sanssouci"""@de ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_2660d82e_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_31f96313_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_3761b97f_bibl_ba71b2e5>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_b695354d_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_0434022c>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_b53e5151>,
         <https://sappho-digital.com/relation/bibl_e58bccae_bibl_ba71b2e5>,
@@ -284039,10 +284041,10 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_9ade79f7>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_a717f073>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b0693a0e>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_d85ade6a>,
         <https://sappho-digital.com/relation/bibl_69a9167e_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_97722fa3_bibl_4110fba1>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_cbfea792_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_e745799e_bibl_4110fba1> .
 
@@ -284217,10 +284219,10 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_e745799e_bibl_b0693a0e> .
 
 <https://sappho-digital.com/actualization/character/bibl_ba71b2e5_character_person_c408a1bcd63c420f> intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_ba71b2e5> ;
-    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_69a9167e_bibl_ba71b2e5>,
+    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
+        <https://sappho-digital.com/relation/bibl_69a9167e_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_97722fa3_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_0434022c>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_458b7c88>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5aa55e45>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_632dac82>,
@@ -285132,6 +285134,7 @@ Philosophen zu Sanssouci"""@de ;
 <https://sappho-digital.com/actualization/motif/bibl_4110fba1_motif_6605a54f19f1346b> intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_4110fba1> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_4110fba1_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_69eddc38>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_db8dfab9>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_f7bb70af>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_sappho_101>,
@@ -285143,7 +285146,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_56775306_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_5ca5f0b6_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_5f1d7d40_bibl_4110fba1>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_cbfea792_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ebc1bb1f_bibl_4110fba1> .
 
@@ -285760,10 +285762,10 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_baaeb54e_bibl_b695354d> .
 
 <https://sappho-digital.com/actualization/motif/bibl_ba71b2e5_motif_6605a54f19f1346b> intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_ba71b2e5> ;
-    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_56775306_bibl_ba71b2e5>,
+    intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
+        <https://sappho-digital.com/relation/bibl_56775306_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_5ca5f0b6_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_5f1d7d40_bibl_ba71b2e5>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_69eddc38>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_db8dfab9>,
@@ -298532,6 +298534,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_69eddc38>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_8819a3b3>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_9ade79f7>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_d85ade6a>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_sappho_1>,
         <https://sappho-digital.com/relation/bibl_4fcb8123_bibl_4110fba1>,
@@ -298539,7 +298542,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_63209746_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_69a9167e_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_97722fa3_bibl_4110fba1>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_cbfea792_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_e2546c7f_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_e745799e_bibl_4110fba1>,
@@ -298747,12 +298749,12 @@ Philosophen zu Sanssouci"""@de ;
 
 <https://sappho-digital.com/actualization/plot/bibl_ba71b2e5_plot_cc6bf7467ad0c7cf> intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_ba71b2e5> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_31f96313_bibl_ba71b2e5>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4fcb8123_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_5f1d7d40_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_63209746_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_69a9167e_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_97722fa3_bibl_ba71b2e5>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5aa55e45>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_69eddc38>,
@@ -310379,12 +310381,12 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_a5039b6f>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_a717f073>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b0693a0e>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_d85ade6a>,
         <https://sappho-digital.com/relation/bibl_69a9167e_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_8665dcc5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_8ebf0c28_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_97722fa3_bibl_4110fba1>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_cbfea792_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_e745799e_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ec11b447_bibl_4110fba1> .
@@ -310728,12 +310730,12 @@ Philosophen zu Sanssouci"""@de ;
 <https://sappho-digital.com/actualization/person_ref/bibl_ba71b2e5_person_c408a1bcd63c420f> intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_ba71b2e5> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_1585db9d_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_3761b97f_bibl_ba71b2e5>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_69a9167e_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_8665dcc5_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_8ebf0c28_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_97722fa3_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_0434022c>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_458b7c88>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5283cfa8>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5aa55e45>,
@@ -319811,12 +319813,12 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_8df69e81>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_8fc572e2>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b0693a0e>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_d85ade6a>,
         <https://sappho-digital.com/relation/bibl_4422d6d6_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_5f1d7d40_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_63209746_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_926d0a7c_bibl_4110fba1>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_cbfea792_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_e2546c7f_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_e58bccae_bibl_4110fba1>,
@@ -320115,12 +320117,12 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_31f96313_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_3759bef5_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_3761b97f_bibl_ba71b2e5>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4422d6d6_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_5f1d7d40_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_63209746_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_926d0a7c_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_0434022c>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5aa55e45>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_69eddc38>,
@@ -320799,6 +320801,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_8fc572e2>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b53e5151>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4422d6d6_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_4e970562_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_5ca5f0b6_bibl_4110fba1>,
@@ -320806,7 +320809,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_69a9167e_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_8ab38a85_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_b695354d_bibl_4110fba1>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_cbfea792_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_e2546c7f_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_e58bccae_bibl_4110fba1>,
@@ -321874,6 +321876,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_31f96313_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_3759bef5_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_407a0d29_bibl_ba71b2e5>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4422d6d6_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4e970562_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_5ca5f0b6_bibl_ba71b2e5>,
@@ -321882,7 +321885,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_8ab38a85_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_b695354d_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_0643ca58>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_458b7c88>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_8fc572e2>,
@@ -327003,6 +327005,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_98b2a68e>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_9ade79f7>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_a5039b6f>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_d85ade6a>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_e2598fbd>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_sappho_129>,
@@ -327013,7 +327016,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_926d0a7c_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_97722fa3_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_b695354d_bibl_4110fba1>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_cbfea792_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_e745799e_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ec11b447_bibl_4110fba1> .
@@ -327496,6 +327498,7 @@ Philosophen zu Sanssouci"""@de ;
 
 <https://sappho-digital.com/actualization/topic/bibl_ba71b2e5_topic_ccb502909ffa7cd8> intro:R18i_actualizationFoundOn <https://sappho-digital.com/expression/bibl_ba71b2e5> ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_00e9aff1_bibl_ba71b2e5>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4e970562_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4fcb8123_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_5f1d7d40_bibl_ba71b2e5>,
@@ -327504,7 +327507,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_97722fa3_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_b695354d_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_0643ca58>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5aa55e45>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_69eddc38>,
@@ -340124,6 +340126,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_936bf0a5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b0693a0e>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b53a5020>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_c908fde2>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_d85ade6a>,
         <https://sappho-digital.com/relation/bibl_4e970562_bibl_4110fba1>,
@@ -340137,7 +340140,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_97722fa3_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_9ef5617d_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_a5889140_bibl_4110fba1>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_cbfea792_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_e745799e_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ebc1bb1f_bibl_4110fba1>,
@@ -340834,6 +340836,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_0a0e461e_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_31f96313_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_3d6a534d_bibl_ba71b2e5>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4e970562_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_56775306_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_5f1d7d40_bibl_ba71b2e5>,
@@ -340847,7 +340850,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_a5889140_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_2838b3d9>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_29dac241>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_458b7c88>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_69eddc38>,
@@ -344268,6 +344270,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_88439060>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_9ade79f7>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b0693a0e>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_d85ade6a>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_f7bb70af>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_sappho_139>,
@@ -344287,7 +344290,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_8ebf0c28_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_a5889140_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_b705febf_bibl_4110fba1>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_e58bccae_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_e745799e_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ebc1bb1f_bibl_4110fba1>,
@@ -344830,6 +344832,7 @@ Philosophen zu Sanssouci"""@de ;
     intro:R24i_isRelatedEntity <https://sappho-digital.com/relation/bibl_0bd2c59f_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_1bf78f84_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_3d6a534d_bibl_ba71b2e5>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4e970562_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_5f1d7d40_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_63209746_bibl_ba71b2e5>,
@@ -344838,7 +344841,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_a5889140_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_b705febf_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_0643ca58>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_458b7c88>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5283cfa8>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5aa55e45>,
@@ -351592,6 +351594,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_0434022c_bibl_sappho_44>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_0434022c>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_684109f1>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_sappho_21351_9-12_21376r_1-8>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_sappho_44>,
         <https://sappho-digital.com/relation/bibl_5f1d7d40_bibl_0434022c>,
@@ -351610,7 +351613,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_684109f1_bibl_sappho_21351_9-12_21376r_1-8>,
         <https://sappho-digital.com/relation/bibl_684109f1_bibl_sappho_44>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_0434022c>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_684109f1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_sappho_21351_9-12_21376r_1-8>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_sappho_44>,
@@ -351771,12 +351773,12 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_5283cfa8>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b0693a0e>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_d85ade6a>,
         <https://sappho-digital.com/relation/bibl_632dac82_bibl_5283cfa8>,
         <https://sappho-digital.com/relation/bibl_632dac82_bibl_b0693a0e>,
         <https://sappho-digital.com/relation/bibl_632dac82_bibl_d85ade6a>,
         <https://sappho-digital.com/relation/bibl_b0693a0e_bibl_5283cfa8>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5283cfa8>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_b0693a0e>,
@@ -353219,60 +353221,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/expression/bibl_f3cb75ff>,
         <https://sappho-digital.com/expression/bibl_fc306084> .
 
-<https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1> a intro:INT31_IntertextualRelation ;
-    rdfs:label "Intertextuelle Relation zwischen Sappho. Trauerspiel in fünf Aufzügen und Sappho"@de,
-        "Intertextual Relation between Sappho. Trauerspiel in fünf Aufzügen and Sappho"@en ;
-    rdfs:comment "Für die Analyse wurden für Sappho. Trauerspiel in fünf Aufzügen die Seite(n) 137–143 aus der Anthologie bzw. S. 121–127 aus dem Erstdruck sowie für Sappho die Seite(n) 147–152 aus der Anthologie bzw. S. v–x aus dem Erstdruck herangezogen."@de,
-        "The analysis is based on for Sappho. Trauerspiel in fünf Aufzügen page(s) 137–143 from the anthology and p. 121–127 from the first print edition and for Sappho page(s) 147–152 from the anthology and p. v–x from the first print edition."@en ;
-    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_ba71b2e5_bibl_4110fba1> ;
-    intro:R22i_relationIsBasedOnSimilarity <https://sappho-digital.com/feature/character/person_c408a1bcd63c420f>,
-        <https://sappho-digital.com/feature/character/person_e585b2a779019b7e>,
-        <https://sappho-digital.com/feature/motif/motif_62581a673f405e6c>,
-        <https://sappho-digital.com/feature/motif/motif_6605a54f19f1346b>,
-        <https://sappho-digital.com/feature/motif/motif_c9ab4b3812d39197>,
-        <https://sappho-digital.com/feature/motif/motif_d46b25ce34a468d0>,
-        <https://sappho-digital.com/feature/person_ref/person_669b106539453871>,
-        <https://sappho-digital.com/feature/person_ref/person_c408a1bcd63c420f>,
-        <https://sappho-digital.com/feature/person_ref/person_e585b2a779019b7e>,
-        <https://sappho-digital.com/feature/plot/plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/feature/plot/plot_42557e8d70c24751>,
-        <https://sappho-digital.com/feature/plot/plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/feature/plot/plot_cc6bf7467ad0c7cf>,
-        <https://sappho-digital.com/feature/topic/topic_61418e73ecf18fa9>,
-        <https://sappho-digital.com/feature/topic/topic_ccb502909ffa7cd8> ;
-    intro:R24_hasRelatedEntity <https://sappho-digital.com/actualization/character/bibl_4110fba1_character_person_c408a1bcd63c420f>,
-        <https://sappho-digital.com/actualization/character/bibl_4110fba1_character_person_e585b2a779019b7e>,
-        <https://sappho-digital.com/actualization/character/bibl_ba71b2e5_character_person_c408a1bcd63c420f>,
-        <https://sappho-digital.com/actualization/character/bibl_ba71b2e5_character_person_e585b2a779019b7e>,
-        <https://sappho-digital.com/actualization/motif/bibl_4110fba1_motif_62581a673f405e6c>,
-        <https://sappho-digital.com/actualization/motif/bibl_4110fba1_motif_6605a54f19f1346b>,
-        <https://sappho-digital.com/actualization/motif/bibl_4110fba1_motif_c9ab4b3812d39197>,
-        <https://sappho-digital.com/actualization/motif/bibl_4110fba1_motif_d46b25ce34a468d0>,
-        <https://sappho-digital.com/actualization/motif/bibl_ba71b2e5_motif_62581a673f405e6c>,
-        <https://sappho-digital.com/actualization/motif/bibl_ba71b2e5_motif_6605a54f19f1346b>,
-        <https://sappho-digital.com/actualization/motif/bibl_ba71b2e5_motif_c9ab4b3812d39197>,
-        <https://sappho-digital.com/actualization/motif/bibl_ba71b2e5_motif_d46b25ce34a468d0>,
-        <https://sappho-digital.com/actualization/person_ref/bibl_4110fba1_person_669b106539453871>,
-        <https://sappho-digital.com/actualization/person_ref/bibl_4110fba1_person_c408a1bcd63c420f>,
-        <https://sappho-digital.com/actualization/person_ref/bibl_4110fba1_person_e585b2a779019b7e>,
-        <https://sappho-digital.com/actualization/person_ref/bibl_ba71b2e5_person_669b106539453871>,
-        <https://sappho-digital.com/actualization/person_ref/bibl_ba71b2e5_person_c408a1bcd63c420f>,
-        <https://sappho-digital.com/actualization/person_ref/bibl_ba71b2e5_person_e585b2a779019b7e>,
-        <https://sappho-digital.com/actualization/plot/bibl_4110fba1_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_4110fba1_plot_42557e8d70c24751>,
-        <https://sappho-digital.com/actualization/plot/bibl_4110fba1_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_4110fba1_plot_cc6bf7467ad0c7cf>,
-        <https://sappho-digital.com/actualization/plot/bibl_ba71b2e5_plot_011312b82eb4fc98>,
-        <https://sappho-digital.com/actualization/plot/bibl_ba71b2e5_plot_42557e8d70c24751>,
-        <https://sappho-digital.com/actualization/plot/bibl_ba71b2e5_plot_86a1ad47f8e7fa03>,
-        <https://sappho-digital.com/actualization/plot/bibl_ba71b2e5_plot_cc6bf7467ad0c7cf>,
-        <https://sappho-digital.com/actualization/topic/bibl_4110fba1_topic_61418e73ecf18fa9>,
-        <https://sappho-digital.com/actualization/topic/bibl_4110fba1_topic_ccb502909ffa7cd8>,
-        <https://sappho-digital.com/actualization/topic/bibl_ba71b2e5_topic_61418e73ecf18fa9>,
-        <https://sappho-digital.com/actualization/topic/bibl_ba71b2e5_topic_ccb502909ffa7cd8>,
-        <https://sappho-digital.com/expression/bibl_4110fba1>,
-        <https://sappho-digital.com/expression/bibl_ba71b2e5> .
-
 <https://sappho-digital.com/expression/bibl_sappho_126> a lrmoo:F2_Expression ;
     rdfs:label "Expression von Fragment 126 Voigt"@de,
         "Expression of Fragment 126 Voigt"@en ;
@@ -353714,6 +353662,62 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/actualization/plot/bibl_4110fba1_plot_b3deb8ded8bddf04>,
         <https://sappho-digital.com/expression/bibl_0434022c>,
         <https://sappho-digital.com/expression/bibl_4110fba1> .
+
+<https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5> a intro:INT31_IntertextualRelation ;
+    rdfs:label "Intertextuelle Relation zwischen Sappho und Sappho. Trauerspiel in fünf Aufzügen"@de,
+        "Intertextual Relation between Sappho and Sappho. Trauerspiel in fünf Aufzügen"@en ;
+    rdfs:comment "Für die Analyse wurden für Sappho die Seite(n) 147–152 aus der Anthologie bzw. S. v–x aus dem Erstdruck sowie für Sappho. Trauerspiel in fünf Aufzügen die Seite(n) 137–143 aus der Anthologie bzw. S. 121–127 aus dem Erstdruck herangezogen."@de,
+        "The analysis is based on for Sappho page(s) 147–152 from the anthology and p. v–x from the first print edition and for Sappho. Trauerspiel in fünf Aufzügen page(s) 137–143 from the anthology and p. 121–127 from the first print edition."@en ;
+    intro:R12_hasReferredToEntity <https://sappho-digital.com/expression/bibl_ba71b2e5> ;
+    intro:R13_hasReferringEntity <https://sappho-digital.com/expression/bibl_4110fba1> ;
+    intro:R21i_isIdentifiedBy <https://sappho-digital.com/actualization/interpretation/bibl_4110fba1_bibl_ba71b2e5> ;
+    intro:R22i_relationIsBasedOnSimilarity <https://sappho-digital.com/feature/character/person_c408a1bcd63c420f>,
+        <https://sappho-digital.com/feature/character/person_e585b2a779019b7e>,
+        <https://sappho-digital.com/feature/motif/motif_62581a673f405e6c>,
+        <https://sappho-digital.com/feature/motif/motif_6605a54f19f1346b>,
+        <https://sappho-digital.com/feature/motif/motif_c9ab4b3812d39197>,
+        <https://sappho-digital.com/feature/motif/motif_d46b25ce34a468d0>,
+        <https://sappho-digital.com/feature/person_ref/person_669b106539453871>,
+        <https://sappho-digital.com/feature/person_ref/person_c408a1bcd63c420f>,
+        <https://sappho-digital.com/feature/person_ref/person_e585b2a779019b7e>,
+        <https://sappho-digital.com/feature/plot/plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/feature/plot/plot_42557e8d70c24751>,
+        <https://sappho-digital.com/feature/plot/plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/feature/plot/plot_cc6bf7467ad0c7cf>,
+        <https://sappho-digital.com/feature/topic/topic_61418e73ecf18fa9>,
+        <https://sappho-digital.com/feature/topic/topic_ccb502909ffa7cd8> ;
+    intro:R24_hasRelatedEntity <https://sappho-digital.com/actualization/character/bibl_4110fba1_character_person_c408a1bcd63c420f>,
+        <https://sappho-digital.com/actualization/character/bibl_4110fba1_character_person_e585b2a779019b7e>,
+        <https://sappho-digital.com/actualization/character/bibl_ba71b2e5_character_person_c408a1bcd63c420f>,
+        <https://sappho-digital.com/actualization/character/bibl_ba71b2e5_character_person_e585b2a779019b7e>,
+        <https://sappho-digital.com/actualization/motif/bibl_4110fba1_motif_62581a673f405e6c>,
+        <https://sappho-digital.com/actualization/motif/bibl_4110fba1_motif_6605a54f19f1346b>,
+        <https://sappho-digital.com/actualization/motif/bibl_4110fba1_motif_c9ab4b3812d39197>,
+        <https://sappho-digital.com/actualization/motif/bibl_4110fba1_motif_d46b25ce34a468d0>,
+        <https://sappho-digital.com/actualization/motif/bibl_ba71b2e5_motif_62581a673f405e6c>,
+        <https://sappho-digital.com/actualization/motif/bibl_ba71b2e5_motif_6605a54f19f1346b>,
+        <https://sappho-digital.com/actualization/motif/bibl_ba71b2e5_motif_c9ab4b3812d39197>,
+        <https://sappho-digital.com/actualization/motif/bibl_ba71b2e5_motif_d46b25ce34a468d0>,
+        <https://sappho-digital.com/actualization/person_ref/bibl_4110fba1_person_669b106539453871>,
+        <https://sappho-digital.com/actualization/person_ref/bibl_4110fba1_person_c408a1bcd63c420f>,
+        <https://sappho-digital.com/actualization/person_ref/bibl_4110fba1_person_e585b2a779019b7e>,
+        <https://sappho-digital.com/actualization/person_ref/bibl_ba71b2e5_person_669b106539453871>,
+        <https://sappho-digital.com/actualization/person_ref/bibl_ba71b2e5_person_c408a1bcd63c420f>,
+        <https://sappho-digital.com/actualization/person_ref/bibl_ba71b2e5_person_e585b2a779019b7e>,
+        <https://sappho-digital.com/actualization/plot/bibl_4110fba1_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_4110fba1_plot_42557e8d70c24751>,
+        <https://sappho-digital.com/actualization/plot/bibl_4110fba1_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_4110fba1_plot_cc6bf7467ad0c7cf>,
+        <https://sappho-digital.com/actualization/plot/bibl_ba71b2e5_plot_011312b82eb4fc98>,
+        <https://sappho-digital.com/actualization/plot/bibl_ba71b2e5_plot_42557e8d70c24751>,
+        <https://sappho-digital.com/actualization/plot/bibl_ba71b2e5_plot_86a1ad47f8e7fa03>,
+        <https://sappho-digital.com/actualization/plot/bibl_ba71b2e5_plot_cc6bf7467ad0c7cf>,
+        <https://sappho-digital.com/actualization/topic/bibl_4110fba1_topic_61418e73ecf18fa9>,
+        <https://sappho-digital.com/actualization/topic/bibl_4110fba1_topic_ccb502909ffa7cd8>,
+        <https://sappho-digital.com/actualization/topic/bibl_ba71b2e5_topic_61418e73ecf18fa9>,
+        <https://sappho-digital.com/actualization/topic/bibl_ba71b2e5_topic_ccb502909ffa7cd8>,
+        <https://sappho-digital.com/expression/bibl_4110fba1>,
+        <https://sappho-digital.com/expression/bibl_ba71b2e5> .
 
 <https://sappho-digital.com/relation/bibl_4110fba1_bibl_d85ade6a> a intro:INT31_IntertextualRelation ;
     rdfs:label "Intertextuelle Relation zwischen Sappho und Sapho"@de,
@@ -355660,6 +355664,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_9ade79f7>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_a717f073>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b0693a0e>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_sappho_1>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_sappho_133>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_sappho_158>,
@@ -355683,7 +355688,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_b695354d_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_b6b98051_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_b705febf_bibl_4110fba1>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_cbfea792_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_e2546c7f_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_e58bccae_bibl_4110fba1>,
@@ -357351,6 +357355,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_295bbaf8_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_31f96313_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_3d6a534d_bibl_ba71b2e5>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4422d6d6_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4e970562_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4fcb8123_bibl_ba71b2e5>,
@@ -357371,7 +357376,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_b705febf_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_0434022c>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_339f7bbc>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_458b7c88>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5283cfa8>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5aa55e45>,
@@ -358379,6 +358383,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_0434022c>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b53e5151>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_b53e5151_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_b695354d_bibl_0434022c>,
         <https://sappho-digital.com/relation/bibl_b695354d_bibl_31f96313>,
@@ -358389,7 +358394,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_b695354d_bibl_e58bccae>,
         <https://sappho-digital.com/relation/bibl_b695354d_bibl_e745799e>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_0434022c>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_b53e5151>,
         <https://sappho-digital.com/relation/bibl_e58bccae_bibl_0434022c>,
@@ -367829,6 +367833,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_a717f073>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b0693a0e>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b53a5020>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_c908fde2>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_d85ade6a>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_db8dfab9>,
@@ -367870,7 +367875,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_b6b98051_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_b705febf_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_b8a3a15a_bibl_4110fba1>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_baaeb54e_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_cbfea792_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_e2546c7f_bibl_4110fba1>,
@@ -372367,6 +372371,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_3761b97f_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_39b012ab_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_3d6a534d_bibl_ba71b2e5>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4422d6d6_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4e970562_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4fcb8123_bibl_ba71b2e5>,
@@ -372404,7 +372409,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_2838b3d9>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_29dac241>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_339f7bbc>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_458b7c88>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5283cfa8>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5aa55e45>,
@@ -378953,6 +378957,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_9ade79f7>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_a717f073>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b0693a0e>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_d85ade6a>,
         <https://sappho-digital.com/relation/bibl_458b7c88_bibl_0434022c>,
         <https://sappho-digital.com/relation/bibl_458b7c88_bibl_5aa55e45>,
@@ -379016,7 +379021,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_b0693a0e_bibl_9ade79f7>,
         <https://sappho-digital.com/relation/bibl_b0693a0e_bibl_a717f073>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_0434022c>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_458b7c88>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5aa55e45>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_632dac82>,
@@ -380754,6 +380758,7 @@ Philosophen zu Sanssouci"""@de ;
 
 <https://sappho-digital.com/feature/motif/motif_6605a54f19f1346b> intro:R22_providesSimilarityForRelation <https://sappho-digital.com/relation/bibl_4110fba1_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_69eddc38>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_db8dfab9>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_f7bb70af>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_sappho_101>,
@@ -380818,7 +380823,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_69eddc38_bibl_sappho_54>,
         <https://sappho-digital.com/relation/bibl_69eddc38_bibl_sappho_92>,
         <https://sappho-digital.com/relation/bibl_69eddc38_bibl_sappho_98>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_69eddc38>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_db8dfab9>,
@@ -384075,6 +384079,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_69eddc38>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_8819a3b3>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_9ade79f7>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_d85ade6a>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_sappho_1>,
         <https://sappho-digital.com/relation/bibl_4fcb8123_bibl_31f96313>,
@@ -384162,7 +384167,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_97722fa3_bibl_d85ade6a>,
         <https://sappho-digital.com/relation/bibl_97722fa3_bibl_sappho_1>,
         <https://sappho-digital.com/relation/bibl_9ade79f7_bibl_sappho_1>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5aa55e45>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_69eddc38>,
@@ -397426,6 +397430,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_a5039b6f>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_a717f073>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b0693a0e>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_d85ade6a>,
         <https://sappho-digital.com/relation/bibl_458b7c88_bibl_0434022c>,
         <https://sappho-digital.com/relation/bibl_458b7c88_bibl_5283cfa8>,
@@ -397548,7 +397553,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_b0693a0e_bibl_9ade79f7>,
         <https://sappho-digital.com/relation/bibl_b0693a0e_bibl_a717f073>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_0434022c>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_458b7c88>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5283cfa8>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5aa55e45>,
@@ -401160,6 +401164,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_339f7bbc_bibl_a717f073>,
         <https://sappho-digital.com/relation/bibl_339f7bbc_bibl_b0693a0e>,
         <https://sappho-digital.com/relation/bibl_339f7bbc_bibl_b53a5020>,
+        <https://sappho-digital.com/relation/bibl_339f7bbc_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_339f7bbc_bibl_c908fde2>,
         <https://sappho-digital.com/relation/bibl_339f7bbc_bibl_d85ade6a>,
         <https://sappho-digital.com/relation/bibl_339f7bbc_bibl_db8dfab9>,
@@ -406026,6 +406031,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_8df69e81>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_8fc572e2>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b0693a0e>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_d85ade6a>,
         <https://sappho-digital.com/relation/bibl_4422d6d6_bibl_0434022c>,
         <https://sappho-digital.com/relation/bibl_4422d6d6_bibl_31f96313>,
@@ -406123,7 +406129,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_926d0a7c_bibl_ec11b447>,
         <https://sappho-digital.com/relation/bibl_b0693a0e_bibl_8df69e81>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_0434022c>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5aa55e45>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_69eddc38>,
@@ -410777,6 +410782,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_8fc572e2>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b53e5151>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4422d6d6_bibl_0643ca58>,
         <https://sappho-digital.com/relation/bibl_4422d6d6_bibl_19d5a7ab>,
         <https://sappho-digital.com/relation/bibl_4422d6d6_bibl_31f96313>,
@@ -410911,7 +410917,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_b695354d_bibl_e745799e>,
         <https://sappho-digital.com/relation/bibl_b695354d_bibl_ec11b447>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_0643ca58>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_458b7c88>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_8fc572e2>,
@@ -413821,6 +413826,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b0693a0e>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b53a5020>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b53e5151>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_c908fde2>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_d85ade6a>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_db8dfab9>,
@@ -413964,6 +413970,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b0693a0e>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b53a5020>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b53e5151>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_c908fde2>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_d85ade6a>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_db8dfab9>,
@@ -414057,7 +414064,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_b6b98051_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_b705febf_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_b8a3a15a_bibl_4110fba1>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_baaeb54e_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_cbfea792_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_e2546c7f_bibl_4110fba1>,
@@ -414116,6 +414122,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_98b2a68e>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_9ade79f7>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_a5039b6f>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_d85ade6a>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_e2598fbd>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_sappho_129>,
@@ -414345,7 +414352,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_b695354d_bibl_ec11b447>,
         <https://sappho-digital.com/relation/bibl_b695354d_bibl_sappho_129>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_0643ca58>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5aa55e45>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_69eddc38>,
@@ -415541,11 +415547,13 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_2660d82e_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_295bbaf8_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_31f96313_bibl_ba71b2e5>,
+        <https://sappho-digital.com/relation/bibl_339f7bbc_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_3759bef5_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_3761b97f_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_39b012ab_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_3d6a534d_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_407a0d29_bibl_ba71b2e5>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4422d6d6_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4e970562_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4fcb8123_bibl_ba71b2e5>,
@@ -415735,6 +415743,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_39b012ab_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_3d6a534d_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_407a0d29_bibl_ba71b2e5>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4422d6d6_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4e970562_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4fcb8123_bibl_ba71b2e5>,
@@ -415773,7 +415782,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_2838b3d9>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_29dac241>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_339f7bbc>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_458b7c88>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5283cfa8>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5aa55e45>,
@@ -424577,6 +424585,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_936bf0a5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b0693a0e>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b53a5020>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_c908fde2>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_d85ade6a>,
         <https://sappho-digital.com/relation/bibl_458b7c88_bibl_2838b3d9>,
@@ -424889,7 +424898,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_b0693a0e_bibl_c908fde2>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_2838b3d9>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_29dac241>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_458b7c88>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_632dac82>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_69eddc38>,
@@ -425177,6 +425185,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_88439060>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_9ade79f7>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b0693a0e>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_d85ade6a>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_f7bb70af>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_sappho_139>,
@@ -425486,7 +425495,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_b705febf_bibl_sappho_67>,
         <https://sappho-digital.com/relation/bibl_b705febf_bibl_sappho_68>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_0643ca58>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_458b7c88>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5283cfa8>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5aa55e45>,
@@ -427814,6 +427822,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_9ade79f7>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_a717f073>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b0693a0e>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_sappho_1>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_sappho_133>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_sappho_158>,
@@ -428633,7 +428642,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_b705febf_bibl_sappho_94>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_0434022c>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_339f7bbc>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_458b7c88>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5283cfa8>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5aa55e45>,
@@ -432319,6 +432327,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_a717f073>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b0693a0e>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b53a5020>,
+        <https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_c908fde2>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_d85ade6a>,
         <https://sappho-digital.com/relation/bibl_4110fba1_bibl_db8dfab9>,
@@ -434628,7 +434637,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_2838b3d9>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_29dac241>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_339f7bbc>,
-        <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_458b7c88>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5283cfa8>,
         <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_5aa55e45>,

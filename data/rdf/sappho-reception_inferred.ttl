@@ -2998,14 +2998,6 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                            owl:Thing .
 
 
-###  https://d-nb.info/gnd/1161221913
-<https://d-nb.info/gnd/1161221913> rdf:type owl:NamedIndividual ,
-                                            ecrm:E20_Biological_Object ,
-                                            ecrm:E21_Person ,
-                                            ecrm:E39_Actor ,
-                                            owl:Thing .
-
-
 ###  https://d-nb.info/gnd/11613156X
 <https://d-nb.info/gnd/11613156X> rdf:type owl:NamedIndividual ,
                                            ecrm:E20_Biological_Object ,
@@ -31231,6 +31223,13 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
 
 ###  https://sappho-digital.com/actualization/interpretation/bibl_4110fba1_bibl_b53e5151
 <https://sappho-digital.com/actualization/interpretation/bibl_4110fba1_bibl_b53e5151> rdf:type owl:NamedIndividual ,
+                                                                                               <http://www.cidoc-crm.org/cidoc-crm/E28_Conceptual_Object> ,
+                                                                                               owl:Thing ,
+                                                                                               intro:INT2_ActualizationOfFeature .
+
+
+###  https://sappho-digital.com/actualization/interpretation/bibl_4110fba1_bibl_ba71b2e5
+<https://sappho-digital.com/actualization/interpretation/bibl_4110fba1_bibl_ba71b2e5> rdf:type owl:NamedIndividual ,
                                                                                                <http://www.cidoc-crm.org/cidoc-crm/E28_Conceptual_Object> ,
                                                                                                owl:Thing ,
                                                                                                intro:INT2_ActualizationOfFeature .
@@ -73574,13 +73573,6 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
 
 ###  https://sappho-digital.com/actualization/interpretation/bibl_ba71b2e5_bibl_339f7bbc
 <https://sappho-digital.com/actualization/interpretation/bibl_ba71b2e5_bibl_339f7bbc> rdf:type owl:NamedIndividual ,
-                                                                                               <http://www.cidoc-crm.org/cidoc-crm/E28_Conceptual_Object> ,
-                                                                                               owl:Thing ,
-                                                                                               intro:INT2_ActualizationOfFeature .
-
-
-###  https://sappho-digital.com/actualization/interpretation/bibl_ba71b2e5_bibl_4110fba1
-<https://sappho-digital.com/actualization/interpretation/bibl_ba71b2e5_bibl_4110fba1> rdf:type owl:NamedIndividual ,
                                                                                                <http://www.cidoc-crm.org/cidoc-crm/E28_Conceptual_Object> ,
                                                                                                owl:Thing ,
                                                                                                intro:INT2_ActualizationOfFeature .
@@ -174294,6 +174286,14 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                                                                          intro:INT_PragmaticFeature .
 
 
+###  https://sappho-digital.com/feature/interpretation/bibl_4110fba1_bibl_ba71b2e5
+<https://sappho-digital.com/feature/interpretation/bibl_4110fba1_bibl_ba71b2e5> rdf:type owl:NamedIndividual ,
+                                                                                         owl:Thing ,
+                                                                                         intro:INT9_SemanticFeature ,
+                                                                                         intro:INT_Interpretation ,
+                                                                                         intro:INT_PragmaticFeature .
+
+
 ###  https://sappho-digital.com/feature/interpretation/bibl_4110fba1_bibl_c908fde2
 <https://sappho-digital.com/feature/interpretation/bibl_4110fba1_bibl_c908fde2> rdf:type owl:NamedIndividual ,
                                                                                          owl:Thing ,
@@ -222680,14 +222680,6 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
 
 ###  https://sappho-digital.com/feature/interpretation/bibl_ba71b2e5_bibl_339f7bbc
 <https://sappho-digital.com/feature/interpretation/bibl_ba71b2e5_bibl_339f7bbc> rdf:type owl:NamedIndividual ,
-                                                                                         owl:Thing ,
-                                                                                         intro:INT9_SemanticFeature ,
-                                                                                         intro:INT_Interpretation ,
-                                                                                         intro:INT_PragmaticFeature .
-
-
-###  https://sappho-digital.com/feature/interpretation/bibl_ba71b2e5_bibl_4110fba1
-<https://sappho-digital.com/feature/interpretation/bibl_ba71b2e5_bibl_4110fba1> rdf:type owl:NamedIndividual ,
                                                                                          owl:Thing ,
                                                                                          intro:INT9_SemanticFeature ,
                                                                                          intro:INT_Interpretation ,
@@ -296914,6 +296906,13 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                                                owl:Thing .
 
 
+###  https://sappho-digital.com/identifier/place_q43196
+<https://sappho-digital.com/identifier/place_q43196> rdf:type owl:NamedIndividual ,
+                                                              ecrm:E41_Appellation ,
+                                                              ecrm:E42_Identifier ,
+                                                              owl:Thing .
+
+
 ###  https://sappho-digital.com/identifier/place_q433187
 <https://sappho-digital.com/identifier/place_q433187> rdf:type owl:NamedIndividual ,
                                                                ecrm:E41_Appellation ,
@@ -303109,13 +303108,6 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                                            owl:Thing .
 
 
-###  https://sappho-digital.com/identifier/1161221913
-<https://sappho-digital.com/identifier/1161221913> rdf:type owl:NamedIndividual ,
-                                                            ecrm:E41_Appellation ,
-                                                            ecrm:E42_Identifier ,
-                                                            owl:Thing .
-
-
 ###  https://sappho-digital.com/identifier/11613156X
 <https://sappho-digital.com/identifier/11613156X> rdf:type owl:NamedIndividual ,
                                                            ecrm:E41_Appellation ,
@@ -307776,13 +307768,6 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                                            ecrm:E41_Appellation ,
                                                            ecrm:E42_Identifier ,
                                                            owl:Thing .
-
-
-###  https://sappho-digital.com/identifier/2772152932543709830008
-<https://sappho-digital.com/identifier/2772152932543709830008> rdf:type owl:NamedIndividual ,
-                                                                        ecrm:E41_Appellation ,
-                                                                        ecrm:E42_Identifier ,
-                                                                        owl:Thing .
 
 
 ###  https://sappho-digital.com/identifier/27807484
@@ -330069,6 +330054,13 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                                           owl:Thing .
 
 
+###  https://sappho-digital.com/place/place_q43196
+<https://sappho-digital.com/place/place_q43196> rdf:type owl:NamedIndividual ,
+                                                         ecrm:E1_CRM_Entity ,
+                                                         ecrm:E53_Place ,
+                                                         owl:Thing .
+
+
 ###  https://sappho-digital.com/place/place_q433187
 <https://sappho-digital.com/place/place_q433187> rdf:type owl:NamedIndividual ,
                                                           ecrm:E1_CRM_Entity ,
@@ -348551,6 +348543,13 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
 
 ###  https://sappho-digital.com/relation/bibl_4110fba1_bibl_b53e5151
 <https://sappho-digital.com/relation/bibl_4110fba1_bibl_b53e5151> rdf:type owl:NamedIndividual ,
+                                                                           owl:Thing ,
+                                                                           intro:INT31_IntertextualRelation ,
+                                                                           intro:INT3_Interrelation .
+
+
+###  https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5
+<https://sappho-digital.com/relation/bibl_4110fba1_bibl_ba71b2e5> rdf:type owl:NamedIndividual ,
                                                                            owl:Thing ,
                                                                            intro:INT31_IntertextualRelation ,
                                                                            intro:INT3_Interrelation .
@@ -382737,13 +382736,6 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                                                            intro:INT3_Interrelation .
 
 
-###  https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1
-<https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_4110fba1> rdf:type owl:NamedIndividual ,
-                                                                           owl:Thing ,
-                                                                           intro:INT31_IntertextualRelation ,
-                                                                           intro:INT3_Interrelation .
-
-
 ###  https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_458b7c88
 <https://sappho-digital.com/relation/bibl_ba71b2e5_bibl_458b7c88> rdf:type owl:NamedIndividual ,
                                                                            owl:Thing ,
@@ -407839,6 +407831,13 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                                     owl:Thing .
 
 
+###  https://sappho-digital.com/timespan/15830315
+<https://sappho-digital.com/timespan/15830315> rdf:type owl:NamedIndividual ,
+                                                        ecrm:E1_CRM_Entity ,
+                                                        ecrm:E52_Time-Span ,
+                                                        owl:Thing .
+
+
 ###  https://sappho-digital.com/timespan/15851011
 <https://sappho-digital.com/timespan/15851011> rdf:type owl:NamedIndividual ,
                                                         ecrm:E1_CRM_Entity ,
@@ -407904,13 +407903,6 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
 
 ###  https://sappho-digital.com/timespan/16000000
 <https://sappho-digital.com/timespan/16000000> rdf:type owl:NamedIndividual ,
-                                                        ecrm:E1_CRM_Entity ,
-                                                        ecrm:E52_Time-Span ,
-                                                        owl:Thing .
-
-
-###  https://sappho-digital.com/timespan/16000101
-<https://sappho-digital.com/timespan/16000101> rdf:type owl:NamedIndividual ,
                                                         ecrm:E1_CRM_Entity ,
                                                         ecrm:E52_Time-Span ,
                                                         owl:Thing .
@@ -436930,14 +436922,6 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                            owl:Thing .
 
 
-###  https://viaf.org/viaf/2772152932543709830008
-<https://viaf.org/viaf/2772152932543709830008> rdf:type owl:NamedIndividual ,
-                                                        ecrm:E20_Biological_Object ,
-                                                        ecrm:E21_Person ,
-                                                        ecrm:E39_Actor ,
-                                                        owl:Thing .
-
-
 ###  https://viaf.org/viaf/27807484
 <https://viaf.org/viaf/27807484> rdf:type owl:NamedIndividual ,
                                           ecrm:E20_Biological_Object ,
@@ -448451,6 +448435,13 @@ ecrm:P98i_was_born rdf:type owl:NamedIndividual ,
                                                     ecrm:E21_Person ,
                                                     ecrm:E39_Actor ,
                                                     owl:Thing .
+
+
+###  https://www.wikidata.org/entity/Q43196
+<https://www.wikidata.org/entity/Q43196> rdf:type owl:NamedIndividual ,
+                                                  ecrm:E1_CRM_Entity ,
+                                                  ecrm:E53_Place ,
+                                                  owl:Thing .
 
 
 ###  https://www.wikidata.org/entity/Q433187

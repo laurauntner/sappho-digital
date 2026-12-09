@@ -37228,12 +37228,6 @@ Philosophen zu Sanssouci"""@en ;
         <https://sappho-digital.com/manifestation_creation/bibl_82f3f901>,
         <https://sappho-digital.com/manifestation_creation/bibl_affda0e4_1813> .
 
-<https://sappho-digital.com/timespan/1819> a ecrm:E52_Time-Span ;
-    rdfs:label "1819"^^xsd:gYear ;
-    ecrm:P4i_is_time-span_of <https://sappho-digital.com/manifestation_creation/bibl_339f7bbc>,
-        <https://sappho-digital.com/manifestation_creation/bibl_c564852a_1819>,
-        <https://sappho-digital.com/manifestation_creation/bibl_f965201c_1819> .
-
 <https://sappho-digital.com/timespan/1822-1825> a ecrm:E52_Time-Span ;
     rdfs:label "1822–1825" ;
     ecrm:P4i_is_time-span_of <https://sappho-digital.com/expression_creation/bibl_1407fca8>,
@@ -43045,6 +43039,13 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern""
         <https://sappho-digital.com/manifestation_creation/bibl_19d9dbc7>,
         <https://sappho-digital.com/manifestation_creation/bibl_8d9f2b15>,
         <https://sappho-digital.com/manifestation_creation/bibl_969db4fb> .
+
+<https://sappho-digital.com/timespan/1819> a ecrm:E52_Time-Span ;
+    rdfs:label "1819"^^xsd:gYear ;
+    ecrm:P4i_is_time-span_of <https://sappho-digital.com/manifestation_creation/bibl_339f7bbc>,
+        <https://sappho-digital.com/manifestation_creation/bibl_ba71b2e5>,
+        <https://sappho-digital.com/manifestation_creation/bibl_c564852a_1819>,
+        <https://sappho-digital.com/manifestation_creation/bibl_f965201c_1819> .
 
 <https://sappho-digital.com/timespan/1821> a ecrm:E52_Time-Span ;
     rdfs:label "1821"^^xsd:gYear ;
@@ -51518,7 +51519,7 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern""
         "Manifestation Creation of Sappho. Trauerspiel in fünf Aufzügen"@en ;
     ecrm:P14_carried_out_by <https://sappho-digital.com/person/author_37fcac67>,
         <https://sappho-digital.com/publisher/publisher_f389e9d6> ;
-    ecrm:P4_has_time-span <https://sappho-digital.com/timespan/1820> ;
+    ecrm:P4_has_time-span <https://sappho-digital.com/timespan/1819> ;
     ecrm:P7_took_place_at <https://sappho-digital.com/place/place_95b8315b> ;
     lrmoo:R24_created <https://sappho-digital.com/manifestation/bibl_ba71b2e5> .
 
@@ -58822,6 +58823,15 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/manifestation_creation/bibl_cc8dfe6c>,
         <https://sappho-digital.com/manifestation_creation/bibl_eef6e5e0> .
 
+<https://sappho-digital.com/timespan/1820> a ecrm:E52_Time-Span ;
+    rdfs:label "1820"^^xsd:gYear ;
+    ecrm:P4i_is_time-span_of <https://sappho-digital.com/expression_creation/bibl_ac0c47b5>,
+        <https://sappho-digital.com/manifestation_creation/bibl_421c27fb>,
+        <https://sappho-digital.com/manifestation_creation/bibl_5d7ac778>,
+        <https://sappho-digital.com/manifestation_creation/bibl_ec77dcf8_1820>,
+        <https://sappho-digital.com/manifestation_creation/bibl_eff8a98b>,
+        <https://sappho-digital.com/manifestation_creation/bibl_f965201c_1820> .
+
 <https://sappho-digital.com/timespan/1906> a ecrm:E52_Time-Span ;
     rdfs:label "1906"^^xsd:gYear ;
     ecrm:P4i_is_time-span_of <https://sappho-digital.com/manifestation_creation/bibl_230b90cb>,
@@ -59895,16 +59905,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/manifestation_creation/bibl_8df90e52>,
         <https://sappho-digital.com/manifestation_creation/bibl_db8eedb2>,
         <https://sappho-digital.com/manifestation_creation/bibl_e5a31254> .
-
-<https://sappho-digital.com/timespan/1820> a ecrm:E52_Time-Span ;
-    rdfs:label "1820"^^xsd:gYear ;
-    ecrm:P4i_is_time-span_of <https://sappho-digital.com/expression_creation/bibl_ac0c47b5>,
-        <https://sappho-digital.com/manifestation_creation/bibl_421c27fb>,
-        <https://sappho-digital.com/manifestation_creation/bibl_5d7ac778>,
-        <https://sappho-digital.com/manifestation_creation/bibl_ba71b2e5>,
-        <https://sappho-digital.com/manifestation_creation/bibl_ec77dcf8_1820>,
-        <https://sappho-digital.com/manifestation_creation/bibl_eff8a98b>,
-        <https://sappho-digital.com/manifestation_creation/bibl_f965201c_1820> .
 
 <https://sappho-digital.com/timespan/1887> a ecrm:E52_Time-Span ;
     rdfs:label "1887"^^xsd:gYear ;
