@@ -81053,7 +81053,7 @@ Philosophen zu Sanssouci"""@de ;
     ecrm:P102i_is_title_of <https://sappho-digital.com/manifestation/bibl_80681a89> .
 
 <https://sappho-digital.com/title/manifestation/bibl_80ce6226> a ecrm:E35_Title ;
-    rdfs:label "Herrn von Hofmannswaldau und andrer Deutschen auserlesene und bißher ungedruckte Gedichte fünfter theil"@de ;
+    rdfs:label "Herrn von Hoffmannswaldau und andrer Deutschen auserlesene und bißher ungedruckte Gedichte fünfter theil"@de ;
     ecrm:P102i_is_title_of <https://sappho-digital.com/manifestation/bibl_80ce6226> .
 
 <https://sappho-digital.com/title/manifestation/bibl_810cb8c4> a ecrm:E35_Title ;
@@ -82266,7 +82266,8 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern""
     ecrm:P102i_is_title_of <https://sappho-digital.com/manifestation/bibl_efd3ad7c> .
 
 <https://sappho-digital.com/title/manifestation/bibl_efdf9f15> a ecrm:E35_Title ;
-    rdfs:label "Thalia. Zweyter Theil. Viertes Stück des Jahrganges 1792"@de ;
+    rdfs:label "Thalia. Zweyter Theil. Fünftes Stück des Jahrganges 1792"@de,
+        "Thalia. Zweyter Theil. Sechstes Stück des Jahrganges 1792"@de ;
     ecrm:P102i_is_title_of <https://sappho-digital.com/manifestation/bibl_efdf9f15> .
 
 <https://sappho-digital.com/title/manifestation/bibl_eff6330f> a ecrm:E35_Title ;
@@ -231553,7 +231554,7 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern""
     owl:sameAs <https://www.wikidata.org/entity/Q120255756> .
 
 <https://sappho-digital.com/manifestation/bibl_80ce6226> a lrmoo:F3_Manifestation ;
-    rdfs:label "Herrn von Hofmannswaldau und andrer Deutschen auserlesene und bißher ungedruckte Gedichte fünfter theil"@de ;
+    rdfs:label "Herrn von Hoffmannswaldau und andrer Deutschen auserlesene und bißher ungedruckte Gedichte fünfter theil"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/manifestation/bibl_80ce6226> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/manifestation_bibl_80ce6226> ;
     lrmoo:R24i_was_created_through <https://sappho-digital.com/manifestation_creation/bibl_80ce6226> ;
@@ -231975,7 +231976,8 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern""
     owl:sameAs <https://www.wikidata.org/entity/Q141507263> .
 
 <https://sappho-digital.com/manifestation/bibl_efdf9f15> a lrmoo:F3_Manifestation ;
-    rdfs:label "Thalia. Zweyter Theil. Viertes Stück des Jahrganges 1792"@de ;
+    rdfs:label "Thalia. Zweyter Theil. Fünftes Stück des Jahrganges 1792"@de,
+        "Thalia. Zweyter Theil. Sechstes Stück des Jahrganges 1792"@de ;
     ecrm:P102_has_title <https://sappho-digital.com/title/manifestation/bibl_efdf9f15> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/manifestation_bibl_efdf9f15> ;
     lrmoo:R24i_was_created_through <https://sappho-digital.com/manifestation_creation/bibl_efdf9f15> ;
@@ -236322,8 +236324,10 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern""
     lrmoo:R24_created <https://sappho-digital.com/manifestation/bibl_efd3ad7c> .
 
 <https://sappho-digital.com/manifestation_creation/bibl_efdf9f15> a lrmoo:F30_Manifestation_Creation ;
-    rdfs:label "Manifestationserstellung von Thalia. Zweyter Theil. Viertes Stück des Jahrganges 1792"@de,
-        "Manifestation Creation of Thalia. Zweyter Theil. Viertes Stück des Jahrganges 1792"@en ;
+    rdfs:label "Manifestationserstellung von Thalia. Zweyter Theil. Fünftes Stück des Jahrganges 1792"@de,
+        "Manifestationserstellung von Thalia. Zweyter Theil. Sechstes Stück des Jahrganges 1792"@de,
+        "Manifestation Creation of Thalia. Zweyter Theil. Fünftes Stück des Jahrganges 1792"@en,
+        "Manifestation Creation of Thalia. Zweyter Theil. Sechstes Stück des Jahrganges 1792"@en ;
     ecrm:P14_carried_out_by <https://sappho-digital.com/person/author_d25d3d67>,
         <https://sappho-digital.com/publisher/publisher_5c6827bb> ;
     ecrm:P4_has_time-span <https://sappho-digital.com/timespan/1792> ;
@@ -251633,8 +251637,8 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     lrmoo:R24_created <https://sappho-digital.com/manifestation/bibl_7cfe62ea> .
 
 <https://sappho-digital.com/manifestation_creation/bibl_80ce6226> a lrmoo:F30_Manifestation_Creation ;
-    rdfs:label "Manifestationserstellung von Herrn von Hofmannswaldau und andrer Deutschen auserlesene und bißher ungedruckte Gedichte fünfter theil"@de,
-        "Manifestation Creation of Herrn von Hofmannswaldau und andrer Deutschen auserlesene und bißher ungedruckte Gedichte fünfter theil"@en ;
+    rdfs:label "Manifestationserstellung von Herrn von Hoffmannswaldau und andrer Deutschen auserlesene und bißher ungedruckte Gedichte fünfter theil"@de,
+        "Manifestation Creation of Herrn von Hoffmannswaldau und andrer Deutschen auserlesene und bißher ungedruckte Gedichte fünfter theil"@en ;
     ecrm:P14_carried_out_by <https://sappho-digital.com/person/author_322de61d>,
         <https://sappho-digital.com/person/author_92861ec3>,
         <https://sappho-digital.com/publisher/publisher_30833d2a> ;
