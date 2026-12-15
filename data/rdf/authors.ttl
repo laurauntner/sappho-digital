@@ -1973,6 +1973,10 @@
     rdfs:label "1869-02-11"^^xsd:date ;
     ecrm:P4i_is_time-span_of <https://sappho-digital.com/birth/author_741b7a44> .
 
+<https://sappho-digital.com/timespan/18691209> a ecrm:E52_Time-Span ;
+    rdfs:label "1869-12-09"^^xsd:date ;
+    ecrm:P4i_is_time-span_of <https://sappho-digital.com/birth/author_9736va81> .
+
 <https://sappho-digital.com/timespan/18700000> a ecrm:E52_Time-Span ;
     rdfs:label "1870-00-00" ;
     ecrm:P4i_is_time-span_of <https://sappho-digital.com/birth/author_e4b9df24> .
@@ -2640,6 +2644,10 @@
 <https://sappho-digital.com/timespan/19160312> a ecrm:E52_Time-Span ;
     rdfs:label "1916-03-12"^^xsd:date ;
     ecrm:P4i_is_time-span_of <https://sappho-digital.com/death/author_c9ceb171> .
+
+<https://sappho-digital.com/timespan/19161016> a ecrm:E52_Time-Span ;
+    rdfs:label "1916-10-16"^^xsd:date ;
+    ecrm:P4i_is_time-span_of <https://sappho-digital.com/death/author_9736va81> .
 
 <https://sappho-digital.com/timespan/19170409> a ecrm:E52_Time-Span ;
     rdfs:label "1917-04-09"^^xsd:date ;
@@ -15186,6 +15194,11 @@
     ecrm:P1i_identifies <https://sappho-digital.com/person/author_bb878fae> ;
     ecrm:P2_has_type <https://sappho-digital.com/id_type/wikidata> .
 
+<https://sappho-digital.com/identifier/Q142593881> a ecrm:E42_Identifier ;
+    rdfs:label "Q142593881" ;
+    ecrm:P1i_identifies <https://sappho-digital.com/person/author_9736va81> ;
+    ecrm:P2_has_type <https://sappho-digital.com/id_type/wikidata> .
+
 <https://sappho-digital.com/identifier/Q1429942> a ecrm:E42_Identifier ;
     rdfs:label "Q1429942" ;
     ecrm:P1i_identifies <https://sappho-digital.com/person/author_14234df5> ;
@@ -19546,6 +19559,11 @@
     ecrm:P1i_identifies <https://sappho-digital.com/person/author_96e97674> ;
     ecrm:P2_has_type <https://sappho-digital.com/id_type/sappho-digital> .
 
+<https://sappho-digital.com/identifier/author_9736va81> a ecrm:E42_Identifier ;
+    rdfs:label "author_9736va81" ;
+    ecrm:P1i_identifies <https://sappho-digital.com/person/author_9736va81> ;
+    ecrm:P2_has_type <https://sappho-digital.com/id_type/sappho-digital> .
+
 <https://sappho-digital.com/identifier/author_97660a23> a ecrm:E42_Identifier ;
     rdfs:label "author_97660a23" ;
     ecrm:P1i_identifies <https://sappho-digital.com/person/author_97660a23> ;
@@ -22076,6 +22094,11 @@
     ecrm:P1i_identifies <https://sappho-digital.com/place/place_q39785> ;
     ecrm:P2_has_type <https://sappho-digital.com/id_type/sappho-digital> .
 
+<https://sappho-digital.com/identifier/place_q406> a ecrm:E42_Identifier ;
+    rdfs:label "place_q406" ;
+    ecrm:P1i_identifies <https://sappho-digital.com/place/place_q406> ;
+    ecrm:P2_has_type <https://sappho-digital.com/id_type/sappho-digital> .
+
 <https://sappho-digital.com/identifier/place_q40623> a ecrm:E42_Identifier ;
     rdfs:label "place_q40623" ;
     ecrm:P1i_identifies <https://sappho-digital.com/place/place_q40623> ;
@@ -22669,6 +22692,11 @@
 <https://sappho-digital.com/identifier/place_q666399> a ecrm:E42_Identifier ;
     rdfs:label "place_q666399" ;
     ecrm:P1i_identifies <https://sappho-digital.com/place/place_q666399> ;
+    ecrm:P2_has_type <https://sappho-digital.com/id_type/sappho-digital> .
+
+<https://sappho-digital.com/identifier/place_q66971708> a ecrm:E42_Identifier ;
+    rdfs:label "place_q66971708" ;
+    ecrm:P1i_identifies <https://sappho-digital.com/place/place_q66971708> ;
     ecrm:P2_has_type <https://sappho-digital.com/id_type/sappho-digital> .
 
 <https://sappho-digital.com/identifier/place_q670009> a ecrm:E42_Identifier ;
@@ -24506,6 +24534,13 @@
     ecrm:P7i_witnessed <https://sappho-digital.com/birth/author_54a37cad> ;
     owl:sameAs <https://www.wikidata.org/entity/Q39785> .
 
+<https://sappho-digital.com/place/place_q406> a ecrm:E53_Place ;
+    rdfs:label "Istanbul"@de,
+        "Istanbul"@en ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/place_q406> ;
+    ecrm:P7i_witnessed <https://sappho-digital.com/death/author_9736va81> ;
+    owl:sameAs <https://www.wikidata.org/entity/Q406> .
+
 <https://sappho-digital.com/place/place_q40623> a ecrm:E53_Place ;
     rdfs:label "Quedlinburg"@de,
         "Quedlinburg"@en ;
@@ -25226,6 +25261,13 @@
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/place_q666399> ;
     ecrm:P7i_witnessed <https://sappho-digital.com/death/author_90f115c3> ;
     owl:sameAs <https://www.wikidata.org/entity/Q666399> .
+
+<https://sappho-digital.com/place/place_q66971708> a ecrm:E53_Place ;
+    rdfs:label "Breg"@de,
+        "Breg"@en ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/place_q66971708> ;
+    ecrm:P7i_witnessed <https://sappho-digital.com/birth/author_9736va81> ;
+    owl:sameAs <https://www.wikidata.org/entity/Q66971708> .
 
 <https://sappho-digital.com/place/place_q670009> a ecrm:E53_Place ;
     rdfs:label "Maria Enzersdorf"@de,
@@ -28281,9 +28323,17 @@
     ecrm:P98_brought_into_life <https://sappho-digital.com/person/author_96e97674> ;
     prov:wasDerivedFrom <https://www.wikidata.org/entity/Q66605> .
 
+<https://sappho-digital.com/birth/author_9736va81> a ecrm:E67_Birth ;
+    rdfs:label "Geburt von Eugen Hermann von Baillou"@de,
+        "Birth of Eugen Hermann von Baillou"@en ;
+    ecrm:P4_has_time-span <https://sappho-digital.com/timespan/18691209> ;
+    ecrm:P7_took_place_at <https://sappho-digital.com/place/place_q66971708> ;
+    ecrm:P98_brought_into_life <https://sappho-digital.com/person/author_9736va81> ;
+    prov:wasDerivedFrom <https://www.wikidata.org/entity/Q142593881> .
+
 <https://sappho-digital.com/birth/author_97660a23> a ecrm:E67_Birth ;
-    rdfs:label "Geburt von Alfons von Baillou [und Eugen Hermann von Baillou?]"@de,
-        "Birth of Alfons von Baillou [und Eugen Hermann von Baillou?]"@en ;
+    rdfs:label "Geburt von Alfons von Baillou"@de,
+        "Birth of Alfons von Baillou"@en ;
     ecrm:P4_has_time-span <https://sappho-digital.com/timespan/18730116> ;
     ecrm:P7_took_place_at <https://sappho-digital.com/place/place_q638306> ;
     ecrm:P98_brought_into_life <https://sappho-digital.com/person/author_97660a23> ;
@@ -31937,9 +31987,17 @@
     ecrm:P7_took_place_at <https://sappho-digital.com/place/place_2bd03983> ;
     prov:wasDerivedFrom <https://www.wikidata.org/entity/Q66605> .
 
+<https://sappho-digital.com/death/author_9736va81> a ecrm:E69_Death ;
+    rdfs:label "Tod von Eugen Hermann von Baillou"@de,
+        "Death of Eugen Hermann von Baillou"@en ;
+    ecrm:P100_was_death_of <https://sappho-digital.com/person/author_9736va81> ;
+    ecrm:P4_has_time-span <https://sappho-digital.com/timespan/19161016> ;
+    ecrm:P7_took_place_at <https://sappho-digital.com/place/place_q406> ;
+    prov:wasDerivedFrom <https://www.wikidata.org/entity/Q142593881> .
+
 <https://sappho-digital.com/death/author_97660a23> a ecrm:E69_Death ;
-    rdfs:label "Tod von Alfons von Baillou [und Eugen Hermann von Baillou?]"@de,
-        "Death of Alfons von Baillou [und Eugen Hermann von Baillou?]"@en ;
+    rdfs:label "Tod von Alfons von Baillou"@de,
+        "Death of Alfons von Baillou"@en ;
     ecrm:P100_was_death_of <https://sappho-digital.com/person/author_97660a23> ;
     ecrm:P4_has_time-span <https://sappho-digital.com/timespan/19451027> ;
     ecrm:P7_took_place_at <https://sappho-digital.com/place/place_q572622> ;
@@ -34104,6 +34162,15 @@
     owl:sameAs <https://d-nb.info/gnd/1072172364>,
         <https://www.wikidata.org/entity/Q138660694> .
 
+<https://sappho-digital.com/person/author_9736va81> a ecrm:E21_Person ;
+    rdfs:label "Eugen Hermann von Baillou"@de ;
+    ecrm:P100i_died_in <https://sappho-digital.com/death/author_9736va81> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/Q142593881>,
+        <https://sappho-digital.com/identifier/author_9736va81> ;
+    ecrm:P2_has_type <https://sappho-digital.com/gender/Q6581097> ;
+    ecrm:P98i_was_born <https://sappho-digital.com/birth/author_9736va81> ;
+    owl:sameAs <https://www.wikidata.org/entity/Q142593881> .
+
 <https://sappho-digital.com/person/author_9933fb08> a ecrm:E21_Person ;
     rdfs:label "Ludwig Wilhelm von Lagnau"@de ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/134075986>,
@@ -35031,7 +35098,7 @@
         <https://www.wikidata.org/entity/Q55069314> .
 
 <https://sappho-digital.com/person/author_97660a23> a ecrm:E21_Person ;
-    rdfs:label "Alfons von Baillou [und Eugen Hermann von Baillou?]"@de ;
+    rdfs:label "Alfons von Baillou"@de ;
     ecrm:P100i_died_in <https://sappho-digital.com/death/author_97660a23> ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/137755838X>,
         <https://sappho-digital.com/identifier/3381176021883301500000>,
@@ -43522,6 +43589,7 @@
         <https://sappho-digital.com/person/author_964bd09f>,
         <https://sappho-digital.com/person/author_96590f1e>,
         <https://sappho-digital.com/person/author_96e97674>,
+        <https://sappho-digital.com/person/author_9736va81>,
         <https://sappho-digital.com/person/author_97660a23>,
         <https://sappho-digital.com/person/author_9894d650>,
         <https://sappho-digital.com/person/author_98ac3050>,
@@ -44924,6 +44992,7 @@
         <https://sappho-digital.com/identifier/Q141518213>,
         <https://sappho-digital.com/identifier/Q141776027>,
         <https://sappho-digital.com/identifier/Q1425761>,
+        <https://sappho-digital.com/identifier/Q142593881>,
         <https://sappho-digital.com/identifier/Q1429942>,
         <https://sappho-digital.com/identifier/Q1446007>,
         <https://sappho-digital.com/identifier/Q1448694>,
@@ -46328,6 +46397,7 @@
         <https://sappho-digital.com/identifier/author_96590f1e>,
         <https://sappho-digital.com/identifier/author_966c0c55>,
         <https://sappho-digital.com/identifier/author_96e97674>,
+        <https://sappho-digital.com/identifier/author_9736va81>,
         <https://sappho-digital.com/identifier/author_97660a23>,
         <https://sappho-digital.com/identifier/author_9894d650>,
         <https://sappho-digital.com/identifier/author_98ac3050>,
@@ -46834,6 +46904,7 @@
         <https://sappho-digital.com/identifier/place_q3958>,
         <https://sappho-digital.com/identifier/place_q3978>,
         <https://sappho-digital.com/identifier/place_q39785>,
+        <https://sappho-digital.com/identifier/place_q406>,
         <https://sappho-digital.com/identifier/place_q40623>,
         <https://sappho-digital.com/identifier/place_q4065>,
         <https://sappho-digital.com/identifier/place_q4077>,
@@ -46953,6 +47024,7 @@
         <https://sappho-digital.com/identifier/place_q666344>,
         <https://sappho-digital.com/identifier/place_q666385>,
         <https://sappho-digital.com/identifier/place_q666399>,
+        <https://sappho-digital.com/identifier/place_q66971708>,
         <https://sappho-digital.com/identifier/place_q670009>,
         <https://sappho-digital.com/identifier/place_q671402>,
         <https://sappho-digital.com/identifier/place_q671891>,

@@ -72148,6 +72148,10 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     rdfs:label "1869-02-11"^^xsd:date ;
     ecrm:P4i_is_time-span_of <https://sappho-digital.com/birth/author_741b7a44> .
 
+<https://sappho-digital.com/timespan/18691209> a ecrm:E52_Time-Span ;
+    rdfs:label "1869-12-09"^^xsd:date ;
+    ecrm:P4i_is_time-span_of <https://sappho-digital.com/birth/author_9736va81> .
+
 <https://sappho-digital.com/timespan/18700000> a ecrm:E52_Time-Span ;
     rdfs:label "1870-00-00" ;
     ecrm:P4i_is_time-span_of <https://sappho-digital.com/birth/author_e4b9df24> .
@@ -72879,6 +72883,10 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/timespan/19160312> a ecrm:E52_Time-Span ;
     rdfs:label "1916-03-12"^^xsd:date ;
     ecrm:P4i_is_time-span_of <https://sappho-digital.com/death/author_c9ceb171> .
+
+<https://sappho-digital.com/timespan/19161016> a ecrm:E52_Time-Span ;
+    rdfs:label "1916-10-16"^^xsd:date ;
+    ecrm:P4i_is_time-span_of <https://sappho-digital.com/death/author_9736va81> .
 
 <https://sappho-digital.com/timespan/19170409> a ecrm:E52_Time-Span ;
     rdfs:label "1917-04-09"^^xsd:date ;
@@ -165574,12 +165582,6 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     ecrm:P14_carried_out_by <https://sappho-digital.com/person/author_e00f499f> ;
     lrmoo:R17_created <https://sappho-digital.com/expression/bibl_2c66f611> .
 
-<https://sappho-digital.com/expression_creation/bibl_2c7f182d> a lrmoo:F28_Expression_Creation ;
-    rdfs:label "Expressionserstellung von Gräfin Thunen. Intimes vom Oesterreichisch-ungarischen Hochadel"@de,
-        "Expression Creation of Gräfin Thunen. Intimes vom Oesterreichisch-ungarischen Hochadel"@en ;
-    ecrm:P14_carried_out_by <https://sappho-digital.com/person/author_97660a23> ;
-    lrmoo:R17_created <https://sappho-digital.com/expression/bibl_2c7f182d> .
-
 <https://sappho-digital.com/expression_creation/bibl_2ca7f274> a lrmoo:F28_Expression_Creation ;
     rdfs:label "Expressionserstellung von Gleich und Gleich"@de,
         "Expression Creation of Gleich und Gleich"@en ;
@@ -182179,6 +182181,11 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     ecrm:P1i_identifies <https://sappho-digital.com/person/author_bb878fae> ;
     ecrm:P2_has_type <https://sappho-digital.com/id_type/wikidata> .
 
+<https://sappho-digital.com/identifier/Q142593881> a ecrm:E42_Identifier ;
+    rdfs:label "Q142593881" ;
+    ecrm:P1i_identifies <https://sappho-digital.com/person/author_9736va81> ;
+    ecrm:P2_has_type <https://sappho-digital.com/id_type/wikidata> .
+
 <https://sappho-digital.com/identifier/Q1429942> a ecrm:E42_Identifier ;
     rdfs:label "Q1429942" ;
     ecrm:P1i_identifies <https://sappho-digital.com/person/author_14234df5> ;
@@ -186982,6 +186989,11 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/identifier/author_96e97674> a ecrm:E42_Identifier ;
     rdfs:label "author_96e97674" ;
     ecrm:P1i_identifies <https://sappho-digital.com/person/author_96e97674> ;
+    ecrm:P2_has_type <https://sappho-digital.com/id_type/sappho-digital> .
+
+<https://sappho-digital.com/identifier/author_9736va81> a ecrm:E42_Identifier ;
+    rdfs:label "author_9736va81" ;
+    ecrm:P1i_identifies <https://sappho-digital.com/person/author_9736va81> ;
     ecrm:P2_has_type <https://sappho-digital.com/id_type/sappho-digital> .
 
 <https://sappho-digital.com/identifier/author_97660a23> a ecrm:E42_Identifier ;
@@ -200359,6 +200371,11 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     ecrm:P1i_identifies <https://sappho-digital.com/place/place_q39785> ;
     ecrm:P2_has_type <https://sappho-digital.com/id_type/sappho-digital> .
 
+<https://sappho-digital.com/identifier/place_q406> a ecrm:E42_Identifier ;
+    rdfs:label "place_q406" ;
+    ecrm:P1i_identifies <https://sappho-digital.com/place/place_q406> ;
+    ecrm:P2_has_type <https://sappho-digital.com/id_type/sappho-digital> .
+
 <https://sappho-digital.com/identifier/place_q40623> a ecrm:E42_Identifier ;
     rdfs:label "place_q40623" ;
     ecrm:P1i_identifies <https://sappho-digital.com/place/place_q40623> ;
@@ -200952,6 +200969,11 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
 <https://sappho-digital.com/identifier/place_q666399> a ecrm:E42_Identifier ;
     rdfs:label "place_q666399" ;
     ecrm:P1i_identifies <https://sappho-digital.com/place/place_q666399> ;
+    ecrm:P2_has_type <https://sappho-digital.com/id_type/sappho-digital> .
+
+<https://sappho-digital.com/identifier/place_q66971708> a ecrm:E42_Identifier ;
+    rdfs:label "place_q66971708" ;
+    ecrm:P1i_identifies <https://sappho-digital.com/place/place_q66971708> ;
     ecrm:P2_has_type <https://sappho-digital.com/id_type/sappho-digital> .
 
 <https://sappho-digital.com/identifier/place_q670009> a ecrm:E42_Identifier ;
@@ -205568,6 +205590,13 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     ecrm:P7i_witnessed <https://sappho-digital.com/birth/author_54a37cad> ;
     owl:sameAs <https://www.wikidata.org/entity/Q39785> .
 
+<https://sappho-digital.com/place/place_q406> a ecrm:E53_Place ;
+    rdfs:label "Istanbul"@de,
+        "Istanbul"@en ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/place_q406> ;
+    ecrm:P7i_witnessed <https://sappho-digital.com/death/author_9736va81> ;
+    owl:sameAs <https://www.wikidata.org/entity/Q406> .
+
 <https://sappho-digital.com/place/place_q40623> a ecrm:E53_Place ;
     rdfs:label "Quedlinburg"@de,
         "Quedlinburg"@en ;
@@ -206288,6 +206317,13 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/place_q666399> ;
     ecrm:P7i_witnessed <https://sappho-digital.com/death/author_90f115c3> ;
     owl:sameAs <https://www.wikidata.org/entity/Q666399> .
+
+<https://sappho-digital.com/place/place_q66971708> a ecrm:E53_Place ;
+    rdfs:label "Breg"@de,
+        "Breg"@en ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/place_q66971708> ;
+    ecrm:P7i_witnessed <https://sappho-digital.com/birth/author_9736va81> ;
+    owl:sameAs <https://www.wikidata.org/entity/Q66971708> .
 
 <https://sappho-digital.com/place/place_q670009> a ecrm:E53_Place ;
     rdfs:label "Maria Enzersdorf"@de,
@@ -211439,9 +211475,17 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     ecrm:P98_brought_into_life <https://sappho-digital.com/person/author_96e97674> ;
     prov:wasDerivedFrom <https://www.wikidata.org/entity/Q66605> .
 
+<https://sappho-digital.com/birth/author_9736va81> a ecrm:E67_Birth ;
+    rdfs:label "Geburt von Eugen Hermann von Baillou"@de,
+        "Birth of Eugen Hermann von Baillou"@en ;
+    ecrm:P4_has_time-span <https://sappho-digital.com/timespan/18691209> ;
+    ecrm:P7_took_place_at <https://sappho-digital.com/place/place_q66971708> ;
+    ecrm:P98_brought_into_life <https://sappho-digital.com/person/author_9736va81> ;
+    prov:wasDerivedFrom <https://www.wikidata.org/entity/Q142593881> .
+
 <https://sappho-digital.com/birth/author_97660a23> a ecrm:E67_Birth ;
-    rdfs:label "Geburt von Alfons von Baillou [und Eugen Hermann von Baillou?]"@de,
-        "Birth of Alfons von Baillou [und Eugen Hermann von Baillou?]"@en ;
+    rdfs:label "Geburt von Alfons von Baillou"@de,
+        "Birth of Alfons von Baillou"@en ;
     ecrm:P4_has_time-span <https://sappho-digital.com/timespan/18730116> ;
     ecrm:P7_took_place_at <https://sappho-digital.com/place/place_q638306> ;
     ecrm:P98_brought_into_life <https://sappho-digital.com/person/author_97660a23> ;
@@ -215095,9 +215139,17 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     ecrm:P7_took_place_at <https://sappho-digital.com/place/place_2bd03983> ;
     prov:wasDerivedFrom <https://www.wikidata.org/entity/Q66605> .
 
+<https://sappho-digital.com/death/author_9736va81> a ecrm:E69_Death ;
+    rdfs:label "Tod von Eugen Hermann von Baillou"@de,
+        "Death of Eugen Hermann von Baillou"@en ;
+    ecrm:P100_was_death_of <https://sappho-digital.com/person/author_9736va81> ;
+    ecrm:P4_has_time-span <https://sappho-digital.com/timespan/19161016> ;
+    ecrm:P7_took_place_at <https://sappho-digital.com/place/place_q406> ;
+    prov:wasDerivedFrom <https://www.wikidata.org/entity/Q142593881> .
+
 <https://sappho-digital.com/death/author_97660a23> a ecrm:E69_Death ;
-    rdfs:label "Tod von Alfons von Baillou [und Eugen Hermann von Baillou?]"@de,
-        "Death of Alfons von Baillou [und Eugen Hermann von Baillou?]"@en ;
+    rdfs:label "Tod von Alfons von Baillou"@de,
+        "Death of Alfons von Baillou"@en ;
     ecrm:P100_was_death_of <https://sappho-digital.com/person/author_97660a23> ;
     ecrm:P4_has_time-span <https://sappho-digital.com/timespan/19451027> ;
     ecrm:P7_took_place_at <https://sappho-digital.com/place/place_q572622> ;
@@ -216730,6 +216782,13 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     ecrm:P14_carried_out_by <https://sappho-digital.com/person/author_aba1427a> ;
     ecrm:P4_has_time-span <https://sappho-digital.com/timespan/1731> ;
     lrmoo:R17_created <https://sappho-digital.com/expression/bibl_29dac241> .
+
+<https://sappho-digital.com/expression_creation/bibl_2c7f182d> a lrmoo:F28_Expression_Creation ;
+    rdfs:label "Expressionserstellung von Gräfin Thunen. Intimes vom Oesterreichisch-ungarischen Hochadel"@de,
+        "Expression Creation of Gräfin Thunen. Intimes vom Oesterreichisch-ungarischen Hochadel"@en ;
+    ecrm:P14_carried_out_by <https://sappho-digital.com/person/author_9736va81>,
+        <https://sappho-digital.com/person/author_97660a23> ;
+    lrmoo:R17_created <https://sappho-digital.com/expression/bibl_2c7f182d> .
 
 <https://sappho-digital.com/expression_creation/bibl_2cdd6f9c> a lrmoo:F28_Expression_Creation ;
     rdfs:label "Expressionserstellung von Grabschrift einer Nachtigall"@de,
@@ -232785,15 +232844,6 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern""
     ecrm:P4_has_time-span <https://sappho-digital.com/timespan/1945> ;
     ecrm:P7_took_place_at <https://sappho-digital.com/place/place_95b8315b> ;
     lrmoo:R24_created <https://sappho-digital.com/manifestation/bibl_2b669fa6> .
-
-<https://sappho-digital.com/manifestation_creation/bibl_2c7f182d> a lrmoo:F30_Manifestation_Creation ;
-    rdfs:label "Manifestationserstellung von Gräfin Thunen. Intimes vom Oesterreichisch-ungarischen Hochadel"@de,
-        "Manifestation Creation of Gräfin Thunen. Intimes vom Oesterreichisch-ungarischen Hochadel"@en ;
-    ecrm:P14_carried_out_by <https://sappho-digital.com/person/author_97660a23>,
-        <https://sappho-digital.com/publisher/publisher_f8a3a067> ;
-    ecrm:P4_has_time-span <https://sappho-digital.com/timespan/1906> ;
-    ecrm:P7_took_place_at <https://sappho-digital.com/place/place_efeaa516> ;
-    lrmoo:R24_created <https://sappho-digital.com/manifestation/bibl_2c7f182d> .
 
 <https://sappho-digital.com/manifestation_creation/bibl_2cb6f632> a lrmoo:F30_Manifestation_Creation ;
     rdfs:label "Manifestationserstellung von Serapis. Historischer Roman"@de,
@@ -251486,6 +251536,16 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     ecrm:P7_took_place_at <https://sappho-digital.com/place/place_d35a02eb> ;
     lrmoo:R24_created <https://sappho-digital.com/manifestation/bibl_286cebb8_1911> .
 
+<https://sappho-digital.com/manifestation_creation/bibl_2c7f182d> a lrmoo:F30_Manifestation_Creation ;
+    rdfs:label "Manifestationserstellung von Gräfin Thunen. Intimes vom Oesterreichisch-ungarischen Hochadel"@de,
+        "Manifestation Creation of Gräfin Thunen. Intimes vom Oesterreichisch-ungarischen Hochadel"@en ;
+    ecrm:P14_carried_out_by <https://sappho-digital.com/person/author_9736va81>,
+        <https://sappho-digital.com/person/author_97660a23>,
+        <https://sappho-digital.com/publisher/publisher_f8a3a067> ;
+    ecrm:P4_has_time-span <https://sappho-digital.com/timespan/1906> ;
+    ecrm:P7_took_place_at <https://sappho-digital.com/place/place_efeaa516> ;
+    lrmoo:R24_created <https://sappho-digital.com/manifestation/bibl_2c7f182d> .
+
 <https://sappho-digital.com/manifestation_creation/bibl_30c714e2> a lrmoo:F30_Manifestation_Creation ;
     rdfs:label "Manifestationserstellung von Schweigeminute"@de,
         "Manifestation Creation of Schweigeminute"@en ;
@@ -259892,6 +259952,17 @@ Philosophen zu Sanssouci and Sapphos Werk"""@en ;
     ecrm:P98i_was_born <https://sappho-digital.com/birth/author_92b8583a> ;
     owl:sameAs <https://d-nb.info/gnd/1072172364>,
         <https://www.wikidata.org/entity/Q138660694> .
+
+<https://sappho-digital.com/person/author_9736va81> a ecrm:E21_Person ;
+    rdfs:label "Eugen Hermann von Baillou"@de ;
+    ecrm:P100i_died_in <https://sappho-digital.com/death/author_9736va81> ;
+    ecrm:P14i_performed <https://sappho-digital.com/expression_creation/bibl_2c7f182d>,
+        <https://sappho-digital.com/manifestation_creation/bibl_2c7f182d> ;
+    ecrm:P1_is_identified_by <https://sappho-digital.com/identifier/Q142593881>,
+        <https://sappho-digital.com/identifier/author_9736va81> ;
+    ecrm:P2_has_type <https://sappho-digital.com/gender/Q6581097> ;
+    ecrm:P98i_was_born <https://sappho-digital.com/birth/author_9736va81> ;
+    owl:sameAs <https://www.wikidata.org/entity/Q142593881> .
 
 <https://sappho-digital.com/person/author_9933fb08> a ecrm:E21_Person ;
     rdfs:label "Ludwig Wilhelm von Lagnau"@de ;
@@ -331893,7 +331964,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://www.wikidata.org/entity/Q55069314> .
 
 <https://sappho-digital.com/person/author_97660a23> a ecrm:E21_Person ;
-    rdfs:label "Alfons von Baillou [und Eugen Hermann von Baillou?]"@de ;
+    rdfs:label "Alfons von Baillou"@de ;
     ecrm:P100i_died_in <https://sappho-digital.com/death/author_97660a23> ;
     ecrm:P14i_performed <https://sappho-digital.com/expression_creation/bibl_2c7f182d>,
         <https://sappho-digital.com/manifestation_creation/bibl_2c7f182d> ;
@@ -560566,416 +560637,6 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_ffadfa01_bibl_632dac82> ;
     intro:R30_hasTextPassage <https://sappho-digital.com/textpassage/textpassage_6fdacde0> .
 
-<https://sappho-digital.com/gender/Q6581097> a ecrm:E55_Type ;
-    rdfs:label "männlich"@de,
-        "male"@en ;
-    ecrm:P2_has_type <https://sappho-digital.com/gender_type/wikidata> ;
-    ecrm:P2i_is_type_of <https://sappho-digital.com/person/author_001f1b95>,
-        <https://sappho-digital.com/person/author_012dbb67>,
-        <https://sappho-digital.com/person/author_01477749>,
-        <https://sappho-digital.com/person/author_01a14763>,
-        <https://sappho-digital.com/person/author_04459b3e>,
-        <https://sappho-digital.com/person/author_04680faf>,
-        <https://sappho-digital.com/person/author_053c1ca2>,
-        <https://sappho-digital.com/person/author_05bbc90a>,
-        <https://sappho-digital.com/person/author_05c379b4>,
-        <https://sappho-digital.com/person/author_079de5c1>,
-        <https://sappho-digital.com/person/author_07b90eb1>,
-        <https://sappho-digital.com/person/author_09414448>,
-        <https://sappho-digital.com/person/author_0987846e>,
-        <https://sappho-digital.com/person/author_0b08fc2e>,
-        <https://sappho-digital.com/person/author_0cee5f5b>,
-        <https://sappho-digital.com/person/author_0d277f21>,
-        <https://sappho-digital.com/person/author_0d9a9602>,
-        <https://sappho-digital.com/person/author_0dfb434b>,
-        <https://sappho-digital.com/person/author_0djd9701>,
-        <https://sappho-digital.com/person/author_0e73027a>,
-        <https://sappho-digital.com/person/author_0ec01258>,
-        <https://sappho-digital.com/person/author_0f65c927>,
-        <https://sappho-digital.com/person/author_0feff6a0>,
-        <https://sappho-digital.com/person/author_0l1ecf9a>,
-        <https://sappho-digital.com/person/author_104b735b>,
-        <https://sappho-digital.com/person/author_1163a14a>,
-        <https://sappho-digital.com/person/author_11c6f454>,
-        <https://sappho-digital.com/person/author_12b3c9ce>,
-        <https://sappho-digital.com/person/author_12bbb2c4>,
-        <https://sappho-digital.com/person/author_135d0b69>,
-        <https://sappho-digital.com/person/author_13c78cdf>,
-        <https://sappho-digital.com/person/author_14234df5>,
-        <https://sappho-digital.com/person/author_1441e802>,
-        <https://sappho-digital.com/person/author_14d8a453>,
-        <https://sappho-digital.com/person/author_1537cf6e>,
-        <https://sappho-digital.com/person/author_168e6801>,
-        <https://sappho-digital.com/person/author_17d347f9>,
-        <https://sappho-digital.com/person/author_19a04e75>,
-        <https://sappho-digital.com/person/author_1ab6fe01>,
-        <https://sappho-digital.com/person/author_1b017ab5>,
-        <https://sappho-digital.com/person/author_1b1d8a73>,
-        <https://sappho-digital.com/person/author_1b3d4cad>,
-        <https://sappho-digital.com/person/author_1bd51bbb>,
-        <https://sappho-digital.com/person/author_1c326fef>,
-        <https://sappho-digital.com/person/author_1c589986>,
-        <https://sappho-digital.com/person/author_1d625859>,
-        <https://sappho-digital.com/person/author_1e490102>,
-        <https://sappho-digital.com/person/author_1f254435>,
-        <https://sappho-digital.com/person/author_1f574c12>,
-        <https://sappho-digital.com/person/author_1f6498c6>,
-        <https://sappho-digital.com/person/author_1f7bb685>,
-        <https://sappho-digital.com/person/author_1fd03437>,
-        <https://sappho-digital.com/person/author_20474163>,
-        <https://sappho-digital.com/person/author_20619122>,
-        <https://sappho-digital.com/person/author_2083c9d5>,
-        <https://sappho-digital.com/person/author_217ea585>,
-        <https://sappho-digital.com/person/author_21ce4315>,
-        <https://sappho-digital.com/person/author_220cae48>,
-        <https://sappho-digital.com/person/author_230b0f40>,
-        <https://sappho-digital.com/person/author_23b51863>,
-        <https://sappho-digital.com/person/author_241bfafe>,
-        <https://sappho-digital.com/person/author_249f3397>,
-        <https://sappho-digital.com/person/author_260cada1>,
-        <https://sappho-digital.com/person/author_268fcc92>,
-        <https://sappho-digital.com/person/author_26a18207>,
-        <https://sappho-digital.com/person/author_26c71d20>,
-        <https://sappho-digital.com/person/author_27500efc>,
-        <https://sappho-digital.com/person/author_296dd9b2>,
-        <https://sappho-digital.com/person/author_2a13eb29>,
-        <https://sappho-digital.com/person/author_2a6fd40a>,
-        <https://sappho-digital.com/person/author_2bca9740>,
-        <https://sappho-digital.com/person/author_2d29ece4>,
-        <https://sappho-digital.com/person/author_2db94b1e>,
-        <https://sappho-digital.com/person/author_2e79e96b>,
-        <https://sappho-digital.com/person/author_2e7fc8d9>,
-        <https://sappho-digital.com/person/author_2f14b48f>,
-        <https://sappho-digital.com/person/author_2f2c0ddf>,
-        <https://sappho-digital.com/person/author_2f4449aa>,
-        <https://sappho-digital.com/person/author_31277981>,
-        <https://sappho-digital.com/person/author_312feade>,
-        <https://sappho-digital.com/person/author_317190dd>,
-        <https://sappho-digital.com/person/author_31f5aba0>,
-        <https://sappho-digital.com/person/author_322de61d>,
-        <https://sappho-digital.com/person/author_33727565>,
-        <https://sappho-digital.com/person/author_33773316>,
-        <https://sappho-digital.com/person/author_33a63963>,
-        <https://sappho-digital.com/person/author_33aa35e7>,
-        <https://sappho-digital.com/person/author_352648f9>,
-        <https://sappho-digital.com/person/author_35712c78>,
-        <https://sappho-digital.com/person/author_361addef>,
-        <https://sappho-digital.com/person/author_3711c902>,
-        <https://sappho-digital.com/person/author_374deda4>,
-        <https://sappho-digital.com/person/author_3779d25f>,
-        <https://sappho-digital.com/person/author_37b6bec1>,
-        <https://sappho-digital.com/person/author_37fcac67>,
-        <https://sappho-digital.com/person/author_389820a7>,
-        <https://sappho-digital.com/person/author_3981a222>,
-        <https://sappho-digital.com/person/author_3a578161>,
-        <https://sappho-digital.com/person/author_3a6f93f6>,
-        <https://sappho-digital.com/person/author_3c1158f0>,
-        <https://sappho-digital.com/person/author_3c1d84af>,
-        <https://sappho-digital.com/person/author_3ca88707>,
-        <https://sappho-digital.com/person/author_3cf5c166>,
-        <https://sappho-digital.com/person/author_3d194b61>,
-        <https://sappho-digital.com/person/author_3e63e21f>,
-        <https://sappho-digital.com/person/author_3e71f643>,
-        <https://sappho-digital.com/person/author_3ebcc6dd>,
-        <https://sappho-digital.com/person/author_3f278612>,
-        <https://sappho-digital.com/person/author_3fcd9826>,
-        <https://sappho-digital.com/person/author_402dfcfd>,
-        <https://sappho-digital.com/person/author_4052161e>,
-        <https://sappho-digital.com/person/author_41109f45>,
-        <https://sappho-digital.com/person/author_41a06134>,
-        <https://sappho-digital.com/person/author_4380cb31>,
-        <https://sappho-digital.com/person/author_450707d9>,
-        <https://sappho-digital.com/person/author_45b71859>,
-        <https://sappho-digital.com/person/author_4697f5ea>,
-        <https://sappho-digital.com/person/author_46b84eb9>,
-        <https://sappho-digital.com/person/author_46e646b5>,
-        <https://sappho-digital.com/person/author_48010049>,
-        <https://sappho-digital.com/person/author_480cb744>,
-        <https://sappho-digital.com/person/author_4879dde0>,
-        <https://sappho-digital.com/person/author_48ba1f03>,
-        <https://sappho-digital.com/person/author_49a8c79a>,
-        <https://sappho-digital.com/person/author_4a193880>,
-        <https://sappho-digital.com/person/author_4a7ff7b6>,
-        <https://sappho-digital.com/person/author_4b888f17>,
-        <https://sappho-digital.com/person/author_4b944de3>,
-        <https://sappho-digital.com/person/author_4ccbbf71>,
-        <https://sappho-digital.com/person/author_4d29ad49>,
-        <https://sappho-digital.com/person/author_4d2b85d3>,
-        <https://sappho-digital.com/person/author_4d89894e>,
-        <https://sappho-digital.com/person/author_4deb50c9>,
-        <https://sappho-digital.com/person/author_4e3696a1>,
-        <https://sappho-digital.com/person/author_4e440c27>,
-        <https://sappho-digital.com/person/author_4e4cdf8e>,
-        <https://sappho-digital.com/person/author_4efc3589>,
-        <https://sappho-digital.com/person/author_50e0d270>,
-        <https://sappho-digital.com/person/author_5102104a>,
-        <https://sappho-digital.com/person/author_512e247a>,
-        <https://sappho-digital.com/person/author_51914f18>,
-        <https://sappho-digital.com/person/author_525a826b>,
-        <https://sappho-digital.com/person/author_527c60a3>,
-        <https://sappho-digital.com/person/author_529d41df>,
-        <https://sappho-digital.com/person/author_52d605a1>,
-        <https://sappho-digital.com/person/author_547138e4>,
-        <https://sappho-digital.com/person/author_54a37cad>,
-        <https://sappho-digital.com/person/author_54c5b326>,
-        <https://sappho-digital.com/person/author_561ed57e>,
-        <https://sappho-digital.com/person/author_5692b9c2>,
-        <https://sappho-digital.com/person/author_5713be4b>,
-        <https://sappho-digital.com/person/author_573b8bae>,
-        <https://sappho-digital.com/person/author_57ed33d2>,
-        <https://sappho-digital.com/person/author_58e91001>,
-        <https://sappho-digital.com/person/author_59b37975>,
-        <https://sappho-digital.com/person/author_59ec15eb>,
-        <https://sappho-digital.com/person/author_5a2e6a24>,
-        <https://sappho-digital.com/person/author_5a93c737>,
-        <https://sappho-digital.com/person/author_5b14047f>,
-        <https://sappho-digital.com/person/author_5c9a619e>,
-        <https://sappho-digital.com/person/author_5cbc88f8>,
-        <https://sappho-digital.com/person/author_5d34caa6>,
-        <https://sappho-digital.com/person/author_5dbae385>,
-        <https://sappho-digital.com/person/author_5f77b9e5>,
-        <https://sappho-digital.com/person/author_606f3655>,
-        <https://sappho-digital.com/person/author_60c3be9c>,
-        <https://sappho-digital.com/person/author_60e0b439>,
-        <https://sappho-digital.com/person/author_628a1dee>,
-        <https://sappho-digital.com/person/author_62c54763>,
-        <https://sappho-digital.com/person/author_64200121>,
-        <https://sappho-digital.com/person/author_649ab695>,
-        <https://sappho-digital.com/person/author_659f5f08>,
-        <https://sappho-digital.com/person/author_6706a04e>,
-        <https://sappho-digital.com/person/author_67c08ad5>,
-        <https://sappho-digital.com/person/author_6a63d5ff>,
-        <https://sappho-digital.com/person/author_6aef9f13>,
-        <https://sappho-digital.com/person/author_6b28d4de>,
-        <https://sappho-digital.com/person/author_6b97b3e5>,
-        <https://sappho-digital.com/person/author_6bcd0402>,
-        <https://sappho-digital.com/person/author_6bea31ba>,
-        <https://sappho-digital.com/person/author_6bf82744>,
-        <https://sappho-digital.com/person/author_6c69db4e>,
-        <https://sappho-digital.com/person/author_6cb1891c>,
-        <https://sappho-digital.com/person/author_6cb5644b>,
-        <https://sappho-digital.com/person/author_6cc9f98c>,
-        <https://sappho-digital.com/person/author_6dd6a140>,
-        <https://sappho-digital.com/person/author_6deae303>,
-        <https://sappho-digital.com/person/author_6f996abd>,
-        <https://sappho-digital.com/person/author_6fd5058e>,
-        <https://sappho-digital.com/person/author_70b62a8f>,
-        <https://sappho-digital.com/person/author_713d6c9e>,
-        <https://sappho-digital.com/person/author_719065e7>,
-        <https://sappho-digital.com/person/author_725d0c5e>,
-        <https://sappho-digital.com/person/author_736f1879>,
-        <https://sappho-digital.com/person/author_73873639>,
-        <https://sappho-digital.com/person/author_73b32242>,
-        <https://sappho-digital.com/person/author_74aff90a>,
-        <https://sappho-digital.com/person/author_754cff19>,
-        <https://sappho-digital.com/person/author_7815ab06>,
-        <https://sappho-digital.com/person/author_783332be>,
-        <https://sappho-digital.com/person/author_787b818f>,
-        <https://sappho-digital.com/person/author_78c49803>,
-        <https://sappho-digital.com/person/author_79d8165e>,
-        <https://sappho-digital.com/person/author_7a234aaa>,
-        <https://sappho-digital.com/person/author_7b93a308>,
-        <https://sappho-digital.com/person/author_7c38cf25>,
-        <https://sappho-digital.com/person/author_7c5c7291>,
-        <https://sappho-digital.com/person/author_7c69b53b>,
-        <https://sappho-digital.com/person/author_7c80bd91>,
-        <https://sappho-digital.com/person/author_7d5a00c9>,
-        <https://sappho-digital.com/person/author_7d8f4782>,
-        <https://sappho-digital.com/person/author_7e1d4cde>,
-        <https://sappho-digital.com/person/author_7ea009fb>,
-        <https://sappho-digital.com/person/author_7ea2d8de>,
-        <https://sappho-digital.com/person/author_7f467cac>,
-        <https://sappho-digital.com/person/author_8000ee92>,
-        <https://sappho-digital.com/person/author_80e4b80a>,
-        <https://sappho-digital.com/person/author_82923f4f>,
-        <https://sappho-digital.com/person/author_845ce76f>,
-        <https://sappho-digital.com/person/author_89573fb9>,
-        <https://sappho-digital.com/person/author_895fe99d>,
-        <https://sappho-digital.com/person/author_8a8c94bf>,
-        <https://sappho-digital.com/person/author_8c0a2211>,
-        <https://sappho-digital.com/person/author_8f86c2e4>,
-        <https://sappho-digital.com/person/author_900e54eb>,
-        <https://sappho-digital.com/person/author_904bde5d>,
-        <https://sappho-digital.com/person/author_90f115c3>,
-        <https://sappho-digital.com/person/author_91b3e0e9>,
-        <https://sappho-digital.com/person/author_92861ec3>,
-        <https://sappho-digital.com/person/author_92b8583a>,
-        <https://sappho-digital.com/person/author_9334e746>,
-        <https://sappho-digital.com/person/author_94083352>,
-        <https://sappho-digital.com/person/author_9634eedf>,
-        <https://sappho-digital.com/person/author_964bd09f>,
-        <https://sappho-digital.com/person/author_96590f1e>,
-        <https://sappho-digital.com/person/author_96e97674>,
-        <https://sappho-digital.com/person/author_97660a23>,
-        <https://sappho-digital.com/person/author_9894d650>,
-        <https://sappho-digital.com/person/author_98ac3050>,
-        <https://sappho-digital.com/person/author_9933fb08>,
-        <https://sappho-digital.com/person/author_997a3476>,
-        <https://sappho-digital.com/person/author_99ff6cfa>,
-        <https://sappho-digital.com/person/author_9bf8b65c>,
-        <https://sappho-digital.com/person/author_9c093075>,
-        <https://sappho-digital.com/person/author_9c90a03f>,
-        <https://sappho-digital.com/person/author_9cc4db92>,
-        <https://sappho-digital.com/person/author_9ce6f7ee>,
-        <https://sappho-digital.com/person/author_9cf0f902>,
-        <https://sappho-digital.com/person/author_9d992311>,
-        <https://sappho-digital.com/person/author_9e136a8f>,
-        <https://sappho-digital.com/person/author_9eaa8590>,
-        <https://sappho-digital.com/person/author_9f2e70a3>,
-        <https://sappho-digital.com/person/author_9fdee6ae>,
-        <https://sappho-digital.com/person/author_a1430648>,
-        <https://sappho-digital.com/person/author_a186641f>,
-        <https://sappho-digital.com/person/author_a1af1a8c>,
-        <https://sappho-digital.com/person/author_a1d3f305>,
-        <https://sappho-digital.com/person/author_a378003d>,
-        <https://sappho-digital.com/person/author_a455787b>,
-        <https://sappho-digital.com/person/author_a4d5d984>,
-        <https://sappho-digital.com/person/author_a52d43ac>,
-        <https://sappho-digital.com/person/author_a6c5a134>,
-        <https://sappho-digital.com/person/author_a814c343>,
-        <https://sappho-digital.com/person/author_a8ee8870>,
-        <https://sappho-digital.com/person/author_a98ddea4>,
-        <https://sappho-digital.com/person/author_aa770151>,
-        <https://sappho-digital.com/person/author_aba1427a>,
-        <https://sappho-digital.com/person/author_acae0b75>,
-        <https://sappho-digital.com/person/author_ae973934>,
-        <https://sappho-digital.com/person/author_aeca2de7>,
-        <https://sappho-digital.com/person/author_aed70136>,
-        <https://sappho-digital.com/person/author_b0f9b07f>,
-        <https://sappho-digital.com/person/author_b1037de0>,
-        <https://sappho-digital.com/person/author_b29d1f16>,
-        <https://sappho-digital.com/person/author_b2a5a4c0>,
-        <https://sappho-digital.com/person/author_b2d380cf>,
-        <https://sappho-digital.com/person/author_b2e2e732>,
-        <https://sappho-digital.com/person/author_b3cde7ee>,
-        <https://sappho-digital.com/person/author_b4b4af98>,
-        <https://sappho-digital.com/person/author_b4b4af99>,
-        <https://sappho-digital.com/person/author_b54a136c>,
-        <https://sappho-digital.com/person/author_b555e2fa>,
-        <https://sappho-digital.com/person/author_b5793641>,
-        <https://sappho-digital.com/person/author_b6223d75>,
-        <https://sappho-digital.com/person/author_b6688b19>,
-        <https://sappho-digital.com/person/author_b72fcd0d>,
-        <https://sappho-digital.com/person/author_b7521cbe>,
-        <https://sappho-digital.com/person/author_b75e61a3>,
-        <https://sappho-digital.com/person/author_b79d2407>,
-        <https://sappho-digital.com/person/author_b7c003bf>,
-        <https://sappho-digital.com/person/author_b7c003bo>,
-        <https://sappho-digital.com/person/author_b80ef17a>,
-        <https://sappho-digital.com/person/author_b8ba5902>,
-        <https://sappho-digital.com/person/author_b8bc3d7f>,
-        <https://sappho-digital.com/person/author_b957c79d>,
-        <https://sappho-digital.com/person/author_b9dcfe3e>,
-        <https://sappho-digital.com/person/author_b9e599ee>,
-        <https://sappho-digital.com/person/author_bb3bee84>,
-        <https://sappho-digital.com/person/author_bb41bf7f>,
-        <https://sappho-digital.com/person/author_bb878fae>,
-        <https://sappho-digital.com/person/author_bba27650>,
-        <https://sappho-digital.com/person/author_bbd2f350>,
-        <https://sappho-digital.com/person/author_bbe8c0e3>,
-        <https://sappho-digital.com/person/author_bc508170>,
-        <https://sappho-digital.com/person/author_bc8543e3>,
-        <https://sappho-digital.com/person/author_be0048fb>,
-        <https://sappho-digital.com/person/author_be909366>,
-        <https://sappho-digital.com/person/author_bf64847b>,
-        <https://sappho-digital.com/person/author_bf6d8c80>,
-        <https://sappho-digital.com/person/author_bf6f469d>,
-        <https://sappho-digital.com/person/author_c080c31b>,
-        <https://sappho-digital.com/person/author_c26b98cd>,
-        <https://sappho-digital.com/person/author_c2fce185>,
-        <https://sappho-digital.com/person/author_c32ad0f8>,
-        <https://sappho-digital.com/person/author_c418e31d>,
-        <https://sappho-digital.com/person/author_c47c8ee0>,
-        <https://sappho-digital.com/person/author_c47cb36d>,
-        <https://sappho-digital.com/person/author_c4954682>,
-        <https://sappho-digital.com/person/author_c57c28d2>,
-        <https://sappho-digital.com/person/author_c6ba13c5>,
-        <https://sappho-digital.com/person/author_c79ff4a9>,
-        <https://sappho-digital.com/person/author_c8447c3c>,
-        <https://sappho-digital.com/person/author_c85eac23>,
-        <https://sappho-digital.com/person/author_c865da59>,
-        <https://sappho-digital.com/person/author_c912b998>,
-        <https://sappho-digital.com/person/author_caa5df32>,
-        <https://sappho-digital.com/person/author_cb7f347d>,
-        <https://sappho-digital.com/person/author_cba6134b>,
-        <https://sappho-digital.com/person/author_cbc43ec0>,
-        <https://sappho-digital.com/person/author_cc2bc35c>,
-        <https://sappho-digital.com/person/author_cd16cf95>,
-        <https://sappho-digital.com/person/author_ce4b6fc9>,
-        <https://sappho-digital.com/person/author_cfc4cd50>,
-        <https://sappho-digital.com/person/author_d0204d33>,
-        <https://sappho-digital.com/person/author_d1509f6c>,
-        <https://sappho-digital.com/person/author_d16a9318>,
-        <https://sappho-digital.com/person/author_d1ce90b4>,
-        <https://sappho-digital.com/person/author_d2f72734>,
-        <https://sappho-digital.com/person/author_d31d3f33>,
-        <https://sappho-digital.com/person/author_d398349f>,
-        <https://sappho-digital.com/person/author_d4eead4e>,
-        <https://sappho-digital.com/person/author_d52e4b5b>,
-        <https://sappho-digital.com/person/author_d569aeb5>,
-        <https://sappho-digital.com/person/author_d58b53d7>,
-        <https://sappho-digital.com/person/author_d5ce330f>,
-        <https://sappho-digital.com/person/author_d5ea9f29>,
-        <https://sappho-digital.com/person/author_d5f6a8bc>,
-        <https://sappho-digital.com/person/author_d6da3022>,
-        <https://sappho-digital.com/person/author_d6ec6ac3>,
-        <https://sappho-digital.com/person/author_d9712b29>,
-        <https://sappho-digital.com/person/author_d9d5515b>,
-        <https://sappho-digital.com/person/author_db3f7fa5>,
-        <https://sappho-digital.com/person/author_dbd41688>,
-        <https://sappho-digital.com/person/author_dc27326b>,
-        <https://sappho-digital.com/person/author_dc4f5cce>,
-        <https://sappho-digital.com/person/author_df4838be>,
-        <https://sappho-digital.com/person/author_dfa2ad1a>,
-        <https://sappho-digital.com/person/author_e00f499f>,
-        <https://sappho-digital.com/person/author_e164efab>,
-        <https://sappho-digital.com/person/author_e2b027df>,
-        <https://sappho-digital.com/person/author_e375d59c>,
-        <https://sappho-digital.com/person/author_e39e7468>,
-        <https://sappho-digital.com/person/author_e3ab9dd0>,
-        <https://sappho-digital.com/person/author_e4b9df24>,
-        <https://sappho-digital.com/person/author_e521ef1b>,
-        <https://sappho-digital.com/person/author_e542f0bc>,
-        <https://sappho-digital.com/person/author_e5f7bab5>,
-        <https://sappho-digital.com/person/author_e68bfecf>,
-        <https://sappho-digital.com/person/author_e6e3afa5>,
-        <https://sappho-digital.com/person/author_e79cea2e>,
-        <https://sappho-digital.com/person/author_e8e2e042>,
-        <https://sappho-digital.com/person/author_e92e913e>,
-        <https://sappho-digital.com/person/author_ea8781b9>,
-        <https://sappho-digital.com/person/author_ebb28b20>,
-        <https://sappho-digital.com/person/author_ec30f867>,
-        <https://sappho-digital.com/person/author_ec557a00>,
-        <https://sappho-digital.com/person/author_ecd75d50>,
-        <https://sappho-digital.com/person/author_ed04744d>,
-        <https://sappho-digital.com/person/author_ed251267>,
-        <https://sappho-digital.com/person/author_eed4609b>,
-        <https://sappho-digital.com/person/author_f00cdfeb>,
-        <https://sappho-digital.com/person/author_f1bb4938>,
-        <https://sappho-digital.com/person/author_f338c317>,
-        <https://sappho-digital.com/person/author_f4cc52d6>,
-        <https://sappho-digital.com/person/author_f51c0829>,
-        <https://sappho-digital.com/person/author_f5a8b647>,
-        <https://sappho-digital.com/person/author_f5e28183>,
-        <https://sappho-digital.com/person/author_f8859041>,
-        <https://sappho-digital.com/person/author_f917bb57>,
-        <https://sappho-digital.com/person/author_f987fee8>,
-        <https://sappho-digital.com/person/author_f99433d1>,
-        <https://sappho-digital.com/person/author_fbcacc36>,
-        <https://sappho-digital.com/person/author_fc1094bb>,
-        <https://sappho-digital.com/person/author_fcbc13ca>,
-        <https://sappho-digital.com/person/author_fcd37174>,
-        <https://sappho-digital.com/person/author_fcd61c9a>,
-        <https://sappho-digital.com/person/author_fce3757f>,
-        <https://sappho-digital.com/person/author_fce53424>,
-        <https://sappho-digital.com/person/author_fe4f23b6>,
-        <https://sappho-digital.com/person/author_fee2ec24>,
-        <https://sappho-digital.com/person/author_feeadef3>,
-        <https://sappho-digital.com/person/author_fefd92e0>,
-        <https://sappho-digital.com/person/author_p5fa1fb0>,
-        <https://sappho-digital.com/person/editor_bagordo> ;
-    owl:sameAs <http://www.wikidata.org/entity/Q6581097> .
-
 <https://sappho-digital.com/feature/character/person_40792a88ba634e66> a intro:INT_Character ;
     rdfs:label "Mädchen (Figur)"@de,
         "girl (Character)"@en ;
@@ -561386,6 +561047,417 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/relation/bibl_sappho_58_bibl_sappho_30>,
         <https://sappho-digital.com/relation/bibl_sappho_58_bibl_sappho_44>,
         <https://sappho-digital.com/relation/bibl_sappho_58_bibl_sappho_56> .
+
+<https://sappho-digital.com/gender/Q6581097> a ecrm:E55_Type ;
+    rdfs:label "männlich"@de,
+        "male"@en ;
+    ecrm:P2_has_type <https://sappho-digital.com/gender_type/wikidata> ;
+    ecrm:P2i_is_type_of <https://sappho-digital.com/person/author_001f1b95>,
+        <https://sappho-digital.com/person/author_012dbb67>,
+        <https://sappho-digital.com/person/author_01477749>,
+        <https://sappho-digital.com/person/author_01a14763>,
+        <https://sappho-digital.com/person/author_04459b3e>,
+        <https://sappho-digital.com/person/author_04680faf>,
+        <https://sappho-digital.com/person/author_053c1ca2>,
+        <https://sappho-digital.com/person/author_05bbc90a>,
+        <https://sappho-digital.com/person/author_05c379b4>,
+        <https://sappho-digital.com/person/author_079de5c1>,
+        <https://sappho-digital.com/person/author_07b90eb1>,
+        <https://sappho-digital.com/person/author_09414448>,
+        <https://sappho-digital.com/person/author_0987846e>,
+        <https://sappho-digital.com/person/author_0b08fc2e>,
+        <https://sappho-digital.com/person/author_0cee5f5b>,
+        <https://sappho-digital.com/person/author_0d277f21>,
+        <https://sappho-digital.com/person/author_0d9a9602>,
+        <https://sappho-digital.com/person/author_0dfb434b>,
+        <https://sappho-digital.com/person/author_0djd9701>,
+        <https://sappho-digital.com/person/author_0e73027a>,
+        <https://sappho-digital.com/person/author_0ec01258>,
+        <https://sappho-digital.com/person/author_0f65c927>,
+        <https://sappho-digital.com/person/author_0feff6a0>,
+        <https://sappho-digital.com/person/author_0l1ecf9a>,
+        <https://sappho-digital.com/person/author_104b735b>,
+        <https://sappho-digital.com/person/author_1163a14a>,
+        <https://sappho-digital.com/person/author_11c6f454>,
+        <https://sappho-digital.com/person/author_12b3c9ce>,
+        <https://sappho-digital.com/person/author_12bbb2c4>,
+        <https://sappho-digital.com/person/author_135d0b69>,
+        <https://sappho-digital.com/person/author_13c78cdf>,
+        <https://sappho-digital.com/person/author_14234df5>,
+        <https://sappho-digital.com/person/author_1441e802>,
+        <https://sappho-digital.com/person/author_14d8a453>,
+        <https://sappho-digital.com/person/author_1537cf6e>,
+        <https://sappho-digital.com/person/author_168e6801>,
+        <https://sappho-digital.com/person/author_17d347f9>,
+        <https://sappho-digital.com/person/author_19a04e75>,
+        <https://sappho-digital.com/person/author_1ab6fe01>,
+        <https://sappho-digital.com/person/author_1b017ab5>,
+        <https://sappho-digital.com/person/author_1b1d8a73>,
+        <https://sappho-digital.com/person/author_1b3d4cad>,
+        <https://sappho-digital.com/person/author_1bd51bbb>,
+        <https://sappho-digital.com/person/author_1c326fef>,
+        <https://sappho-digital.com/person/author_1c589986>,
+        <https://sappho-digital.com/person/author_1d625859>,
+        <https://sappho-digital.com/person/author_1e490102>,
+        <https://sappho-digital.com/person/author_1f254435>,
+        <https://sappho-digital.com/person/author_1f574c12>,
+        <https://sappho-digital.com/person/author_1f6498c6>,
+        <https://sappho-digital.com/person/author_1f7bb685>,
+        <https://sappho-digital.com/person/author_1fd03437>,
+        <https://sappho-digital.com/person/author_20474163>,
+        <https://sappho-digital.com/person/author_20619122>,
+        <https://sappho-digital.com/person/author_2083c9d5>,
+        <https://sappho-digital.com/person/author_217ea585>,
+        <https://sappho-digital.com/person/author_21ce4315>,
+        <https://sappho-digital.com/person/author_220cae48>,
+        <https://sappho-digital.com/person/author_230b0f40>,
+        <https://sappho-digital.com/person/author_23b51863>,
+        <https://sappho-digital.com/person/author_241bfafe>,
+        <https://sappho-digital.com/person/author_249f3397>,
+        <https://sappho-digital.com/person/author_260cada1>,
+        <https://sappho-digital.com/person/author_268fcc92>,
+        <https://sappho-digital.com/person/author_26a18207>,
+        <https://sappho-digital.com/person/author_26c71d20>,
+        <https://sappho-digital.com/person/author_27500efc>,
+        <https://sappho-digital.com/person/author_296dd9b2>,
+        <https://sappho-digital.com/person/author_2a13eb29>,
+        <https://sappho-digital.com/person/author_2a6fd40a>,
+        <https://sappho-digital.com/person/author_2bca9740>,
+        <https://sappho-digital.com/person/author_2d29ece4>,
+        <https://sappho-digital.com/person/author_2db94b1e>,
+        <https://sappho-digital.com/person/author_2e79e96b>,
+        <https://sappho-digital.com/person/author_2e7fc8d9>,
+        <https://sappho-digital.com/person/author_2f14b48f>,
+        <https://sappho-digital.com/person/author_2f2c0ddf>,
+        <https://sappho-digital.com/person/author_2f4449aa>,
+        <https://sappho-digital.com/person/author_31277981>,
+        <https://sappho-digital.com/person/author_312feade>,
+        <https://sappho-digital.com/person/author_317190dd>,
+        <https://sappho-digital.com/person/author_31f5aba0>,
+        <https://sappho-digital.com/person/author_322de61d>,
+        <https://sappho-digital.com/person/author_33727565>,
+        <https://sappho-digital.com/person/author_33773316>,
+        <https://sappho-digital.com/person/author_33a63963>,
+        <https://sappho-digital.com/person/author_33aa35e7>,
+        <https://sappho-digital.com/person/author_352648f9>,
+        <https://sappho-digital.com/person/author_35712c78>,
+        <https://sappho-digital.com/person/author_361addef>,
+        <https://sappho-digital.com/person/author_3711c902>,
+        <https://sappho-digital.com/person/author_374deda4>,
+        <https://sappho-digital.com/person/author_3779d25f>,
+        <https://sappho-digital.com/person/author_37b6bec1>,
+        <https://sappho-digital.com/person/author_37fcac67>,
+        <https://sappho-digital.com/person/author_389820a7>,
+        <https://sappho-digital.com/person/author_3981a222>,
+        <https://sappho-digital.com/person/author_3a578161>,
+        <https://sappho-digital.com/person/author_3a6f93f6>,
+        <https://sappho-digital.com/person/author_3c1158f0>,
+        <https://sappho-digital.com/person/author_3c1d84af>,
+        <https://sappho-digital.com/person/author_3ca88707>,
+        <https://sappho-digital.com/person/author_3cf5c166>,
+        <https://sappho-digital.com/person/author_3d194b61>,
+        <https://sappho-digital.com/person/author_3e63e21f>,
+        <https://sappho-digital.com/person/author_3e71f643>,
+        <https://sappho-digital.com/person/author_3ebcc6dd>,
+        <https://sappho-digital.com/person/author_3f278612>,
+        <https://sappho-digital.com/person/author_3fcd9826>,
+        <https://sappho-digital.com/person/author_402dfcfd>,
+        <https://sappho-digital.com/person/author_4052161e>,
+        <https://sappho-digital.com/person/author_41109f45>,
+        <https://sappho-digital.com/person/author_41a06134>,
+        <https://sappho-digital.com/person/author_4380cb31>,
+        <https://sappho-digital.com/person/author_450707d9>,
+        <https://sappho-digital.com/person/author_45b71859>,
+        <https://sappho-digital.com/person/author_4697f5ea>,
+        <https://sappho-digital.com/person/author_46b84eb9>,
+        <https://sappho-digital.com/person/author_46e646b5>,
+        <https://sappho-digital.com/person/author_48010049>,
+        <https://sappho-digital.com/person/author_480cb744>,
+        <https://sappho-digital.com/person/author_4879dde0>,
+        <https://sappho-digital.com/person/author_48ba1f03>,
+        <https://sappho-digital.com/person/author_49a8c79a>,
+        <https://sappho-digital.com/person/author_4a193880>,
+        <https://sappho-digital.com/person/author_4a7ff7b6>,
+        <https://sappho-digital.com/person/author_4b888f17>,
+        <https://sappho-digital.com/person/author_4b944de3>,
+        <https://sappho-digital.com/person/author_4ccbbf71>,
+        <https://sappho-digital.com/person/author_4d29ad49>,
+        <https://sappho-digital.com/person/author_4d2b85d3>,
+        <https://sappho-digital.com/person/author_4d89894e>,
+        <https://sappho-digital.com/person/author_4deb50c9>,
+        <https://sappho-digital.com/person/author_4e3696a1>,
+        <https://sappho-digital.com/person/author_4e440c27>,
+        <https://sappho-digital.com/person/author_4e4cdf8e>,
+        <https://sappho-digital.com/person/author_4efc3589>,
+        <https://sappho-digital.com/person/author_50e0d270>,
+        <https://sappho-digital.com/person/author_5102104a>,
+        <https://sappho-digital.com/person/author_512e247a>,
+        <https://sappho-digital.com/person/author_51914f18>,
+        <https://sappho-digital.com/person/author_525a826b>,
+        <https://sappho-digital.com/person/author_527c60a3>,
+        <https://sappho-digital.com/person/author_529d41df>,
+        <https://sappho-digital.com/person/author_52d605a1>,
+        <https://sappho-digital.com/person/author_547138e4>,
+        <https://sappho-digital.com/person/author_54a37cad>,
+        <https://sappho-digital.com/person/author_54c5b326>,
+        <https://sappho-digital.com/person/author_561ed57e>,
+        <https://sappho-digital.com/person/author_5692b9c2>,
+        <https://sappho-digital.com/person/author_5713be4b>,
+        <https://sappho-digital.com/person/author_573b8bae>,
+        <https://sappho-digital.com/person/author_57ed33d2>,
+        <https://sappho-digital.com/person/author_58e91001>,
+        <https://sappho-digital.com/person/author_59b37975>,
+        <https://sappho-digital.com/person/author_59ec15eb>,
+        <https://sappho-digital.com/person/author_5a2e6a24>,
+        <https://sappho-digital.com/person/author_5a93c737>,
+        <https://sappho-digital.com/person/author_5b14047f>,
+        <https://sappho-digital.com/person/author_5c9a619e>,
+        <https://sappho-digital.com/person/author_5cbc88f8>,
+        <https://sappho-digital.com/person/author_5d34caa6>,
+        <https://sappho-digital.com/person/author_5dbae385>,
+        <https://sappho-digital.com/person/author_5f77b9e5>,
+        <https://sappho-digital.com/person/author_606f3655>,
+        <https://sappho-digital.com/person/author_60c3be9c>,
+        <https://sappho-digital.com/person/author_60e0b439>,
+        <https://sappho-digital.com/person/author_628a1dee>,
+        <https://sappho-digital.com/person/author_62c54763>,
+        <https://sappho-digital.com/person/author_64200121>,
+        <https://sappho-digital.com/person/author_649ab695>,
+        <https://sappho-digital.com/person/author_659f5f08>,
+        <https://sappho-digital.com/person/author_6706a04e>,
+        <https://sappho-digital.com/person/author_67c08ad5>,
+        <https://sappho-digital.com/person/author_6a63d5ff>,
+        <https://sappho-digital.com/person/author_6aef9f13>,
+        <https://sappho-digital.com/person/author_6b28d4de>,
+        <https://sappho-digital.com/person/author_6b97b3e5>,
+        <https://sappho-digital.com/person/author_6bcd0402>,
+        <https://sappho-digital.com/person/author_6bea31ba>,
+        <https://sappho-digital.com/person/author_6bf82744>,
+        <https://sappho-digital.com/person/author_6c69db4e>,
+        <https://sappho-digital.com/person/author_6cb1891c>,
+        <https://sappho-digital.com/person/author_6cb5644b>,
+        <https://sappho-digital.com/person/author_6cc9f98c>,
+        <https://sappho-digital.com/person/author_6dd6a140>,
+        <https://sappho-digital.com/person/author_6deae303>,
+        <https://sappho-digital.com/person/author_6f996abd>,
+        <https://sappho-digital.com/person/author_6fd5058e>,
+        <https://sappho-digital.com/person/author_70b62a8f>,
+        <https://sappho-digital.com/person/author_713d6c9e>,
+        <https://sappho-digital.com/person/author_719065e7>,
+        <https://sappho-digital.com/person/author_725d0c5e>,
+        <https://sappho-digital.com/person/author_736f1879>,
+        <https://sappho-digital.com/person/author_73873639>,
+        <https://sappho-digital.com/person/author_73b32242>,
+        <https://sappho-digital.com/person/author_74aff90a>,
+        <https://sappho-digital.com/person/author_754cff19>,
+        <https://sappho-digital.com/person/author_7815ab06>,
+        <https://sappho-digital.com/person/author_783332be>,
+        <https://sappho-digital.com/person/author_787b818f>,
+        <https://sappho-digital.com/person/author_78c49803>,
+        <https://sappho-digital.com/person/author_79d8165e>,
+        <https://sappho-digital.com/person/author_7a234aaa>,
+        <https://sappho-digital.com/person/author_7b93a308>,
+        <https://sappho-digital.com/person/author_7c38cf25>,
+        <https://sappho-digital.com/person/author_7c5c7291>,
+        <https://sappho-digital.com/person/author_7c69b53b>,
+        <https://sappho-digital.com/person/author_7c80bd91>,
+        <https://sappho-digital.com/person/author_7d5a00c9>,
+        <https://sappho-digital.com/person/author_7d8f4782>,
+        <https://sappho-digital.com/person/author_7e1d4cde>,
+        <https://sappho-digital.com/person/author_7ea009fb>,
+        <https://sappho-digital.com/person/author_7ea2d8de>,
+        <https://sappho-digital.com/person/author_7f467cac>,
+        <https://sappho-digital.com/person/author_8000ee92>,
+        <https://sappho-digital.com/person/author_80e4b80a>,
+        <https://sappho-digital.com/person/author_82923f4f>,
+        <https://sappho-digital.com/person/author_845ce76f>,
+        <https://sappho-digital.com/person/author_89573fb9>,
+        <https://sappho-digital.com/person/author_895fe99d>,
+        <https://sappho-digital.com/person/author_8a8c94bf>,
+        <https://sappho-digital.com/person/author_8c0a2211>,
+        <https://sappho-digital.com/person/author_8f86c2e4>,
+        <https://sappho-digital.com/person/author_900e54eb>,
+        <https://sappho-digital.com/person/author_904bde5d>,
+        <https://sappho-digital.com/person/author_90f115c3>,
+        <https://sappho-digital.com/person/author_91b3e0e9>,
+        <https://sappho-digital.com/person/author_92861ec3>,
+        <https://sappho-digital.com/person/author_92b8583a>,
+        <https://sappho-digital.com/person/author_9334e746>,
+        <https://sappho-digital.com/person/author_94083352>,
+        <https://sappho-digital.com/person/author_9634eedf>,
+        <https://sappho-digital.com/person/author_964bd09f>,
+        <https://sappho-digital.com/person/author_96590f1e>,
+        <https://sappho-digital.com/person/author_96e97674>,
+        <https://sappho-digital.com/person/author_9736va81>,
+        <https://sappho-digital.com/person/author_97660a23>,
+        <https://sappho-digital.com/person/author_9894d650>,
+        <https://sappho-digital.com/person/author_98ac3050>,
+        <https://sappho-digital.com/person/author_9933fb08>,
+        <https://sappho-digital.com/person/author_997a3476>,
+        <https://sappho-digital.com/person/author_99ff6cfa>,
+        <https://sappho-digital.com/person/author_9bf8b65c>,
+        <https://sappho-digital.com/person/author_9c093075>,
+        <https://sappho-digital.com/person/author_9c90a03f>,
+        <https://sappho-digital.com/person/author_9cc4db92>,
+        <https://sappho-digital.com/person/author_9ce6f7ee>,
+        <https://sappho-digital.com/person/author_9cf0f902>,
+        <https://sappho-digital.com/person/author_9d992311>,
+        <https://sappho-digital.com/person/author_9e136a8f>,
+        <https://sappho-digital.com/person/author_9eaa8590>,
+        <https://sappho-digital.com/person/author_9f2e70a3>,
+        <https://sappho-digital.com/person/author_9fdee6ae>,
+        <https://sappho-digital.com/person/author_a1430648>,
+        <https://sappho-digital.com/person/author_a186641f>,
+        <https://sappho-digital.com/person/author_a1af1a8c>,
+        <https://sappho-digital.com/person/author_a1d3f305>,
+        <https://sappho-digital.com/person/author_a378003d>,
+        <https://sappho-digital.com/person/author_a455787b>,
+        <https://sappho-digital.com/person/author_a4d5d984>,
+        <https://sappho-digital.com/person/author_a52d43ac>,
+        <https://sappho-digital.com/person/author_a6c5a134>,
+        <https://sappho-digital.com/person/author_a814c343>,
+        <https://sappho-digital.com/person/author_a8ee8870>,
+        <https://sappho-digital.com/person/author_a98ddea4>,
+        <https://sappho-digital.com/person/author_aa770151>,
+        <https://sappho-digital.com/person/author_aba1427a>,
+        <https://sappho-digital.com/person/author_acae0b75>,
+        <https://sappho-digital.com/person/author_ae973934>,
+        <https://sappho-digital.com/person/author_aeca2de7>,
+        <https://sappho-digital.com/person/author_aed70136>,
+        <https://sappho-digital.com/person/author_b0f9b07f>,
+        <https://sappho-digital.com/person/author_b1037de0>,
+        <https://sappho-digital.com/person/author_b29d1f16>,
+        <https://sappho-digital.com/person/author_b2a5a4c0>,
+        <https://sappho-digital.com/person/author_b2d380cf>,
+        <https://sappho-digital.com/person/author_b2e2e732>,
+        <https://sappho-digital.com/person/author_b3cde7ee>,
+        <https://sappho-digital.com/person/author_b4b4af98>,
+        <https://sappho-digital.com/person/author_b4b4af99>,
+        <https://sappho-digital.com/person/author_b54a136c>,
+        <https://sappho-digital.com/person/author_b555e2fa>,
+        <https://sappho-digital.com/person/author_b5793641>,
+        <https://sappho-digital.com/person/author_b6223d75>,
+        <https://sappho-digital.com/person/author_b6688b19>,
+        <https://sappho-digital.com/person/author_b72fcd0d>,
+        <https://sappho-digital.com/person/author_b7521cbe>,
+        <https://sappho-digital.com/person/author_b75e61a3>,
+        <https://sappho-digital.com/person/author_b79d2407>,
+        <https://sappho-digital.com/person/author_b7c003bf>,
+        <https://sappho-digital.com/person/author_b7c003bo>,
+        <https://sappho-digital.com/person/author_b80ef17a>,
+        <https://sappho-digital.com/person/author_b8ba5902>,
+        <https://sappho-digital.com/person/author_b8bc3d7f>,
+        <https://sappho-digital.com/person/author_b957c79d>,
+        <https://sappho-digital.com/person/author_b9dcfe3e>,
+        <https://sappho-digital.com/person/author_b9e599ee>,
+        <https://sappho-digital.com/person/author_bb3bee84>,
+        <https://sappho-digital.com/person/author_bb41bf7f>,
+        <https://sappho-digital.com/person/author_bb878fae>,
+        <https://sappho-digital.com/person/author_bba27650>,
+        <https://sappho-digital.com/person/author_bbd2f350>,
+        <https://sappho-digital.com/person/author_bbe8c0e3>,
+        <https://sappho-digital.com/person/author_bc508170>,
+        <https://sappho-digital.com/person/author_bc8543e3>,
+        <https://sappho-digital.com/person/author_be0048fb>,
+        <https://sappho-digital.com/person/author_be909366>,
+        <https://sappho-digital.com/person/author_bf64847b>,
+        <https://sappho-digital.com/person/author_bf6d8c80>,
+        <https://sappho-digital.com/person/author_bf6f469d>,
+        <https://sappho-digital.com/person/author_c080c31b>,
+        <https://sappho-digital.com/person/author_c26b98cd>,
+        <https://sappho-digital.com/person/author_c2fce185>,
+        <https://sappho-digital.com/person/author_c32ad0f8>,
+        <https://sappho-digital.com/person/author_c418e31d>,
+        <https://sappho-digital.com/person/author_c47c8ee0>,
+        <https://sappho-digital.com/person/author_c47cb36d>,
+        <https://sappho-digital.com/person/author_c4954682>,
+        <https://sappho-digital.com/person/author_c57c28d2>,
+        <https://sappho-digital.com/person/author_c6ba13c5>,
+        <https://sappho-digital.com/person/author_c79ff4a9>,
+        <https://sappho-digital.com/person/author_c8447c3c>,
+        <https://sappho-digital.com/person/author_c85eac23>,
+        <https://sappho-digital.com/person/author_c865da59>,
+        <https://sappho-digital.com/person/author_c912b998>,
+        <https://sappho-digital.com/person/author_caa5df32>,
+        <https://sappho-digital.com/person/author_cb7f347d>,
+        <https://sappho-digital.com/person/author_cba6134b>,
+        <https://sappho-digital.com/person/author_cbc43ec0>,
+        <https://sappho-digital.com/person/author_cc2bc35c>,
+        <https://sappho-digital.com/person/author_cd16cf95>,
+        <https://sappho-digital.com/person/author_ce4b6fc9>,
+        <https://sappho-digital.com/person/author_cfc4cd50>,
+        <https://sappho-digital.com/person/author_d0204d33>,
+        <https://sappho-digital.com/person/author_d1509f6c>,
+        <https://sappho-digital.com/person/author_d16a9318>,
+        <https://sappho-digital.com/person/author_d1ce90b4>,
+        <https://sappho-digital.com/person/author_d2f72734>,
+        <https://sappho-digital.com/person/author_d31d3f33>,
+        <https://sappho-digital.com/person/author_d398349f>,
+        <https://sappho-digital.com/person/author_d4eead4e>,
+        <https://sappho-digital.com/person/author_d52e4b5b>,
+        <https://sappho-digital.com/person/author_d569aeb5>,
+        <https://sappho-digital.com/person/author_d58b53d7>,
+        <https://sappho-digital.com/person/author_d5ce330f>,
+        <https://sappho-digital.com/person/author_d5ea9f29>,
+        <https://sappho-digital.com/person/author_d5f6a8bc>,
+        <https://sappho-digital.com/person/author_d6da3022>,
+        <https://sappho-digital.com/person/author_d6ec6ac3>,
+        <https://sappho-digital.com/person/author_d9712b29>,
+        <https://sappho-digital.com/person/author_d9d5515b>,
+        <https://sappho-digital.com/person/author_db3f7fa5>,
+        <https://sappho-digital.com/person/author_dbd41688>,
+        <https://sappho-digital.com/person/author_dc27326b>,
+        <https://sappho-digital.com/person/author_dc4f5cce>,
+        <https://sappho-digital.com/person/author_df4838be>,
+        <https://sappho-digital.com/person/author_dfa2ad1a>,
+        <https://sappho-digital.com/person/author_e00f499f>,
+        <https://sappho-digital.com/person/author_e164efab>,
+        <https://sappho-digital.com/person/author_e2b027df>,
+        <https://sappho-digital.com/person/author_e375d59c>,
+        <https://sappho-digital.com/person/author_e39e7468>,
+        <https://sappho-digital.com/person/author_e3ab9dd0>,
+        <https://sappho-digital.com/person/author_e4b9df24>,
+        <https://sappho-digital.com/person/author_e521ef1b>,
+        <https://sappho-digital.com/person/author_e542f0bc>,
+        <https://sappho-digital.com/person/author_e5f7bab5>,
+        <https://sappho-digital.com/person/author_e68bfecf>,
+        <https://sappho-digital.com/person/author_e6e3afa5>,
+        <https://sappho-digital.com/person/author_e79cea2e>,
+        <https://sappho-digital.com/person/author_e8e2e042>,
+        <https://sappho-digital.com/person/author_e92e913e>,
+        <https://sappho-digital.com/person/author_ea8781b9>,
+        <https://sappho-digital.com/person/author_ebb28b20>,
+        <https://sappho-digital.com/person/author_ec30f867>,
+        <https://sappho-digital.com/person/author_ec557a00>,
+        <https://sappho-digital.com/person/author_ecd75d50>,
+        <https://sappho-digital.com/person/author_ed04744d>,
+        <https://sappho-digital.com/person/author_ed251267>,
+        <https://sappho-digital.com/person/author_eed4609b>,
+        <https://sappho-digital.com/person/author_f00cdfeb>,
+        <https://sappho-digital.com/person/author_f1bb4938>,
+        <https://sappho-digital.com/person/author_f338c317>,
+        <https://sappho-digital.com/person/author_f4cc52d6>,
+        <https://sappho-digital.com/person/author_f51c0829>,
+        <https://sappho-digital.com/person/author_f5a8b647>,
+        <https://sappho-digital.com/person/author_f5e28183>,
+        <https://sappho-digital.com/person/author_f8859041>,
+        <https://sappho-digital.com/person/author_f917bb57>,
+        <https://sappho-digital.com/person/author_f987fee8>,
+        <https://sappho-digital.com/person/author_f99433d1>,
+        <https://sappho-digital.com/person/author_fbcacc36>,
+        <https://sappho-digital.com/person/author_fc1094bb>,
+        <https://sappho-digital.com/person/author_fcbc13ca>,
+        <https://sappho-digital.com/person/author_fcd37174>,
+        <https://sappho-digital.com/person/author_fcd61c9a>,
+        <https://sappho-digital.com/person/author_fce3757f>,
+        <https://sappho-digital.com/person/author_fce53424>,
+        <https://sappho-digital.com/person/author_fe4f23b6>,
+        <https://sappho-digital.com/person/author_fee2ec24>,
+        <https://sappho-digital.com/person/author_feeadef3>,
+        <https://sappho-digital.com/person/author_fefd92e0>,
+        <https://sappho-digital.com/person/author_p5fa1fb0>,
+        <https://sappho-digital.com/person/editor_bagordo> ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6581097> .
 
 <https://sappho-digital.com/expression/bibl_458b7c88> a lrmoo:F2_Expression ;
     rdfs:label "Sappho und Phaon"@de ;
@@ -572313,6 +572385,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/identifier/Q141776027>,
         <https://sappho-digital.com/identifier/Q141962329>,
         <https://sappho-digital.com/identifier/Q1425761>,
+        <https://sappho-digital.com/identifier/Q142593881>,
         <https://sappho-digital.com/identifier/Q1429942>,
         <https://sappho-digital.com/identifier/Q1446007>,
         <https://sappho-digital.com/identifier/Q1448694>,
@@ -577045,6 +577118,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/identifier/author_96590f1e>,
         <https://sappho-digital.com/identifier/author_966c0c55>,
         <https://sappho-digital.com/identifier/author_96e97674>,
+        <https://sappho-digital.com/identifier/author_9736va81>,
         <https://sappho-digital.com/identifier/author_97660a23>,
         <https://sappho-digital.com/identifier/author_9894d650>,
         <https://sappho-digital.com/identifier/author_98ac3050>,
@@ -579720,6 +579794,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/identifier/place_q3958>,
         <https://sappho-digital.com/identifier/place_q3978>,
         <https://sappho-digital.com/identifier/place_q39785>,
+        <https://sappho-digital.com/identifier/place_q406>,
         <https://sappho-digital.com/identifier/place_q40623>,
         <https://sappho-digital.com/identifier/place_q4065>,
         <https://sappho-digital.com/identifier/place_q4077>,
@@ -579839,6 +579914,7 @@ Philosophen zu Sanssouci"""@de ;
         <https://sappho-digital.com/identifier/place_q666344>,
         <https://sappho-digital.com/identifier/place_q666385>,
         <https://sappho-digital.com/identifier/place_q666399>,
+        <https://sappho-digital.com/identifier/place_q66971708>,
         <https://sappho-digital.com/identifier/place_q670009>,
         <https://sappho-digital.com/identifier/place_q671402>,
         <https://sappho-digital.com/identifier/place_q671891>,

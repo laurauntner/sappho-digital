@@ -197486,6 +197486,17 @@
     
 
 
+    <!-- https://sappho-digital.com/birth/author_9736va81 -->
+
+
+    <Thing rdf:about="https://sappho-digital.com/birth/author_9736va81">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E63_Beginning_of_Existence"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E67_Birth"/>
+    </Thing>
+    
+
+
     <!-- https://sappho-digital.com/birth/author_97660a23 -->
 
 
@@ -202814,6 +202825,17 @@
 
 
     <Thing rdf:about="https://sappho-digital.com/death/author_96e97674">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E64_End_of_Existence"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E69_Death"/>
+    </Thing>
+    
+
+
+    <!-- https://sappho-digital.com/death/author_9736va81 -->
+
+
+    <Thing rdf:about="https://sappho-digital.com/death/author_9736va81">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E64_End_of_Existence"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E69_Death"/>
@@ -417411,6 +417433,17 @@
     
 
 
+    <!-- https://sappho-digital.com/identifier/Q142593881 -->
+
+
+    <Thing rdf:about="https://sappho-digital.com/identifier/Q142593881">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E41_Appellation"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E42_Identifier"/>
+    </Thing>
+    
+
+
     <!-- https://sappho-digital.com/identifier/Q1429942 -->
 
 
@@ -427854,6 +427887,17 @@
 
 
     <Thing rdf:about="https://sappho-digital.com/identifier/author_96e97674">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E41_Appellation"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E42_Identifier"/>
+    </Thing>
+    
+
+
+    <!-- https://sappho-digital.com/identifier/author_9736va81 -->
+
+
+    <Thing rdf:about="https://sappho-digital.com/identifier/author_9736va81">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E41_Appellation"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E42_Identifier"/>
@@ -457286,6 +457330,17 @@
     
 
 
+    <!-- https://sappho-digital.com/identifier/place_q406 -->
+
+
+    <Thing rdf:about="https://sappho-digital.com/identifier/place_q406">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E41_Appellation"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E42_Identifier"/>
+    </Thing>
+    
+
+
     <!-- https://sappho-digital.com/identifier/place_q40623 -->
 
 
@@ -458588,6 +458643,17 @@
 
 
     <Thing rdf:about="https://sappho-digital.com/identifier/place_q666399">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E41_Appellation"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E42_Identifier"/>
+    </Thing>
+    
+
+
+    <!-- https://sappho-digital.com/identifier/place_q66971708 -->
+
+
+    <Thing rdf:about="https://sappho-digital.com/identifier/place_q66971708">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E41_Appellation"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E42_Identifier"/>
@@ -500845,6 +500911,18 @@
     
 
 
+    <!-- https://sappho-digital.com/person/author_9736va81 -->
+
+
+    <Thing rdf:about="https://sappho-digital.com/person/author_9736va81">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E20_Biological_Object"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E21_Person"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+    </Thing>
+    
+
+
     <!-- https://sappho-digital.com/person/author_97660a23 -->
 
 
@@ -508629,6 +508707,17 @@
     
 
 
+    <!-- https://sappho-digital.com/place/place_q406 -->
+
+
+    <Thing rdf:about="https://sappho-digital.com/place/place_q406">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E1_CRM_Entity"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E53_Place"/>
+    </Thing>
+    
+
+
     <!-- https://sappho-digital.com/place/place_q40623 -->
 
 
@@ -509931,6 +510020,17 @@
 
 
     <Thing rdf:about="https://sappho-digital.com/place/place_q666399">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E1_CRM_Entity"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E53_Place"/>
+    </Thing>
+    
+
+
+    <!-- https://sappho-digital.com/place/place_q66971708 -->
+
+
+    <Thing rdf:about="https://sappho-digital.com/place/place_q66971708">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E1_CRM_Entity"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E53_Place"/>
@@ -638033,6 +638133,17 @@
     
 
 
+    <!-- https://sappho-digital.com/timespan/18691209 -->
+
+
+    <Thing rdf:about="https://sappho-digital.com/timespan/18691209">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E1_CRM_Entity"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E52_Time-Span"/>
+    </Thing>
+    
+
+
     <!-- https://sappho-digital.com/timespan/18700000 -->
 
 
@@ -640435,6 +640546,17 @@
 
 
     <Thing rdf:about="https://sappho-digital.com/timespan/19160312">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E1_CRM_Entity"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E52_Time-Span"/>
+    </Thing>
+    
+
+
+    <!-- https://sappho-digital.com/timespan/19161016 -->
+
+
+    <Thing rdf:about="https://sappho-digital.com/timespan/19161016">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E1_CRM_Entity"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E52_Time-Span"/>
@@ -687017,6 +687139,18 @@
     
 
 
+    <!-- https://www.wikidata.org/entity/Q142593881 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q142593881">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E20_Biological_Object"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E21_Person"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+    </Thing>
+    
+
+
     <!-- https://www.wikidata.org/entity/Q14274 -->
 
 
@@ -692542,6 +692676,17 @@
     
 
 
+    <!-- https://www.wikidata.org/entity/Q406 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q406">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E1_CRM_Entity"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E53_Place"/>
+    </Thing>
+    
+
+
     <!-- https://www.wikidata.org/entity/Q40623 -->
 
 
@@ -695884,6 +696029,17 @@
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E20_Biological_Object"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E21_Person"/>
         <rdf:type rdf:resource="http://erlangen-crm.org/current/E39_Actor"/>
+    </Thing>
+    
+
+
+    <!-- https://www.wikidata.org/entity/Q66971708 -->
+
+
+    <Thing rdf:about="https://www.wikidata.org/entity/Q66971708">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E1_CRM_Entity"/>
+        <rdf:type rdf:resource="http://erlangen-crm.org/current/E53_Place"/>
     </Thing>
     
 

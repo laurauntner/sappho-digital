@@ -11937,12 +11937,6 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern""
     ecrm:P14_carried_out_by <https://sappho-digital.com/person/author_e00f499f> ;
     lrmoo:R17_created <https://sappho-digital.com/expression/bibl_2c66f611> .
 
-<https://sappho-digital.com/expression_creation/bibl_2c7f182d> a lrmoo:F28_Expression_Creation ;
-    rdfs:label "Expressionserstellung von Gräfin Thunen. Intimes vom Oesterreichisch-ungarischen Hochadel"@de,
-        "Expression Creation of Gräfin Thunen. Intimes vom Oesterreichisch-ungarischen Hochadel"@en ;
-    ecrm:P14_carried_out_by <https://sappho-digital.com/person/author_97660a23> ;
-    lrmoo:R17_created <https://sappho-digital.com/expression/bibl_2c7f182d> .
-
 <https://sappho-digital.com/expression_creation/bibl_2ca7f274> a lrmoo:F28_Expression_Creation ;
     rdfs:label "Expressionserstellung von Gleich und Gleich"@de,
         "Expression Creation of Gleich und Gleich"@en ;
@@ -30660,8 +30654,13 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern""
     ecrm:P14i_performed <https://sappho-digital.com/expression_creation/bibl_0b469aa3>,
         <https://sappho-digital.com/manifestation_creation/bibl_815f2c02> .
 
+<https://sappho-digital.com/person/author_9736va81> a ecrm:E21_Person ;
+    rdfs:label "Eugen Hermann von Baillou"@de ;
+    ecrm:P14i_performed <https://sappho-digital.com/expression_creation/bibl_2c7f182d>,
+        <https://sappho-digital.com/manifestation_creation/bibl_2c7f182d> .
+
 <https://sappho-digital.com/person/author_97660a23> a ecrm:E21_Person ;
-    rdfs:label "Alfons von Baillou [und Eugen Hermann von Baillou?]"@de ;
+    rdfs:label "Alfons von Baillou"@de ;
     ecrm:P14i_performed <https://sappho-digital.com/expression_creation/bibl_2c7f182d>,
         <https://sappho-digital.com/manifestation_creation/bibl_2c7f182d> .
 
@@ -34407,6 +34406,13 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern""
     ecrm:P14_carried_out_by <https://sappho-digital.com/person/author_aba1427a> ;
     ecrm:P4_has_time-span <https://sappho-digital.com/timespan/1731> ;
     lrmoo:R17_created <https://sappho-digital.com/expression/bibl_29dac241> .
+
+<https://sappho-digital.com/expression_creation/bibl_2c7f182d> a lrmoo:F28_Expression_Creation ;
+    rdfs:label "Expressionserstellung von Gräfin Thunen. Intimes vom Oesterreichisch-ungarischen Hochadel"@de,
+        "Expression Creation of Gräfin Thunen. Intimes vom Oesterreichisch-ungarischen Hochadel"@en ;
+    ecrm:P14_carried_out_by <https://sappho-digital.com/person/author_9736va81>,
+        <https://sappho-digital.com/person/author_97660a23> ;
+    lrmoo:R17_created <https://sappho-digital.com/expression/bibl_2c7f182d> .
 
 <https://sappho-digital.com/expression_creation/bibl_2cdd6f9c> a lrmoo:F28_Expression_Creation ;
     rdfs:label "Expressionserstellung von Grabschrift einer Nachtigall"@de,
@@ -48931,15 +48937,6 @@ Justinus Kerner, Friedrich Baron de la Motte Fouqué, Ludwig Uhland und Andern""
     ecrm:P7_took_place_at <https://sappho-digital.com/place/place_95b8315b> ;
     lrmoo:R24_created <https://sappho-digital.com/manifestation/bibl_2b669fa6> .
 
-<https://sappho-digital.com/manifestation_creation/bibl_2c7f182d> a lrmoo:F30_Manifestation_Creation ;
-    rdfs:label "Manifestationserstellung von Gräfin Thunen. Intimes vom Oesterreichisch-ungarischen Hochadel"@de,
-        "Manifestation Creation of Gräfin Thunen. Intimes vom Oesterreichisch-ungarischen Hochadel"@en ;
-    ecrm:P14_carried_out_by <https://sappho-digital.com/person/author_97660a23>,
-        <https://sappho-digital.com/publisher/publisher_f8a3a067> ;
-    ecrm:P4_has_time-span <https://sappho-digital.com/timespan/1906> ;
-    ecrm:P7_took_place_at <https://sappho-digital.com/place/place_efeaa516> ;
-    lrmoo:R24_created <https://sappho-digital.com/manifestation/bibl_2c7f182d> .
-
 <https://sappho-digital.com/manifestation_creation/bibl_2cb6f632> a lrmoo:F30_Manifestation_Creation ;
     rdfs:label "Manifestationserstellung von Serapis. Historischer Roman"@de,
         "Manifestation Creation of Serapis. Historischer Roman"@en ;
@@ -58197,6 +58194,16 @@ Philosophen zu Sanssouci"""@de ;
     ecrm:P4_has_time-span <https://sappho-digital.com/timespan/1911> ;
     ecrm:P7_took_place_at <https://sappho-digital.com/place/place_d35a02eb> ;
     lrmoo:R24_created <https://sappho-digital.com/manifestation/bibl_286cebb8_1911> .
+
+<https://sappho-digital.com/manifestation_creation/bibl_2c7f182d> a lrmoo:F30_Manifestation_Creation ;
+    rdfs:label "Manifestationserstellung von Gräfin Thunen. Intimes vom Oesterreichisch-ungarischen Hochadel"@de,
+        "Manifestation Creation of Gräfin Thunen. Intimes vom Oesterreichisch-ungarischen Hochadel"@en ;
+    ecrm:P14_carried_out_by <https://sappho-digital.com/person/author_9736va81>,
+        <https://sappho-digital.com/person/author_97660a23>,
+        <https://sappho-digital.com/publisher/publisher_f8a3a067> ;
+    ecrm:P4_has_time-span <https://sappho-digital.com/timespan/1906> ;
+    ecrm:P7_took_place_at <https://sappho-digital.com/place/place_efeaa516> ;
+    lrmoo:R24_created <https://sappho-digital.com/manifestation/bibl_2c7f182d> .
 
 <https://sappho-digital.com/manifestation_creation/bibl_30c714e2> a lrmoo:F30_Manifestation_Creation ;
     rdfs:label "Manifestationserstellung von Schweigeminute"@de,
