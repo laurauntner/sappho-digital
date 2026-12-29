@@ -601,15 +601,4 @@
             downloadFile(JSON.stringify(arr, null, 2), "results.json", "application/json");
         }
     };
-    
-    document.addEventListener("DOMContentLoaded", function () {
-        var editor = document.getElementById("queryEditor");
-        if (! editor) return;
-        
-        editor.addEventListener("keydown", function (e) {
-            if ((e.ctrlKey || e.metaKey) && e.key === "Enter") {
-                window.executeQuery();
-            }
-        });
-    });
 })();

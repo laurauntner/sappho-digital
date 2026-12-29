@@ -356,16 +356,16 @@
                                             <th><xsl:value-of select="i18n:t('Titel')"/></th>
                                             <th class="export-only">Text QID</th>
                                             <th><xsl:value-of select="i18n:t('Enthalten in')"/></th>
-                                            <th class="export-only">Werk QID</th>
+                                            <th class="export-only"><xsl:value-of select="i18n:t('Werk')"/> QID</th>
                                             <th><xsl:value-of select="i18n:t('Autor_in')"/></th>
-                                            <th class="export-only">Autor_in QID</th>
+                                            <th class="export-only"><xsl:value-of select="i18n:t('Autor_in')"/> QID</th>
                                             <xsl:if test="$show_genres">
                                                 <th><xsl:value-of select="i18n:t('Gattung')"/></th>
                                             </xsl:if>
                                             <th><xsl:value-of select="i18n:t('Publikations-/Aufführungsort')"/></th>
-                                            <th class="export-only">Ort QID</th>
+                                            <th class="export-only"><xsl:value-of select="i18n:t('Ort')"/> QID</th>
                                             <th><xsl:value-of select="i18n:t('Verlag/Druckerei')"/></th>
-                                            <th class="export-only">Verlag/Druckerei QID</th>
+                                            <th class="export-only"><xsl:value-of select="i18n:t('Verlag/Druckerei')"/> QID</th>
                                             <th><xsl:value-of select="i18n:t('Digitalisat')"/></th>
                                             <th class="export-only"><xsl:value-of select="i18n:t('Link')"/></th>
                                         </tr>

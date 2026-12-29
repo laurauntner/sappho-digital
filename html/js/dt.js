@@ -247,14 +247,20 @@ function createDataTable(containerElement, order, pageLength) {
           .on("keyup change", function (e) {
             e.stopPropagation();
             $(this).attr("title", $(this).val());
-            const regexr = "({search})";
+            let pattern = this.value;
+            try {
+              new RegExp(pattern);
+            } catch (err) {
+              // z. B. eine einzelne Klammer: wörtlich suchen statt abbrechen
+              pattern = $.fn.dataTable.util.escapeRegex(pattern);
+            }
             const cursorPosition = this.selectionStart;
 
             api
               .column(colIdx)
               .search(
                 this.value !== ""
-                  ? regexr.replace("{search}", "(((" + this.value + ")))")
+                  ? "(" + pattern + ")"
                   : "",
                 this.value !== "",
                 this.value === ""

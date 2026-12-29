@@ -39,11 +39,7 @@
         <xsl:variable name="t2"
             select="replace($t1, '^\s*intertextual\s+relation(ship)?\s+between\s+', $canon-phrase, 'i')"/>
         <xsl:variable name="t3"
-            select="
-                if ($lang = 'en') then
-                    replace($t2, '\s+und\s+', ' and ')
-                else
-                    replace($t2, '\s+and\s+', ' und ')"/>
+            select="$t2"/>
         <xsl:variable name="t4"
             select="replace($t3, '^(Expression\s+of|Expression\s+von)\s+', '', 'i')"/>
         <xsl:variable name="t5" select="replace($t4, '»\s*(Fragment[^«»]*Voigt)\s*«', '$1', 'i')"/>
@@ -76,8 +72,8 @@
                 if ($feature-type = 'work') then
                     distinct-values(
                     $receptionEntities//intro:INT2_ActualizationOfFeature[
-                    ecrm:P67_refers_to/@rdf:resource = $work-uri
-                    ]/intro:R17_actualizesFeature/@rdf:resource
+                    ecrm:P67_refers_to/(@rdf:resource | *[1]/@rdf:about) = $work-uri
+                    ]/intro:R17_actualizesFeature/(@rdf:resource | *[1]/@rdf:about)
                     )
                 else
                     ()"/>
@@ -183,10 +179,7 @@
 
         <xsl:sequence select="
                 (
-                string($side/@rdf:resource),
-                for $e in $side//lrmoo:F2_Expression
-                return
-                    string($e/@rdf:about)
+                $side/(@rdf:resource | *[1]/@rdf:about)/string(.)
                 )[normalize-space(.) != '']"/>
     </xsl:function>
 
@@ -228,20 +221,20 @@
                 if (contains($uri, '/actualization/work_ref/')) then
                     $uri
                 else
-                    key('by-about', $uri, $receptionEntities)/intro:R17i_featureActualizedIn/@rdf:resource"/>
+                    key('by-about', $uri, $receptionEntities)/intro:R17i_featureActualizedIn/(@rdf:resource | *[1]/@rdf:about)"/>
         <xsl:sequence select="
                 for $a in $acts
                 return
-                    key('by-about', $a, $receptionEntities)/ecrm:P67_refers_to/@rdf:resource/string(.)"/>
+                    key('by-about', $a, $receptionEntities)/ecrm:P67_refers_to/(@rdf:resource | *[1]/@rdf:about)/string(.)"/>
     </xsl:function>
 
     <!-- quoted works -->
     <xsl:function name="local:passage-targets" as="xs:string*">
         <xsl:param name="tp" as="xs:string"/>
         <xsl:sequence select="
-                for $a in key('by-about', $tp, $receptionEntities)/intro:R18_showsActualization/@rdf:resource
+                for $a in key('by-about', $tp, $receptionEntities)/intro:R18_showsActualization/(@rdf:resource | *[1]/@rdf:about)
                 return
-                    key('by-about', $a, $receptionEntities)/ecrm:P67_refers_to/@rdf:resource/string(.)"/>
+                    key('by-about', $a, $receptionEntities)/ecrm:P67_refers_to/(@rdf:resource | *[1]/@rdf:about)/string(.)"/>
     </xsl:function>
 
     <!-- shared phenomena -->
@@ -684,7 +677,7 @@
                                                   select="concat('https://sappho-digital.com/person/', (@xml:id | @key))"/>
                                                   <xsl:variable name="img" select="
                                                             $authors//ecrm:E36_Visual_Item[
-                                                            ecrm:P138_represents/@rdf:resource = $person-iri
+                                                            ecrm:P138_represents/(@rdf:resource | *[1]/@rdf:about) = $person-iri
                                                             ][1]"/>
                                                   <xsl:variable name="img-url" select="
                                                             string((
@@ -991,8 +984,8 @@
                     <xsl:variable name="person"
                         select="$rdf//ecrm:E21_Person[@rdf:about = $person-iri]"/>
 
-                    <xsl:variable name="birth-iri" select="$person/ecrm:P98i_was_born/@rdf:resource"/>
-                    <xsl:variable name="death-iri" select="$person/ecrm:P100i_died_in/@rdf:resource"/>
+                    <xsl:variable name="birth-iri" select="$person/ecrm:P98i_was_born/(@rdf:resource | *[1]/@rdf:about)"/>
+                    <xsl:variable name="death-iri" select="$person/ecrm:P100i_died_in/(@rdf:resource | *[1]/@rdf:about)"/>
 
                     <xsl:variable name="birth"
                         select="$rdf//ecrm:E67_Birth[@rdf:about = $birth-iri]"/>
@@ -1000,14 +993,14 @@
                         select="$rdf//ecrm:E69_Death[@rdf:about = $death-iri]"/>
 
                     <xsl:variable name="bdate"
-                        select="$rdf//ecrm:E52_Time-Span[@rdf:about = $birth/ecrm:P4_has_time-span/@rdf:resource]/rdfs:label"/>
+                        select="$rdf//ecrm:E52_Time-Span[@rdf:about = $birth/ecrm:P4_has_time-span/(@rdf:resource | *[1]/@rdf:about)]/rdfs:label"/>
                     <xsl:variable name="ddate"
-                        select="$rdf//ecrm:E52_Time-Span[@rdf:about = $death/ecrm:P4_has_time-span/@rdf:resource]/rdfs:label"/>
+                        select="$rdf//ecrm:E52_Time-Span[@rdf:about = $death/ecrm:P4_has_time-span/(@rdf:resource | *[1]/@rdf:about)]/rdfs:label"/>
 
                     <xsl:variable name="bplace"
-                        select="$rdf//ecrm:E53_Place[ecrm:P7i_witnessed/ecrm:E67_Birth[@rdf:about = $birth-iri]]"/>
+                        select="$rdf//ecrm:E53_Place[ecrm:P7i_witnessed/(@rdf:resource | *[1]/@rdf:about) = $birth-iri]"/>
                     <xsl:variable name="dplace"
-                        select="$rdf//ecrm:E53_Place[ecrm:P7i_witnessed/ecrm:E69_Death[@rdf:about = $death-iri]]"/>
+                        select="$rdf//ecrm:E53_Place[ecrm:P7i_witnessed/(@rdf:resource | *[1]/@rdf:about) = $death-iri]"/>
 
                     <xsl:if test="$bdate or $bplace">
                         <div class="meta-row">
@@ -1016,7 +1009,7 @@
                                 <xsl:value-of
                                     select="local:format-partial-date(string(($bdate)[1]))"/>
                                 <xsl:if test="$bplace">
-                                    <xsl:text>, </xsl:text>
+                                    <xsl:if test="$bdate"><xsl:text>, </xsl:text></xsl:if>
                                     <xsl:variable name="label"
                                         select="string(($bplace/rdfs:label[@xml:lang = $lang], $bplace/rdfs:label)[1])"/>
                                     <xsl:variable name="id"
@@ -1057,7 +1050,7 @@
                                 <xsl:value-of
                                     select="local:format-partial-date(string(($ddate)[1]))"/>
                                 <xsl:if test="$dplace">
-                                    <xsl:text>, </xsl:text>
+                                    <xsl:if test="$ddate"><xsl:text>, </xsl:text></xsl:if>
                                     <xsl:variable name="label"
                                         select="string(($dplace/rdfs:label[@xml:lang = $lang], $dplace/rdfs:label)[1])"/>
                                     <xsl:variable name="id"
@@ -1302,7 +1295,7 @@
 
                 <xsl:if test="$containedWorks/tei:publisher">
                     <div class="meta-row">
-                        <dt>Verlag/Druckerei</dt>
+                        <dt><xsl:value-of select="i18n:t('Verlag/Druckerei')"/></dt>
                         <dd>
                             <xsl:for-each-group select="$containedWorks/tei:publisher" group-by="
                                     if (@xml:id | @key) then

@@ -205,8 +205,6 @@
       subtitle: { text: t.countedPerText },
       series: [{ name: t.texts, colorByPoint: false, data: series }]
     });
-
-    ensureNote(el, data);
   }
 
   function chartZeitverteilung(el, data) {
@@ -243,8 +241,6 @@
       },
       series: [{ name: t.texts, data: seriesData, color: seriesColor }]
     });
-
-    ensureNote(el, data);
   }
 
   function chartGeschlecht(el, data) {
@@ -268,8 +264,6 @@
       tooltip: { pointFormat: t.texts + ': <b>{point.y}</b>' },
       series: [{ name: t.texts, data: seriesData, color: seriesColor }]
     });
-
-    ensureNote(el, data);
   }
 
   function chartTop(el, data, pairSetName, title, topN) {
@@ -312,8 +306,6 @@
       tooltip: { pointFormat: t.texts + ': <b>{point.y}</b>' },
       series: [{ name: t.texts, data: seriesData, color: seriesColor }]
     });
-
-    ensureNote(el, data);
   }
 
   document.addEventListener('DOMContentLoaded', function () {

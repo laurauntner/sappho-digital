@@ -33,7 +33,8 @@ document.addEventListener("DOMContentLoaded", function () {
             }
         }
 
-        Highcharts.chart('container-timeline', {
+        // toc-sonstige hat keine Zeitleiste
+        if (document.getElementById('container-timeline')) Highcharts.chart('container-timeline', {
             chart: { type: 'line' },
             title: { text: null },
             xAxis: {

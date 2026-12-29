@@ -163,7 +163,7 @@ document.fonts.ready.then(function () {
             + "<span style='color:#aaa;font-size:10px;word-break:break-all'>" + escHtml(uri) + "</span>";
     }
     if (pageUrl) {
-      var urls = pageUrl.split(",");
+      var urls = pageUrl.split("|");
       html += "<br><span style='color:#888;font-size:10px'>More Info: </span>";
       urls.forEach(function(u, i) {
         u = u.trim();

@@ -409,13 +409,23 @@ def main(ttl_path: str, xml_out: str) -> None:
                     refs.add(feat)
         return refs
 
+    def citing_texts(tp_uri: URIRef) -> set[URIRef]:
+        texts = {
+            f2
+            for act in g.objects(tp_uri, R18_showsActualization)
+            for f2 in g.subjects(R18_showsActualization, act)
+            if f2 != tp_uri and "/expression/" in str(f2)
+        }
+        # Phrasen haben keine Aktualisierung; dort nennt R30 nur die Texte selbst
+        return texts or set(g.objects(tp_uri, R30i_isTextPassageOf))
+
     def get_text_passages(f2_uri: URIRef) -> set[URIRef]:
         tps: set[URIRef] = set()
         for _, _, tp in g.triples((f2_uri, R30_hasTextPassage, None)):
             tps.add(tp)
         for tp, _, _ in g.triples((None, R30i_isTextPassageOf, f2_uri)):
             tps.add(tp)
-        return tps
+        return {tp for tp in tps if f2_uri in citing_texts(tp)}
 
     dist_records = []
     for f2 in reception_f2:
@@ -744,9 +754,10 @@ def main(ttl_path: str, xml_out: str) -> None:
                 if "/work_ref/" in str(feat):
                     tp_to_cited_works[tp_uri].add(feat)
 
+    # nur zitierende Texte, nicht die zitierten (R30 verweist auf beide)
     tp_to_f2: dict[URIRef, set[URIRef]] = defaultdict(set)
     for tp_uri in all_tp_uris:
-        for _, _, f2 in g.triples((tp_uri, R30i_isTextPassageOf, None)):
+        for f2 in citing_texts(tp_uri):
             if f2 in reception_f2:
                 tp_to_f2[tp_uri].add(f2)
 

@@ -506,6 +506,9 @@
         <entry de="Personenreferenzen" en="References to Persons"/>
         <entry de="Figuren" en="Characters"/>
         <entry de="Werkreferenzen" en="References to Works"/>
+        <entry de="Ort" en="Place"/>
+        <entry de="Orte" en="Places"/>
+        <entry de="Topoi" en="Topoi"/>
         <entry de="Zitate" en="Quotations"/>
         <entry de="Textpassagen" en="Text Passages"/>
         <entry de="Phrasen" en="Phrases"/>

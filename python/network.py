@@ -6,6 +6,8 @@ from pathlib import Path
 from collections import defaultdict
 from rdflib import Graph, BNode, Literal, URIRef
 
+from generate_sitemap import counterpart
+
 
 INPUT_FILE  = sys.argv[1] if len(sys.argv) > 1 else "./sappho-digital/data/rdf/sappho-reception.ttl"
 OUTPUT_FILE = sys.argv[2] if len(sys.argv) > 2 else "network-data.xml"
@@ -23,6 +25,9 @@ RDFS_LABEL = "http://www.w3.org/2000/01/rdf-schema#label"
 START_URI   = "https://sappho-digital.com/expression/bibl_00e9aff1"
 FOCUS_CLASS = "https://w3id.org/lso/intro/INT31_IntertextualRelation"
 BASE        = "https://sappho-digital.com/"
+
+# Trennzeichen für mehrere Links; kein Komma, weil externe URLs Kommas enthalten
+URL_SEP     = "|"
 
 NS_COLORS = {
     "crm":      "#3B82F6",
@@ -164,6 +169,12 @@ def all_objs(g, subject, predicate):
             if not isinstance(o, Literal)]
 
 
+def localize(url):
+    """Interne Links auf die Seite der Ausgabesprache setzen (resolve_url liefert deutsche Namen)."""
+    if LANG != "en" or not url.startswith(BASE):
+        return url
+    return BASE + (counterpart(url[len(BASE):] or "index.html") or "")
+
 def page_exists(url):
     if not url or not url.startswith(BASE):
         return True
@@ -197,8 +208,8 @@ def resolve_url(uri, classes, g, labels):
     # E21_Person
     if "http://erlangen-crm.org/current/E21_Person" in classes:
         lid = local_id(uri)
-        if lid.startswith("author_"):   return BASE + "analyse.html", None
-        if lid.startswith("person_"):   return BASE + "pers-refs.html", None
+        if lid.startswith("author_"):   return BASE + lid + ".html", None
+        if lid.startswith("person_"):   return BASE + "personen.html", None
         if lid.startswith("editor_"):   return "", None
         return uri, f"E21_Person: unbekanntes Muster: {uri}"
 
@@ -249,15 +260,15 @@ def resolve_url(uri, classes, g, labels):
             t_lid = local_id(identifies)
             if t_lid.startswith("author_"):  return BASE + "analyse.html", None
             if t_lid.startswith("bibl_"):    return BASE + t_lid + ".html", None
-            if t_lid.startswith("motif_"):   return BASE + "motifs.html", None
-            if t_lid.startswith("plot_"):    return BASE + "plots.html", None
-            if t_lid.startswith("topic_"):   return BASE + "topics.html", None
+            if t_lid.startswith("motif_"):   return BASE + "motive.html", None
+            if t_lid.startswith("plot_"):    return BASE + "stoffe.html", None
+            if t_lid.startswith("topic_"):   return BASE + "themen.html", None
             if t_lid.startswith("topos_"):   return BASE + "topoi.html", None
-            if t_lid.startswith("person_"):  return BASE + "pers-refs.html", None
+            if t_lid.startswith("person_"):  return BASE + "personen.html", None
             if t_lid.startswith("editor_"):  return BASE + "analyse.html", None
-            if t_lid.startswith("place_"):   return BASE + "place-refs.html", None
-            if "/work_ref/"  in identifies:  return BASE + "work-refs.html", None
-            if "/place_ref/" in identifies:  return BASE + "place-refs.html", None
+            if t_lid.startswith("place_"):   return BASE + "orte.html", None
+            if "/work_ref/"  in identifies:  return BASE + "werke.html", None
+            if "/place_ref/" in identifies:  return BASE + "orte.html", None
             return uri, f"E42_Identifier: P1i_identifies-Ziel nicht erkannt: {identifies}"
 
         if lid.startswith("bibl_"):   return BASE + lid + ".html", None
@@ -318,12 +329,12 @@ def resolve_url(uri, classes, g, labels):
     # E74_Group
     if "http://erlangen-crm.org/current/E74_Group" in classes:
         lid = local_id(uri)
-        if lid.startswith("publisher_"): return BASE + "analyse.html", None
+        if lid.startswith("publisher_"): return BASE + lid + ".html", None
         return uri, f"E74_Group: unbekanntes Muster: {uri}"
 
     # INT_Character
     if "https://w3id.org/lso/intro/INT_Character" in classes:
-        return BASE + "pers-refs.html", None
+        return BASE + "personen.html", None
 
     # INT_Interpretation
     if "https://w3id.org/lso/intro/INT_Interpretation" in classes:
@@ -331,15 +342,15 @@ def resolve_url(uri, classes, g, labels):
 
     # INT_Motif
     if "https://w3id.org/lso/intro/INT_Motif" in classes:
-        return BASE + "motifs.html", None
+        return BASE + "motive.html", None
 
     # INT_Plot
     if "https://w3id.org/lso/intro/INT_Plot" in classes:
-        return BASE + "plots.html", None
+        return BASE + "stoffe.html", None
 
     # INT_Topic
     if "https://w3id.org/lso/intro/INT_Topic" in classes:
-        return BASE + "topics.html", None
+        return BASE + "themen.html", None
 
     # INT_Topos
     if "https://w3id.org/lso/intro/INT_Topos" in classes:
@@ -347,9 +358,9 @@ def resolve_url(uri, classes, g, labels):
 
     # INT18_Reference
     if "https://w3id.org/lso/intro/INT18_Reference" in classes:
-        if "/person_ref/" in uri: return BASE + "pers-refs.html",  None
-        if "/work_ref/"   in uri: return BASE + "work-refs.html",  None
-        if "/place_ref/"  in uri: return BASE + "place-refs.html", None
+        if "/person_ref/" in uri: return BASE + "personen.html",  None
+        if "/work_ref/"   in uri: return BASE + "werke.html",  None
+        if "/place_ref/"  in uri: return BASE + "orte.html", None
         return uri, f"INT18_Reference: Typ nicht erkannt: {uri}"
 
     # INT2_ActualizationOfFeature
@@ -367,13 +378,13 @@ def resolve_url(uri, classes, g, labels):
     if "https://w3id.org/lso/intro/INT21_TextPassage" in classes:
         exprs = all_objs(g, uri, R30I_IS_PASSAGE_OF)
         if exprs:
-            urls = ",".join(BASE + local_id(str(e)) + ".html" for e in exprs)
+            urls = URL_SEP.join(BASE + local_id(str(e)) + ".html" for e in exprs)
             return urls, None
         return uri, f"INT21_TextPassage: kein R30i_isTextPassageOf fuer {uri}"
 
     # INT31_IntertextualRelation
     if "https://w3id.org/lso/intro/INT31_IntertextualRelation" in classes:
-        return BASE + "intertexts.html", None
+        return BASE + "intertexte.html", None
 
     # F1_Work
     if "http://iflastandards.info/ns/lrm/lrmoo/F1_Work" in classes:
@@ -486,18 +497,18 @@ def resolve_all_urls(nodes, g, labels):
         if warn:
             warnings.append(warn)
 
-        # Komma-getrennte URLs einzeln prüfen
+        # Mehrere URLs einzeln prüfen
         if url:
             valid_urls = []
-            for single_url in url.split(","):
-                single_url = single_url.strip()
+            for single_url in url.split(URL_SEP):
+                single_url = localize(single_url.strip())
                 if not single_url:
                     continue
                 if single_url.startswith(BASE) and not page_exists(single_url):
                     warnings.append(f"HTML nicht gefunden (kein Link gesetzt): {single_url} <- {uri}")
                 else:
                     valid_urls.append(single_url)
-            url = ",".join(valid_urls)
+            url = URL_SEP.join(valid_urls)
 
         url_map[n["id"]] = url
     return url_map, warnings

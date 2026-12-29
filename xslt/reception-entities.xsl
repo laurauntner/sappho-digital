@@ -31,7 +31,7 @@
             (intro:R17_actualizesFeature/@rdf:resource
             | intro:R17_actualizesFeature/*/@rdf:about)"/>
     <xsl:key name="texts-by-act" match="*[@rdf:about][intro:R18i_actualizationFoundOn]"
-        use="intro:R18i_actualizationFoundOn/@rdf:resource"/>
+        use="intro:R18i_actualizationFoundOn/(@rdf:resource | *[1]/@rdf:about)"/>
 
     <!-- vocab -->
 
@@ -107,8 +107,9 @@
         <xsl:param name="n"/>
         <xsl:variable name="rawLabel"
             select="($n/skos:prefLabel[@xml:lang = $lang], $n/skos:prefLabel[@xml:lang = (if ($lang = 'en') then 'de' else 'en')], $n/skos:prefLabel, $n/rdfs:label, $n/@rdf:about)[1]"/>
-        <!-- Liebe (Motiv) -> Liebe -->
-        <xsl:value-of select="normalize-space(replace($rawLabel, '\s*\([^)]*\)', ''))"/>
+        <!-- Liebe (Motiv) -> Liebe; andere Zusätze wie (Ablehnung) bleiben stehen -->
+        <xsl:value-of
+            select="normalize-space(replace($rawLabel, '\s*\((Motive?|motifs?|Thema|Themen|topics?)\)', ''))"/>
     </xsl:template>
 
     <xsl:template name="render-concept">
@@ -133,13 +134,13 @@
                 distinct-values((
                 key('acts-by-feature', $directUris, $receptionEntities)/@rdf:about,
                 key('acts-by-feature2', $directUris, $receptionEntities)/@rdf:about,
-                key('by-about', $directUris, $receptionEntities)/intro:R17i_featureActualizedIn/@rdf:resource
+                key('by-about', $directUris, $receptionEntities)/intro:R17i_featureActualizedIn/(@rdf:resource | *[1]/@rdf:about)
                 ))"/>
 
         <xsl:variable name="textsViaActs" as="xs:string*" select="
                 distinct-values(
                 key('by-about', $featActUris, $receptionEntities)
-                /intro:R18i_actualizationFoundOn/@rdf:resource[matches(., '/bibl_')]
+                /intro:R18i_actualizationFoundOn/(@rdf:resource | *[1]/@rdf:about)[matches(., '/bibl_')]
                 )"/>
 
         <xsl:variable name="occRels" select="
@@ -428,9 +429,9 @@
                 "/>
 
         <xsl:variable name="featUri" select="
-                if (exists($n2/intro:R17_actualizesFeature/@rdf:resource))
+                if (exists($n2/intro:R17_actualizesFeature/(@rdf:resource | *[1]/@rdf:about)))
                 then
-                    string($n2/intro:R17_actualizesFeature/@rdf:resource)
+                    string($n2/intro:R17_actualizesFeature/(@rdf:resource | *[1]/@rdf:about))
                 else
                     ''
                 "/>
@@ -461,17 +462,14 @@
         <xsl:variable name="t2"
             select="replace($t1, '^\s*intertextual\s+relation(ship)?\s+between\s+', $canon-phrase, 'i')"/>
         <xsl:variable name="t3"
-            select="
-                if ($lang = 'en') then
-                    replace($t2, '\s+und\s+', ' and ')
-                else
-                    replace($t2, '\s+and\s+', ' und ')"/>
+            select="$t2"/>
         <xsl:variable name="t4"
             select="replace($t3, '^(Expression\s+creation\s+of|Expressionserstellung\s+von)\s+', '', 'i')"/>
         <xsl:variable name="t5"
             select="replace($t4, '^(Expression\s+of|Expression\s+von)\s+', '', 'i')"/>
         <xsl:variable name="t6" select="replace($t5, '(Fragment[^«»]*Voigt)', '$1', 'i')"/>
-        <xsl:variable name="t7" select="replace(replace($t6, '»', ''), '«', '')"/>
+        <xsl:variable name="t7"
+            select="if (contains($uri, '/expression/')) then $t6 else replace(replace($t6, '»', ''), '«', '')"/>
         <xsl:variable name="t8"
             select="replace($t7, '^\s*(Motif|Motiv|Topic|Thema|Plot|Stoff|Textpassage|Character|Figur)\s*:\s*', '', 'i')"/>
         <xsl:variable name="t9"
@@ -482,8 +480,7 @@
             select="replace($t10, '^(Passage\s+from|Passage\s+aus)\s+', '', 'i')"/>
         <xsl:variable name="t12"
             select="replace($t11, '^(Interpretation\s+von|Interpretation\s+of)\s+', '', 'i')"/>
-        <xsl:variable name="t13" select="replace($t12, '\s*\([^)]*\)\s*$', '')"/>
-        <xsl:sequence select="normalize-space($t13)"/>
+        <xsl:sequence select="normalize-space($t12)"/>
     </xsl:function>
 
     <xsl:function name="u:sgpl" as="xs:string">
@@ -540,14 +537,13 @@
 
     <xsl:function name="u:work-label" as="xs:string">
         <xsl:param name="uri" as="xs:string"/>
-        <xsl:variable name="base" select="u:label($uri)"/>
-        <xsl:sequence select="
-                if (matches($uri, '/(feature|actualization)/work_ref/'))
-                then
-                    normalize-space(replace($base, '\s+in\s+.*$', ''))
+        <!-- Aktualisierungen heißen »Werk (Werk) in Text«: Label des Features verwenden -->
+        <xsl:variable name="feat" select="
+                if (contains($uri, '/actualization/work_ref/')) then
+                    u:workref-feature($uri)
                 else
-                    $base
-                "/>
+                    ()"/>
+        <xsl:sequence select="u:label(($feat[. != ''], $uri)[1])"/>
     </xsl:function>
 
     <xsl:function name="u:work-target-key" as="xs:string">
@@ -562,7 +558,7 @@
         <xsl:variable name="n" select="key('by-about', $uri, $receptionEntities)"/>
         <xsl:choose>
             <xsl:when test="matches($uri, '/actualization/work_ref/')">
-                <xsl:variable name="t" select="($n/ecrm:P67_refers_to/@rdf:resource)[1]"/>
+                <xsl:variable name="t" select="($n/ecrm:P67_refers_to/(@rdf:resource | *[1]/@rdf:about))[1]"/>
                 <xsl:sequence select="
                         if ($t) then
                             u:work-id-any(string($t))
@@ -571,10 +567,10 @@
             </xsl:when>
             <xsl:when test="matches($uri, '/feature/work_ref/')">
                 <xsl:variable name="actUris"
-                    select="$n/intro:R17i_featureActualizedIn/@rdf:resource"/>
+                    select="$n/intro:R17i_featureActualizedIn/(@rdf:resource | *[1]/@rdf:about)"/>
                 <xsl:variable name="targetUris" select="
                         key('by-about', $actUris, $receptionEntities)
-                        /ecrm:P67_refers_to/@rdf:resource[matches(., '/expression/')]"/>
+                        /ecrm:P67_refers_to/(@rdf:resource | *[1]/@rdf:about)[matches(., '/expression/')]"/>
                 <xsl:sequence select="
                         if ($targetUris[1]) then
                             u:work-id-any(string($targetUris[1]))
@@ -605,13 +601,13 @@
         <xsl:variable name="actsByInline"
             select="key('acts-by-feature2', $feature-uri, $receptionEntities)/@rdf:about"/>
         <xsl:variable name="actsByBacklink"
-            select="key('by-about', $feature-uri, $receptionEntities)/intro:R17i_featureActualizedIn/@rdf:resource"/>
+            select="key('by-about', $feature-uri, $receptionEntities)/intro:R17i_featureActualizedIn/(@rdf:resource | *[1]/@rdf:about)"/>
         <xsl:variable name="acts" as="xs:string*"
             select="distinct-values(($actsByRes, $actsByInline, $actsByBacklink))"/>
 
         <xsl:variable name="actsOnText" select="
                 $acts[
-                key('by-about', ., $receptionEntities)/intro:R18i_actualizationFoundOn/@rdf:resource = $text-uri
+                key('by-about', ., $receptionEntities)/intro:R18i_actualizationFoundOn/(@rdf:resource | *[1]/@rdf:about) = $text-uri
                 ]"/>
 
         <xsl:sequence select="
@@ -774,11 +770,11 @@
                 distinct-values(
                 for $a in data($node/intro:R18_showsActualization/(@rdf:resource | */@rdf:about))
                 return
-                    replace($a, '^.*/(bibl_(sappho_[0-9]+|[0-9a-f]+))_.*$', '$1')
+                    replace($a, '^.*/(bibl_.+?)_work_.*$', '$1')
                 )"/>
         <xsl:sequence select="
                 distinct-values(
-                data($node/intro:R30i_isTextPassageOf/@rdf:resource)[replace(., '^.*/', '') = $citingIds]
+                data($node/intro:R30i_isTextPassageOf/(@rdf:resource | *[1]/@rdf:about))[replace(., '^.*/', '') = $citingIds]
                 )"/>
     </xsl:function>
 
@@ -789,7 +785,7 @@
                 distinct-values(
                 for $a in data(key('by-about', $tp, $receptionEntities)/intro:R18_showsActualization/(@rdf:resource | */@rdf:about))
                 return
-                    for $t in data(key('by-about', $a, $receptionEntities)/ecrm:P67_refers_to/@rdf:resource)
+                    for $t in data(key('by-about', $a, $receptionEntities)/ecrm:P67_refers_to/(@rdf:resource | *[1]/@rdf:about))
                     return
                         u:work-id-any($t)
                 )"/>
@@ -813,7 +809,7 @@
         <xsl:param name="uri" as="xs:string"/>
         <xsl:variable name="featUris" select="
                 key('by-about', $uri, $receptionEntities)
-                /intro:R17_actualizesFeature/@rdf:resource"/>
+                /intro:R17_actualizesFeature/(@rdf:resource | *[1]/@rdf:about)"/>
         <xsl:sequence select="
                 if (contains($uri, '/actualization/work_ref/')) then
                     string($featUris[1])
@@ -883,15 +879,15 @@
                     if (contains($u, '/actualization/work_ref/')) then
                         $u
                     else
-                        key('by-about', $u, $receptionEntities)/intro:R17i_featureActualizedIn/@rdf:resource
+                        key('by-about', $u, $receptionEntities)/intro:R17i_featureActualizedIn/(@rdf:resource | *[1]/@rdf:about)
                 )"/>
 
         <xsl:variable name="targets">
             <xsl:for-each select="$acts">
                 <xsl:variable name="act" select="key('by-about', ., $receptionEntities)"/>
                 <xsl:variable name="on"
-                    select="($act/intro:R18i_actualizationFoundOn/@rdf:resource[matches(., '/expression/')])[1]"/>
-                <xsl:for-each select="$act/ecrm:P67_refers_to/@rdf:resource">
+                    select="($act/intro:R18i_actualizationFoundOn/(@rdf:resource | *[1]/@rdf:about)[matches(., '/expression/')])[1]"/>
+                <xsl:for-each select="$act/ecrm:P67_refers_to/(@rdf:resource | *[1]/@rdf:about)">
                     <t on="{u:work-id-any(string($on))}" tgt="{u:work-id-any(.)}" tgturi="{.}"/>
                 </xsl:for-each>
             </xsl:for-each>
@@ -1109,12 +1105,12 @@
                 distinct-values((
                 key('acts-by-feature', $feature-uri, $receptionEntities)/@rdf:about,
                 key('acts-by-feature2', $feature-uri, $receptionEntities)/@rdf:about,
-                key('by-about', $feature-uri, $receptionEntities)/intro:R17i_featureActualizedIn/@rdf:resource
+                key('by-about', $feature-uri, $receptionEntities)/intro:R17i_featureActualizedIn/(@rdf:resource | *[1]/@rdf:about)
                 ))"/>
         <xsl:variable name="textsViaActs" as="xs:string*" select="
                 distinct-values(
                 key('by-about', $actsOfFeat, $receptionEntities)
-                /intro:R18i_actualizationFoundOn/@rdf:resource[matches(., '/bibl_')]
+                /intro:R18i_actualizationFoundOn/(@rdf:resource | *[1]/@rdf:about)[matches(., '/bibl_')]
                 )"/>
 
         <xsl:variable name="occRels"
@@ -1166,13 +1162,13 @@
                             <xsl:variable name="actsByInline"
                                 select="key('acts-by-feature2', $grp, $receptionEntities)/@rdf:about"/>
                             <xsl:variable name="actsByBacklink"
-                                select="key('by-about', $grp, $receptionEntities)/intro:R17i_featureActualizedIn/@rdf:resource"/>
+                                select="key('by-about', $grp, $receptionEntities)/intro:R17i_featureActualizedIn/(@rdf:resource | *[1]/@rdf:about)"/>
                             <xsl:variable name="actsOfFeat" as="xs:string*"
                                 select="distinct-values(($actsByRes, $actsByInline, $actsByBacklink))"/>
 
                             <xsl:variable name="occTexts_r18" as="xs:string*" select="
                                     distinct-values(
-                                    key('by-about', $actsOfFeat, $receptionEntities)/intro:R18i_actualizationFoundOn/@rdf:resource
+                                    key('by-about', $actsOfFeat, $receptionEntities)/intro:R18i_actualizationFoundOn/(@rdf:resource | *[1]/@rdf:about)
                                     )"/>
 
                             <xsl:variable name="occTexts" as="xs:string*"
@@ -1492,8 +1488,9 @@
                                                   <div class="skos-children">
                                                   <ul class="skos-tree">
                                                   <xsl:for-each-group select="$pairs_frag"
-                                                  group-by="@group">
-                                                  <xsl:sort select="lower-case(@group)"/>
+                                                  group-by="@group-uri">
+                                                  <xsl:sort select="lower-case(@group[1])"/>
+                                                  <xsl:sort select="@group-uri"/>
                                                   <xsl:if test="u:any-common(current-group())">
                                                   <li>
                                                   <details>
@@ -1508,7 +1505,7 @@
                                                   <div class="skos-children">
                                                   <ul class="skos-tree">
                                                   <xsl:for-each-group select="current-group()"
-                                                  group-by="@partner">
+                                                  group-by="@partner-uri">
                                                   <xsl:sort data-type="number" order="descending"
                                                   select="max(current-group()/xs:integer(@common-count))"/>
                                                   <xsl:call-template name="render-pair">
@@ -1546,8 +1543,9 @@
                                                   <div class="skos-children">
                                                   <ul class="skos-tree">
                                                   <xsl:for-each-group select="$pairs_recep"
-                                                  group-by="@group">
-                                                  <xsl:sort select="lower-case(@group)"/>
+                                                  group-by="@group-uri">
+                                                  <xsl:sort select="lower-case(@group[1])"/>
+                                                  <xsl:sort select="@group-uri"/>
                                                   <xsl:if test="u:any-common(current-group())">
                                                   <li>
                                                   <details>
@@ -1562,7 +1560,7 @@
                                                   <div class="skos-children">
                                                   <ul class="skos-tree">
                                                   <xsl:for-each-group select="current-group()"
-                                                  group-by="@partner">
+                                                  group-by="@partner-uri">
                                                   <xsl:sort data-type="number" order="descending"
                                                   select="max(current-group()/xs:integer(@common-count))"/>
                                                   <xsl:call-template name="render-pair">
@@ -1600,8 +1598,9 @@
                                                   <div class="skos-children">
                                                   <ul class="skos-tree">
                                                   <xsl:for-each-group select="$pairs_none"
-                                                  group-by="@group">
-                                                  <xsl:sort select="lower-case(@group)"/>
+                                                  group-by="@group-uri">
+                                                  <xsl:sort select="lower-case(@group[1])"/>
+                                                  <xsl:sort select="@group-uri"/>
                                                   <xsl:if test="u:any-common(current-group())">
                                                   <li>
                                                   <details>
@@ -1616,7 +1615,7 @@
                                                   <div class="skos-children">
                                                   <ul class="skos-tree">
                                                   <xsl:for-each-group select="current-group()"
-                                                  group-by="@partner">
+                                                  group-by="@partner-uri">
                                                   <xsl:sort data-type="number" order="descending"
                                                   select="max(current-group()/xs:integer(@common-count))"/>
                                                   <xsl:call-template name="render-pair">
@@ -1668,27 +1667,27 @@
                 $rels/intro:R22i_relationIsBasedOnSimilarity/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/person_ref/')],
                 $rels/intro:R24_hasRelatedEntity/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/person_ref/')],
                 $receptionEntities//intro:INT2_ActualizationOfFeature
-                /intro:R17_actualizesFeature/@rdf:resource[matches(., '/feature/person_ref/')]
+                /intro:R17_actualizesFeature/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/person_ref/')]
                 ))"/>
         <xsl:variable name="u_characters" select="
                 distinct-values((
                 $rels/intro:R22i_relationIsBasedOnSimilarity/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/character/')],
                 $rels/intro:R24_hasRelatedEntity/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/character/')],
                 $receptionEntities//intro:INT2_ActualizationOfFeature
-                /intro:R17_actualizesFeature/@rdf:resource[matches(., '/feature/character/')]
+                /intro:R17_actualizesFeature/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/character/')]
                 ))"/>
         <xsl:variable name="u_places" select="
                 distinct-values((
                 $rels/intro:R22i_relationIsBasedOnSimilarity/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/place_ref/')],
                 $rels/intro:R24_hasRelatedEntity/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/place_ref/')],
                 $receptionEntities//intro:INT2_ActualizationOfFeature
-                /intro:R17_actualizesFeature/@rdf:resource[matches(., '/feature/place_ref/')]
+                /intro:R17_actualizesFeature/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/place_ref/')]
                 ))"/>
         <xsl:variable name="u_works" select="
                 distinct-values((
                 $rels/intro:R22i_relationIsBasedOnSimilarity/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/work_ref/')],
                 $rels/intro:R24_hasRelatedEntity/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/work_ref/')],
-                $receptionEntities//intro:INT2_ActualizationOfFeature/intro:R17_actualizesFeature/@rdf:resource[matches(., '/feature/work_ref/')],
+                $receptionEntities//intro:INT2_ActualizationOfFeature/intro:R17_actualizesFeature/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/work_ref/')],
                 $receptionEntities//intro:INT2_ActualizationOfFeature/intro:R17_actualizesFeature/*/@rdf:about[matches(., '/feature/work_ref/')]
                 ))
                 [not(u:is-sappho-work(.))]
@@ -1703,28 +1702,28 @@
                 $rels/intro:R22i_relationIsBasedOnSimilarity/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/motif/')],
                 $rels/intro:R24_hasRelatedEntity/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/motif/')],
                 $receptionEntities//intro:INT2_ActualizationOfFeature
-                /intro:R17_actualizesFeature/@rdf:resource[matches(., '/feature/motif/')]
+                /intro:R17_actualizesFeature/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/motif/')]
                 ))"/>
         <xsl:variable name="u_topics" select="
                 distinct-values((
                 $rels/intro:R22i_relationIsBasedOnSimilarity/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/topic/')],
                 $rels/intro:R24_hasRelatedEntity/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/topic/')],
                 $receptionEntities//intro:INT2_ActualizationOfFeature
-                /intro:R17_actualizesFeature/@rdf:resource[matches(., '/feature/topic/')]
+                /intro:R17_actualizesFeature/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/topic/')]
                 ))"/>
         <xsl:variable name="u_topoi" as="xs:string*" select="
                 distinct-values((
                 $rels/intro:R22i_relationIsBasedOnSimilarity/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/topos/')],
                 $rels/intro:R24_hasRelatedEntity/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/topos/')],
                 $receptionEntities//intro:INT2_ActualizationOfFeature
-                /intro:R17_actualizesFeature/@rdf:resource[matches(., '/feature/topos/')]
+                /intro:R17_actualizesFeature/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/topos/')]
                 ))"/>
         <xsl:variable name="u_plots" select="
                 distinct-values((
                 $rels/intro:R22i_relationIsBasedOnSimilarity/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/plot/')],
                 $rels/intro:R24_hasRelatedEntity/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/plot/')],
                 $receptionEntities//intro:INT2_ActualizationOfFeature
-                /intro:R17_actualizesFeature/@rdf:resource[matches(., '/feature/plot/')]
+                /intro:R17_actualizesFeature/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/plot/')]
                 ))"/>
 
         <!-- references to persons -->
@@ -1774,7 +1773,7 @@
                                         <div class="stats-col">
                                             <div class="wikidata-layout has-wide-chart">
                                                 <div class="wikidata-left">
-                                                  <h2>Personenreferenzen</h2>
+                                                  <h2><xsl:value-of select="i18n:t('Personenreferenzen')"/></h2>
                                                   <ul class="skos-tree">
                                                   <xsl:for-each select="$u_person_refs">
                                                   <xsl:sort select="lower-case(u:label(.))"/>
@@ -1856,7 +1855,7 @@
                                                   <xsl:with-param name="chart-id"
                                                   select="'chart-personrefs'"/>
                                                   <xsl:with-param name="chart-title"
-                                                  select="'Top Personenreferenzen'"/>
+                                                  select="concat('Top ', i18n:t('Personenreferenzen'))"/>
                                                   <xsl:with-param name="top" select="20"/>
                                                   </xsl:call-template>
                                                 </div>
@@ -1867,7 +1866,7 @@
                                         <div class="stats-col">
                                             <div class="wikidata-layout has-wide-chart">
                                                 <div class="wikidata-left">
-                                                  <h2>Figuren</h2>
+                                                  <h2><xsl:value-of select="i18n:t('Figuren')"/></h2>
                                                   <ul class="skos-tree">
                                                   <xsl:for-each select="$u_characters">
                                                   <xsl:sort select="lower-case(u:label(.))"/>
@@ -1949,7 +1948,7 @@
                                                   <xsl:with-param name="chart-id"
                                                   select="'chart-characters'"/>
                                                   <xsl:with-param name="chart-title"
-                                                  select="'Top Figuren'"/>
+                                                  select="concat('Top ', i18n:t('Figuren'))"/>
                                                   <xsl:with-param name="top" select="20"/>
                                                   </xsl:call-template>
                                                 </div>
@@ -2066,7 +2065,7 @@
                                             <xsl:with-param name="items" select="$u_places"/>
                                             <xsl:with-param name="kind" select="'places'"/>
                                             <xsl:with-param name="chart-id" select="'chart-places'"/>
-                                            <xsl:with-param name="chart-title" select="'Top Orte'"/>
+                                            <xsl:with-param name="chart-title" select="concat('Top ', i18n:t('Orte'))"/>
                                             <xsl:with-param name="top" select="20"/>
                                         </xsl:call-template>
                                     </div>
@@ -2126,7 +2125,7 @@
                                             <div class="wikidata-layout has-wide-chart">
 
                                                 <div class="wikidata-left">
-                                                  <h2>Werkreferenzen</h2>
+                                                  <h2><xsl:value-of select="i18n:t('Werkreferenzen')"/></h2>
 
                                                   <ul class="skos-tree">
                                                   <xsl:for-each-group select="$u_works"
@@ -2146,7 +2145,7 @@
                                                   select="key('acts-by-feature2', $grp, $receptionEntities)/@rdf:about"/>
                                                   <xsl:variable name="actsByBacklink" select="
                                                                         key('by-about', $grp, $receptionEntities)
-                                                                        /intro:R17i_featureActualizedIn/@rdf:resource"/>
+                                                                        /intro:R17i_featureActualizedIn/(@rdf:resource | *[1]/@rdf:about)"/>
 
                                                   <xsl:variable name="actsOfFeat" as="xs:string*"
                                                   select="distinct-values(($actsByRes, $actsByInline, $actsByBacklink))"/>
@@ -2155,7 +2154,7 @@
                                                   select="
                                                                         distinct-values(
                                                                         key('by-about', $actsOfFeat, $receptionEntities)
-                                                                        /intro:R18i_actualizationFoundOn/@rdf:resource
+                                                                        /intro:R18i_actualizationFoundOn/(@rdf:resource | *[1]/@rdf:about)
                                                                         )"/>
 
                                                   <xsl:variable name="occTexts" as="xs:string*"
@@ -2218,7 +2217,7 @@
                                                   <xsl:with-param name="chart-id"
                                                   select="'chart-works'"/>
                                                   <xsl:with-param name="chart-title"
-                                                  select="'Top Werkreferenzen'"/>
+                                                  select="concat('Top ', i18n:t('Werkreferenzen'))"/>
                                                   <xsl:with-param name="top" select="10"/>
                                                   </xsl:call-template>
                                                 </div>
@@ -2230,7 +2229,7 @@
                                             <div class="wikidata-layout has-wide-chart">
 
                                                 <div class="wikidata-left">
-                                                  <h2>Zitate</h2>
+                                                  <h2><xsl:value-of select="i18n:t('Zitate')"/></h2>
 
                                                   <ul class="skos-tree">
                                                   <xsl:for-each-group select="$u_work_passages"
@@ -2308,7 +2307,7 @@
                                                   <xsl:with-param name="chart-id"
                                                   select="'chart-workpassages'"/>
                                                   <xsl:with-param name="chart-title"
-                                                  select="'Top Zitate'"/>
+                                                  select="concat('Top ', i18n:t('Zitate'))"/>
                                                   <xsl:with-param name="top" select="6"/>
                                                   </xsl:call-template>
                                                 </div>
@@ -2424,7 +2423,7 @@
                                             <xsl:with-param name="items" select="$u_topoi"/>
                                             <xsl:with-param name="kind" select="'topoi'"/>
                                             <xsl:with-param name="chart-id" select="'chart-topoi'"/>
-                                            <xsl:with-param name="chart-title" select="'Top Topoi'"/>
+                                            <xsl:with-param name="chart-title" select="concat('Top ', i18n:t('Topoi'))"/>
                                             <xsl:with-param name="top" select="20"/>
                                         </xsl:call-template>
                                     </div>
@@ -2534,7 +2533,7 @@
                                             <xsl:with-param name="items" select="$u_motifs"/>
                                             <xsl:with-param name="kind" select="'motifs'"/>
                                             <xsl:with-param name="chart-id" select="'chart-motifs'"/>
-                                            <xsl:with-param name="chart-title" select="'Top Motive'"/>
+                                            <xsl:with-param name="chart-title" select="concat('Top ', i18n:t('Motive'))"/>
                                             <xsl:with-param name="top" select="20"/>
                                         </xsl:call-template>
                                     </div>
@@ -2641,7 +2640,7 @@
                                             <xsl:with-param name="items" select="$u_topics"/>
                                             <xsl:with-param name="kind" select="'topics'"/>
                                             <xsl:with-param name="chart-id" select="'chart-topics'"/>
-                                            <xsl:with-param name="chart-title" select="'Top Themen'"/>
+                                            <xsl:with-param name="chart-title" select="concat('Top ', i18n:t('Themen'))"/>
                                             <xsl:with-param name="top" select="20"/>
                                         </xsl:call-template>
                                     </div>
@@ -2751,7 +2750,7 @@
                                             <xsl:with-param name="items" select="$u_plots"/>
                                             <xsl:with-param name="kind" select="'plots'"/>
                                             <xsl:with-param name="chart-id" select="'chart-plots'"/>
-                                            <xsl:with-param name="chart-title" select="'Top Stoffe'"/>
+                                            <xsl:with-param name="chart-title" select="concat('Top ', i18n:t('Stoffe'))"/>
                                             <xsl:with-param name="top" select="20"/>
                                         </xsl:call-template>
                                     </div>

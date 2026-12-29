@@ -39,11 +39,7 @@
         <xsl:variable name="t2"
             select="replace($t1, '^\s*intertextual\s+relation(ship)?\s+between\s+', $canon-phrase, 'i')"/>
         <xsl:variable name="t3"
-            select="
-                if ($lang = 'en') then
-                    replace($t2, '\s+und\s+', ' and ')
-                else
-                    replace($t2, '\s+and\s+', ' und ')"/>
+            select="$t2"/>
         <xsl:variable name="t4"
             select="replace($t3, '^(Expression\s+of|Expression\s+von)\s+', '', 'i')"/>
         <xsl:variable name="t5" select="replace($t4, '»\s*(Fragment[^«»]*Voigt)\s*«', '$1', 'i')"/>
@@ -76,8 +72,8 @@
                 if ($feature-type = 'work') then
                     distinct-values(
                     $receptionEntities//intro:INT2_ActualizationOfFeature[
-                    ecrm:P67_refers_to/@rdf:resource = $work-uri
-                    ]/intro:R17_actualizesFeature/@rdf:resource
+                    ecrm:P67_refers_to/(@rdf:resource | *[1]/@rdf:about) = $work-uri
+                    ]/intro:R17_actualizesFeature/(@rdf:resource | *[1]/@rdf:about)
                     )
                 else
                     ()"/>
@@ -108,6 +104,9 @@
                                         and not(. = $self-referencing-work-features)
                                         ])
                                     else
+                                        if ($feature-type = 'topos') then
+                                            distinct-values($relations/intro:R22i_relationIsBasedOnSimilarity/(@rdf:resource | *[1]/@rdf:about)[matches(., '/feature/topos/')])
+                                        else
                                         if ($feature-type = 'workpassage') then
                                             distinct-values(
                                             $relations/intro:R24_hasRelatedEntity/(@rdf:resource | *[1]/@rdf:about)[
@@ -175,10 +174,7 @@
         <xsl:variable name="side" select="$rel/*[local-name() = $prop][1]"/>
         <xsl:sequence select="
                 (
-                string($side/@rdf:resource),
-                for $e in $side//lrmoo:F2_Expression
-                return
-                    string($e/@rdf:about)
+                $side/(@rdf:resource | *[1]/@rdf:about)/string(.)
                 )[normalize-space(.) != '']"/>
     </xsl:function>
 
@@ -219,20 +215,20 @@
                 if (contains($uri, '/actualization/work_ref/')) then
                     $uri
                 else
-                    key('by-about', $uri, $receptionEntities)/intro:R17i_featureActualizedIn/@rdf:resource"/>
+                    key('by-about', $uri, $receptionEntities)/intro:R17i_featureActualizedIn/(@rdf:resource | *[1]/@rdf:about)"/>
         <xsl:sequence select="
                 for $a in $acts
                 return
-                    key('by-about', $a, $receptionEntities)/ecrm:P67_refers_to/@rdf:resource/string(.)"/>
+                    key('by-about', $a, $receptionEntities)/ecrm:P67_refers_to/(@rdf:resource | *[1]/@rdf:about)/string(.)"/>
     </xsl:function>
 
     <!-- quoted works -->
     <xsl:function name="local:passage-targets" as="xs:string*">
         <xsl:param name="tp" as="xs:string"/>
         <xsl:sequence select="
-                for $a in key('by-about', $tp, $receptionEntities)/intro:R18_showsActualization/@rdf:resource
+                for $a in key('by-about', $tp, $receptionEntities)/intro:R18_showsActualization/(@rdf:resource | *[1]/@rdf:about)
                 return
-                    key('by-about', $a, $receptionEntities)/ecrm:P67_refers_to/@rdf:resource/string(.)"/>
+                    key('by-about', $a, $receptionEntities)/ecrm:P67_refers_to/(@rdf:resource | *[1]/@rdf:about)/string(.)"/>
     </xsl:function>
 
     <!-- shared phenomena -->

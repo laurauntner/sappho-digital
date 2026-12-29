@@ -1087,12 +1087,8 @@
                     </div>
                 </div>
             </nav>
-            <script>
-                document.addEventListener('DOMContentLoaded', function() {
-                document.querySelectorAll('[data-bs-toggle="tooltip"]')
-                .forEach(el => new bootstrap.Tooltip(el));
-                });
-            </script>
         </div>
+        <!-- Ziel des Skip-Links -->
+        <div id="content" tabindex="-1"/>
     </xsl:template>
 </xsl:stylesheet>

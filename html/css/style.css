@@ -120,9 +120,8 @@ h3 {
     white-space: normal;
     text-align: left;
 
-    opacity: 0;
-    visibility: hidden;
-    transition: opacity 0.12s ease;
+    /* display statt visibility: unsichtbare Tooltips dürfen die Seite nicht verbreitern */
+    display: none;
     z-index: 1000;
 
     text-transform: none !important;
@@ -165,8 +164,23 @@ h3 {
 }
 
 .info-tooltip:hover .tooltip-text {
-    opacity: 1;
-    visibility: visible;
+    display: block;
+    animation: tooltip-fade 0.12s ease;
+}
+
+@keyframes tooltip-fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Navigation: rechtsbündig unter dem Icon, sonst ragt der Tooltip aus dem Fenster */
+.navbar .tooltip-text {
+    top: 100%;
+    left: auto;
+    right: 0;
+    transform: none;
+    width: max-content;
+    white-space: nowrap;
 }
 
 .custom-logo-link img {
@@ -2580,11 +2594,6 @@ a.feat-tag--intertext:hover {
     line-height: 1;
 }
 
-.nav-orientierung-link + .tooltip-text {
-    width: max-content;
-    white-space: nowrap;
-}
-
 .nav-orientierung-link:hover {
     color: #5e17eb !important;
 }
@@ -2651,11 +2660,6 @@ a.feat-tag--intertext:hover {
 
 .search-trigger-link:hover {
     color: #5e17eb !important;
-}
-
-.search-trigger-link + .tooltip-text {
-    width: max-content;
-    white-space: nowrap;
 }
 
 #searchModal .modal-dialog {
@@ -2766,4 +2770,26 @@ a.feat-tag--intertext:hover {
     margin: 0.3rem 0 0.6rem 1.2rem;
     padding-left: 0.75rem;
     border-left: 2px solid #e5e7eb;
+}
+
+@media (max-width : 575px) {
+    .feat-group {
+        flex-direction: column;
+    }
+    .feat-group-label {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+    .feat-tag-list,
+    .feat-intertext-list {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+    .feat-intertext-count {
+        flex: 0 1 auto;
+        white-space: normal;
+    }
+    .dataTables_wrapper .pagination {
+        flex-wrap: wrap;
+    }
 }
